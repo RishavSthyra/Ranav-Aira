@@ -1,5 +1,6 @@
 import { readJsonResponse } from "@/lib/utils";
 import { isPublicAiraInteriorAsset } from "@/lib/aira-interior-assets";
+import { isPublicAiraBalconyAsset } from "@/lib/aira-balcony-assets";
 
 const LEGACY_CDN_ORIGIN = "https://cdn.sthyra.com";
 const signedUrlCache = new Map<string, string>();
@@ -7,7 +8,7 @@ const pendingSignedUrlCache = new Map<string, Promise<string>>();
 
 function isDirectPublicAsset(input: string) {
   const value = input.trim();
-  return /^\/(?!\/)/.test(value) || isPublicAiraInteriorAsset(value);
+  return /^\/(?!\/)/.test(value) || isPublicAiraInteriorAsset(value) || isPublicAiraBalconyAsset(value);
 }
 
 function decodeClientKey(value: string) {

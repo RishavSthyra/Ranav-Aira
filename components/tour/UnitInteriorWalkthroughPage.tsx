@@ -26,7 +26,7 @@ export default async function UnitInteriorWalkthroughPage({ searchParams }: Walk
   if (params.get("project") === "aira" || params.get("apartmentId")?.startsWith("aira-")) {
     const unitNumber = params.get("unit") ?? params.get("flatNumber") ?? params.get("apartmentId")?.slice(5) ?? "";
     if (params.get("apartmentId") && params.get("apartmentId") !== `aira-${unitNumber}`) notFound();
-    return <AiraInteriorWalkthroughPage unitNumber={unitNumber} />;
+    return <AiraInteriorWalkthroughPage unitNumber={unitNumber} balconyCamera={params.get("balcony") ?? undefined} />;
   }
   const tour = getWalkthroughTour(params);
   if (!tour) notFound();

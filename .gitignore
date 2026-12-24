@@ -34,6 +34,9 @@
 # Loose AIRA unit render batches, including the pending unit-5 renders
 /Ranav Aira unit-* Panos/
 /public/Ranav Aira unit-* Panos/
+# Floor-specific balcony originals and generated R2 upload copies
+/final-189-panoramas/
+/public/aira-balcony-panos-v1/
 
 # Offline video/model sources, not used by the active website
 /public/AIRA_360_4K_30fps.mp4

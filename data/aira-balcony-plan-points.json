@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "registration": "Manually registered view POIs on the nine original AIRA preview images. Keys are floor-independent camera slots, (camera-floor)/12. These are navigational view positions, not surveyed camera coordinates or a count of physical balconies. Multiple cameras may share an exterior space. CSV ownership always wins; unrendered balconies receive no invented view.",
+  "plans": {
+    "AIRA-01-F1": { "1": [17, 51] },
+    "AIRA-01-TYPICAL": { "0": [21, 13], "1": [19, 59], "15": [85, 6] },
+    "AIRA-02-F1": { "2": [12, 43], "3": [12, 55] },
+    "AIRA-02-TYPICAL": { "2": [12, 46], "3": [18, 78] },
+    "AIRA-03-F1": { "4": [45, 88], "5": [56, 88], "6": [86, 65], "7": [95, 21] },
+    "AIRA-03-TYPICAL": { "4": [5, 66], "5": [54, 88], "6": [86, 65], "7": [94, 22] },
+    "AIRA-04-COMMON": { "8": [94, 15], "9": [86, 45], "10": [89, 84] },
+    "AIRA-05-F1": { "11": [91, 56], "12": [89, 75], "14": [23, 7] },
+    "AIRA-05-TYPICAL": { "11": [86, 58], "12": [89, 73], "13": [19, 10], "14": [80, 5] }
+  }
+}

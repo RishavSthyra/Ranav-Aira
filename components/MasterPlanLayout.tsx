@@ -57,6 +57,7 @@ import { getInventoryApiPath, getInventoryFilterOptions, matchesInventoryStatus,
 import type { InventoryApartment, TowerType } from "@/types/inventory";
 import type { MasterPlanDeveloperConfig } from "@/types/developer-config";
 import UnitFloorPlanImage from "./UnitFloorPlanImage";
+import AiraBalconyPlanHotspots from "./AiraBalconyPlanHotspots";
 import { primeSignedAssetUrls } from "@/src/lib/signed-assets";
 import { useSignedAssetUrls } from "@/src/lib/use-signed-assets";
 
@@ -640,7 +641,7 @@ function ZoomableFloorPlanModal({
           }}
         >
           <div
-            className="pointer-events-none absolute inset-0 will-change-transform"
+            className="pointer-events-none absolute inset-0 will-change-transform [container-type:size]"
             style={{
               transform: `translate3d(${pan.x}px, ${pan.y}px, 0) scale(${zoom})`,
               transformOrigin: "50% 50%",
@@ -655,6 +656,9 @@ function ZoomableFloorPlanModal({
               draggable={false}
               className="pointer-events-none select-none object-contain drop-shadow-[0_28px_70px_rgba(0,0,0,0.46)]"
             />
+            {apartment.projectId === "aira" && apartment.specificationGroup && (
+              <AiraBalconyPlanHotspots unitNumber={apartment.flatNumber} variantId={apartment.specificationGroup} />
+            )}
           </div>
         </div>
       </motion.div>

@@ -29,16 +29,16 @@ const build = (unit: string) => {
   return buildAiraInteriorPanoData(apartment, loadCoordinates(stack.sourceUnit));
 };
 
-test("48 AIRA flats resolve to their own numbered stack; fifth and invalid units never borrow a tour", () => {
-  assert.equal(apartments.filter(unit => hasAiraInteriorTour(unit.flatNumber)).length, 48);
+test("all 60 AIRA flats resolve to their own numbered stack; pending fifth-unit rooms never borrow a tour", () => {
+  assert.equal(apartments.filter(unit => hasAiraInteriorTour(unit.flatNumber)).length, 60);
   for (const unit of apartments) {
-    const expected = !unit.flatNumber.endsWith("05");
-    assert.equal(hasAiraInteriorTour(unit.flatNumber), expected, unit.title);
+    assert.equal(hasAiraInteriorTour(unit.flatNumber), true, unit.title);
     assert.equal(buildWalkthroughHref({ apartment: unit }), getAiraInteriorHref(unit.flatNumber));
     assert.equal(getWalkthroughTour(new URLSearchParams(buildWalkthroughHref({ apartment: unit }).split("?")[1])), null);
-    if (expected) assert.equal(getAiraInteriorStack(unit.flatNumber)?.sourceUnit, `1${unit.flatNumber.slice(-2)}`);
+    assert.equal(getAiraInteriorStack(unit.flatNumber)?.sourceUnit, `1${unit.flatNumber.slice(-2)}`);
+    assert.equal(getAiraInteriorStack(unit.flatNumber)?.pending, unit.flatNumber.endsWith("05"));
   }
-  for (const unit of ["105", "1205", "005", "0101", "1301", "0", "101junk", "__proto__"])
+  for (const unit of ["005", "0101", "1301", "0", "101junk", "__proto__"])
     assert.equal(getAiraInteriorStack(unit), null);
 });
 
@@ -68,7 +68,7 @@ test("every rendered pano matches its own folder and explicit non-stationary exp
 });
 
 test("first and typical minimaps use each flat's actual AIRA preview and independently registered POIs", () => {
-  for (const unit of apartments.filter(value => hasAiraInteriorTour(value.flatNumber))) {
+  for (const unit of apartments.filter(value => !getAiraInteriorStack(value.flatNumber)?.pending)) {
     const data = build(unit.flatNumber);
     const image = data.minimap.image;
     assert("signed" in image);
@@ -250,7 +250,7 @@ test("AIRA hides the room selector and walking hint while retaining minimap and 
   assert.match(viewer, /Move forward to \$\{forwardRoomLabel\}/);
 });
 
-test("AIRA routing branches before legacy worker/database resolution, and only four stacks are enabled", () => {
+test("AIRA routing branches before legacy worker/database resolution and preserves guided-room controls", () => {
   const page = readFileSync("components/tour/UnitInteriorWalkthroughPage.tsx", "utf8");
   assert(page.indexOf("return <AiraInteriorWalkthroughPage") < page.indexOf("const tour = getWalkthroughTour"));
   const aira = readFileSync("components/tour/AiraInteriorWalkthroughPage.tsx", "utf8");

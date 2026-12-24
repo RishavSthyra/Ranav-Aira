@@ -1,16 +1,18 @@
 # AIRA stack interior tours
 
 `/walkthrough?project=aira&unit=401` opens AIRA 401, not the legacy Tower A unit.
-Masterplan selection enables stacks 01-04 for all 12 floors (48 flats). Stack 05
-remains “Walkthrough coming soon”; direct requests to a 05 unit return not found.
+Masterplan selection enables all 60 flats. Stacks 01-04 have the four supplied
+representative indoor sets; stack 05 opens its own available floor-specific
+balconies while its indoor renders are pending. Missing indoor POIs stay hidden.
 The user explicitly approved the similar imagery in the four supplied folders.
 The interiors are representative, not floor-specific window views.
 
 ## Source mapping
 
-The original coordinate files in `data/UNIT 101` through `data/UNIT 104` remain
+The original coordinate files in `data/UNIT 101` through `data/UNIT 105` remain
 unchanged. Static server imports include them in deployment traces; only the
-selected stack's nodes are serialized to the browser. Unit 105 data is not used.
+selected stack's nodes are serialized to the browser. Unit 105's own export
+preconfigures the pending fifth stack; it never borrows another stack's imagery.
 
 | Stack | Render files | Export frames used |
 | --- | --- | --- |
@@ -18,6 +20,7 @@ selected stack's nodes are serialized to the browser. Unit 105 data is not used.
 | 02 | `Ranav Aira unit 2 interior Panos.00000`–`.00014` | 30–44 |
 | 03 | `Ranav Aira unit-3 Panos.00000`–`.00014` | 60–74 |
 | 04 | `Ranav Aira unit-4 Panos.00000`–`.00016` | 44–60 |
+| 05 (pending indoor renders) | `Ranav Aira unit-5 Panos.00000`–`.00015` | 15–30 |
 
 The start is the final leading stationary export before movement begins. This
 avoids mapping every image to the identical frame-0 camera in sets 02-04.
@@ -53,7 +56,18 @@ These are representative room-level registrations, not a surveyed affine
 projection. Similar pano imagery is retained as requested even where decoration
 or the visible layout differs from the selected flat's plan. Stack 04 has two
 bathrooms: alternate bathroom images map to the same existing room, not an
-invented third bathroom. No balcony views or unavailable unit-05 panos are added.
+invented third bathroom. The new floor-specific balcony extension is documented
+in [aira-balcony-panos.md](aira-balcony-panos.md). Unavailable unit-05 indoor media
+is not fabricated: metadata availability controls when those POIs appear.
+
+The pending fifth stack has its own first/typical plan positions and provisional
+room labels. Its expected folder, filename prefix and 16-image coordinate window
+are declared in `pendingStackConfigs`. Matching uploads make the indoor dots
+available without changing the route. Because those renders are not supplied,
+no render-local doorway directions have been guessed; forward walking stays
+disabled there until the openings can be visually audited. Explicit minimap
+selection and turning remain available. The four existing audited indoor sets
+and their walk links are unchanged.
 
 ## Intent-gated navigation
 

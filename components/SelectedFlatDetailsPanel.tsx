@@ -7,6 +7,7 @@ import type { InventoryApartment } from "@/types/inventory";
 import { buildWalkthroughHref } from "@/lib/walkthrough";
 import { hasAiraInteriorTour } from "@/lib/aira-interior-catalog";
 import UnitFloorPlanImage from "./UnitFloorPlanImage";
+import AiraBalconyPlanHotspots from "./AiraBalconyPlanHotspots";
 import styles from "./SelectedFlatDetailsPanel.module.css";
 
 type SelectedFlatDetailsPanelProps = {
@@ -102,8 +103,9 @@ const SelectedFlatDetailsPanel = forwardRef<HTMLDivElement, SelectedFlatDetailsP
           <div id={`${tabsId}-plan-panel`} role="tabpanel"
             aria-labelledby={`${tabsId}-plan-tab`} hidden={tab !== "plan"}
             className={styles.planSection}>
+            <div className={styles.plan}>
             <button type="button" onClick={() => onExpand(apartment)} disabled={!apartment.floorPlanImage}
-              className={styles.plan} aria-label={apartment.floorPlanImage ? `Enlarge ${apartment.title} floor plan` : "Floor plan not provided"}>
+              className={styles.planEnlarge} aria-label={apartment.floorPlanImage ? `Enlarge ${apartment.title} floor plan` : "Floor plan not provided"}>
               {status !== "loaded" && (
                 <span className={styles.planPlaceholder} role="status">
                   <ScanLine size={28} />
@@ -124,6 +126,12 @@ const SelectedFlatDetailsPanel = forwardRef<HTMLDivElement, SelectedFlatDetailsP
               </div>}
               {apartment.floorPlanImage && <span className={styles.expandLabel}><Expand size={13} />Enlarge floor plan</span>}
             </button>
+            {status === "loaded" && apartment.projectId === "aira" && apartment.specificationGroup && (
+              <div className={`${styles.planImage} pointer-events-none`}>
+                <AiraBalconyPlanHotspots unitNumber={apartment.flatNumber} variantId={apartment.specificationGroup} />
+              </div>
+            )}
+            </div>
           </div>
 
           <section id={`${tabsId}-spaces-panel`} role="tabpanel"

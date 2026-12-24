@@ -6,6 +6,9 @@
   "coordinateMapping": "Local render frame zero uses the last leading stationary coordinate before movement. Preserve original exported frame, ID, position and orientation. Only map frames with actual supplied images; unused export records are not reconstructed.",
   "minimapMapping": "Manually registered room-level POIs on each approved AIRA first/typical preview plan. Representative render room titles determine the plan room; these are not a surveyed world-to-plan transform. First-floor crops are calibrated separately.",
   "pendingStacks": ["05"],
+  "pendingStackConfigs": [
+    { "stack": "05", "sourceUnit": "105", "folder": "Ranav Aira unit-5 Panos", "imagePrefix": "Ranav Aira unit-5 Panos.", "count": 16, "coordinateStartFrame": 15 }
+  ],
   "stacks": [
     { "stack": "01", "sourceUnit": "101", "folder": "Ranav Aira unit 1  Panos", "imagePrefix": "render.", "count": 15, "coordinateStartFrame": 0 },
     { "stack": "02", "sourceUnit": "102", "folder": "Ranav Aira unit-2 Panos", "imagePrefix": "Ranav Aira unit 2 interior Panos.", "count": 15, "coordinateStartFrame": 30 },
@@ -22,6 +25,9 @@
     "02": { "10": "Shared bathroom", "12": "Powder room" },
     "04": { "10": "Shared bathroom", "12": "Shared bathroom alternate view" }
   },
+  "roomTitlesByStack": {
+    "05": ["Entrance", "Living room", "Kitchen", "Utility", "Kitchen alternate view", "Master bedroom", "Master bedroom alternate view", "Master bathroom", "Dining room", "Bedroom 2", "Bedroom 2 dressing area", "Bedroom 2 bathroom", "Bedroom corridor", "Shared bathroom", "Bedroom 3", "Bedroom 3 alternate view"]
+  },
   "planPoints": {
     "AIRA-01-F1": [[93,43],[81,51],[83,75],[79,92],[48,82],[65,89],[52,67],[44,50],[34,27],[34,16],[49,29],[62,39],[62,17],[88,29]],
     "AIRA-01-TYPICAL": [[93,49],[81,56],[83,79],[79,94],[48,84],[64,91],[52,72],[44,58],[34,32],[34,20],[49,34],[61,47],[62,23],[88,35]],
@@ -29,6 +35,8 @@
     "AIRA-02-TYPICAL": [[92,39],[79,47],[82,76],[82,91],[48,78],[62,85],[51,64],[43,47],[35,22],[35,11],[54,15],[57,35],[52,28],[87,24]],
     "AIRA-03-F1": [[57,8],[56,27],[74,80],[82,74],[18,68],[30,74],[23,48],[50,57],[18,32],[25,42],[31,18],[69,39],[80,53],[83,29]],
     "AIRA-03-TYPICAL": [[58,8],[56,27],[75,80],[82,73],[25,66],[35,72],[28,47],[53,57],[23,32],[30,41],[36,18],[70,38],[80,52],[84,29]],
-    "AIRA-04-COMMON": [[5,43],[24,51],[72,80],[91,86],[38,81],[55,84],[41,68],[60,48],[30,24],[29,13],[47,20],[53,33],[45,27],[79,24]]
+    "AIRA-04-COMMON": [[5,43],[24,51],[72,80],[91,86],[38,81],[55,84],[41,68],[60,48],[30,24],[29,13],[47,20],[53,33],[45,27],[79,24]],
+    "AIRA-05-F1": [[5,48],[24,57],[82,86],[92,75],[80,90],[34,86],[40,76],[63,85],[60,57],[25,31],[25,23],[49,27],[64,43],[78,42],[77,24],[84,31]],
+    "AIRA-05-TYPICAL": [[5,50],[24,58],[83,87],[93,75],[81,91],[34,87],[40,77],[63,86],[60,58],[25,33],[25,25],[49,29],[64,45],[79,44],[77,26],[84,33]]
   }
 }

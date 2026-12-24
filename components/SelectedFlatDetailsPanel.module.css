@@ -52,6 +52,7 @@
 .content { flex: 1; min-height: 0; position: relative; }
 .planSection { height: 100%; padding: 12px 20px 0; background: radial-gradient(ellipse at center,#ffffff26,transparent 70%); }
 .plan { position: relative; display: block; width: 100%; height: 100%; min-height: 0; cursor: zoom-in; }
+.planEnlarge { position: absolute; inset: 0; display: block; width: 100%; height: 100%; cursor: zoom-in; }
 .planImage { position: absolute; inset: 8px 0 46px; container-type: size; transition: transform .3s; }
 .plan:hover .planImage { transform: scale(1.025); }
 .planPlaceholder { position: absolute; inset: 0 0 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-size: 11px; color: var(--muted); }
@@ -70,7 +71,7 @@
 .walkthrough { display: flex; align-items: center; justify-content: space-between; min-height: 42px; padding: 10px 15px; background: var(--mp-glass-active-background); color: var(--mp-glass-active-ink); border-radius: 9px; font-size: 11px; font-weight: 600; transition: filter .2s; }
 .walkthrough:hover { filter: brightness(1.08); }
 .walkthrough:disabled { background: var(--mp-glass-control); color: var(--muted); border: 1px solid var(--mp-glass-line); cursor: not-allowed; filter: none; }
-.plan:disabled { cursor: default; }
+.planEnlarge:disabled { cursor: default; }
 .status[data-status="Unconfirmed"] { color: var(--muted); }
 .compare { display: flex; justify-content: center; align-items: center; gap: 7px; font-size: 10px; color: var(--copper); min-height: 26px; }
 .compare:hover { text-decoration: underline; text-underline-offset: 4px; }
