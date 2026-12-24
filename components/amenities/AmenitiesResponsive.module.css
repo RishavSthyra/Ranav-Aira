@@ -1,0 +1,6 @@
+.playback { left:124px; }
+@media (min-width:640px) and (max-width:1023px) { .playback { left:128px; } }
+@media (min-width:1024px) {
+  .playback { left:34px; bottom:92px; }
+  .carousel { bottom:156px; }
+}

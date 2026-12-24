@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "sourceDirectory": "public/Aira - 8K PNG",
+  "mappingBasis": "User-supplied flat-number filenames matched to the existing nine AIRA planVariantId groups. 101/102/103/105 are first-floor variants; 201/202/203/205 are typical-floor variants for floors 2-12; the supplied 104-and-204 image serves the existing common 04 group on floors 1-12.",
+  "plans": [
+    { "variantId": "AIRA-01-F1", "slug": "flat-101", "source": "Aira - Flat 101.png" },
+    { "variantId": "AIRA-02-F1", "slug": "flat-102", "source": "Aira - Flat 102.png" },
+    { "variantId": "AIRA-03-F1", "slug": "flat-103", "source": "Aira - Flat 103.png" },
+    { "variantId": "AIRA-05-F1", "slug": "flat-105", "source": "Aira - Flat 105.png" },
+    { "variantId": "AIRA-01-TYPICAL", "slug": "flat-201", "source": "Aira - Flat 201.png" },
+    { "variantId": "AIRA-02-TYPICAL", "slug": "flat-202", "source": "Aira - Flat 202.png" },
+    { "variantId": "AIRA-03-TYPICAL", "slug": "flat-203", "source": "Aira - Flat 203.png" },
+    { "variantId": "AIRA-05-TYPICAL", "slug": "flat-205", "source": "Aira - Flat 205.png" },
+    { "variantId": "AIRA-04-COMMON", "slug": "flat-104-204", "source": "Aira - Flats 104 and 204.png" }
+  ]
+}

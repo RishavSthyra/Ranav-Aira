@@ -1,0 +1,2528 @@
+{
+  "version": 1,
+  "coordinateSystem": "Equirectangular texture x fraction, left-to-right. These are visible-image boundaries, NOT camera-centre limits.",
+  "review": "All 630 preview panoramas visually reviewed. User-requested wider range: 25 degrees further right and 5 degrees further left than the relaxed right-stop revision. These expanded boundaries may include sliding glass; they are no longer guaranteed glass-free. Runtime accounts for viewport FOV/pitch with a 2-degree left and 1-degree right inset.",
+  "panoramas": {
+    "A-1001/Bedroom_Balcony/A-1001_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.82944444
+    },
+    "A-1001/Living_Balcony/A-1001_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.76944444
+    },
+    "A-1001/MasterBedroom_Balcony/A-1001_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.78944444
+    },
+    "A-1002/Living_Balcony/A-1002_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.79944444
+    },
+    "A-1002/MasterBedroom_Balcony/A-1002_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.82944444
+    },
+    "A-1003/Living_Balcony/A-1003_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.77944444
+    },
+    "A-1003/MasterBedroom_Balcony/A-1003_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.78944444
+    },
+    "A-1004/Living_Balcony/A-1004_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.79944444
+    },
+    "A-1004/MasterBedroom_Balcony/A-1004_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-1005/Living_Balcony/A-1005_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.77944444
+    },
+    "A-1005/MasterBedroom_Balcony/A-1005_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.78944444
+    },
+    "A-101/Bedroom_Balcony/A-101_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.82944444
+    },
+    "A-101/Living_Balcony/A-101_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-101/MasterBedroom_Balcony/A-101_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.79944444
+    },
+    "A-102/Bedroom_Balcony/A-102_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-102/Living_Balcony/A-102_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.79944444
+    },
+    "A-103/Bedroom_Balcony/A-103_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.82944444
+    },
+    "A-103/Living_Balcony/A-103_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.77944444
+    },
+    "A-104/Bedroom_Balcony/A-104_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.78944444
+    },
+    "A-104/Living_Balcony/A-104_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-105/Living_Balcony/A-105_Living_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.82944444
+    },
+    "A-105/MasterBedroom_Balcony/A-105_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.35611111,
+      "right": 0.88944444
+    },
+    "A-1101/Bedroom_Balcony/A-1101_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.82944444
+    },
+    "A-1101/Living_Balcony/A-1101_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.77944444
+    },
+    "A-1101/MasterBedroom_Balcony/A-1101_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-1102/Bedroom_Balcony/A-1102_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-1102/Living_Balcony/A-1102_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-1103/Bedroom_Balcony/A-1103_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.82944444
+    },
+    "A-1103/Living_Balcony/A-1103_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.79944444
+    },
+    "A-1104/Bedroom_Balcony/A-1104_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-1104/Living_Balcony/A-1104_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.77944444
+    },
+    "A-1105/Bedroom_Balcony/A-1105_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.78944444
+    },
+    "A-1105/Living_Balcony/A-1105_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.79944444
+    },
+    "A-1201/Bedroom_Balcony/A-1201_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-1201/Living_Balcony/A-1201_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.76944444
+    },
+    "A-1201/MasterBedroom_Balcony/A-1201_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.78944444
+    },
+    "A-1202/Living_Balcony/A-1202_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-1202/MasterBedroom_Balcony/A-1202_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.82944444
+    },
+    "A-1203/Living_Balcony/A-1203_Living_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.77944444
+    },
+    "A-1203/MasterBedroom_Balcony/A-1203_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-1204/Living_Balcony/A-1204_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-1204/MasterBedroom_Balcony/A-1204_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.83944444
+    },
+    "A-1205/Living_Balcony/A-1205_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-1205/MasterBedroom_Balcony/A-1205_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-1401/Bedroom_Balcony/A-1401_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.82944444
+    },
+    "A-1401/Living_Balcony/A-1401_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-1401/MasterBedroom_Balcony/A-1401_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.78944444
+    },
+    "A-1402/Bedroom_Balcony/A-1402_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.80944444
+    },
+    "A-1402/Living_Balcony/A-1402_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-1403/Bedroom_Balcony/A-1403_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-1403/Living_Balcony/A-1403_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-1404/Bedroom_Balcony/A-1404_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.78944444
+    },
+    "A-1404/Living_Balcony/A-1404_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-1405/Bedroom_Balcony/A-1405_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-1405/Living_Balcony/A-1405_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-201/Bedroom_Balcony/A-201_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-201/Living_Balcony/A-201_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-201/MasterBedroom_Balcony/A-201_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-202/Living_Balcony/A-202_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-202/MasterBedroom_Balcony/A-202_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-203/Living_Balcony/A-203_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-203/MasterBedroom_Balcony/A-203_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-204/Living_Balcony/A-204_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-204/MasterBedroom_Balcony/A-204_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-205/Living_Balcony/A-205_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.75944444
+    },
+    "A-205/MasterBedroom_Balcony/A-205_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-301/Bedroom_Balcony/A-301_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-301/Living_Balcony/A-301_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-301/MasterBedroom_Balcony/A-301_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-302/Bedroom_Balcony/A-302_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-302/Living_Balcony/A-302_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-303/Bedroom_Balcony/A-303_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-303/Living_Balcony/A-303_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-304/Bedroom_Balcony/A-304_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-304/Living_Balcony/A-304_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-305/Bedroom_Balcony/A-305_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-305/Living_Balcony/A-305_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-401/Bedroom_Balcony/A-401_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-401/Living_Balcony/A-401_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-401/MasterBedroom_Balcony/A-401_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-402/Living_Balcony/A-402_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-402/MasterBedroom_Balcony/A-402_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-403/Living_Balcony/A-403_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-403/MasterBedroom_Balcony/A-403_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-404/Living_Balcony/A-404_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-404/MasterBedroom_Balcony/A-404_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.83944444
+    },
+    "A-405/Living_Balcony/A-405_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-405/MasterBedroom_Balcony/A-405_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-501/Bedroom_Balcony/A-501_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-501/Living_Balcony/A-501_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-501/MasterBedroom_Balcony/A-501_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.78944444
+    },
+    "A-502/Bedroom_Balcony/A-502_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-502/Living_Balcony/A-502_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-503/Bedroom_Balcony/A-503_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-503/Living_Balcony/A-503_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-504/Bedroom_Balcony/A-504_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-504/Living_Balcony/A-504_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-505/Bedroom_Balcony/A-505_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-505/Living_Balcony/A-505_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-601/Bedroom_Balcony/A-601_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-601/Living_Balcony/A-601_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-601/MasterBedroom_Balcony/A-601_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-602/Living_Balcony/A-602_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-602/MasterBedroom_Balcony/A-602_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "A-603/Living_Balcony/A-603_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-603/MasterBedroom_Balcony/A-603_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "A-604/Living_Balcony/A-604_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-604/MasterBedroom_Balcony/A-604_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-605/Living_Balcony/A-605_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-605/MasterBedroom_Balcony/A-605_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-701/Bedroom_Balcony/A-701_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-701/Living_Balcony/A-701_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-701/MasterBedroom_Balcony/A-701_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-702/Bedroom_Balcony/A-702_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-702/Living_Balcony/A-702_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-703/Bedroom_Balcony/A-703_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-703/Living_Balcony/A-703_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-704/Bedroom_Balcony/A-704_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-704/Living_Balcony/A-704_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-705/Bedroom_Balcony/A-705_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-705/Living_Balcony/A-705_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-801/Bedroom_Balcony/A-801_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-801/Living_Balcony/A-801_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-801/MasterBedroom_Balcony/A-801_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-802/Living_Balcony/A-802_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-802/MasterBedroom_Balcony/A-802_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "A-803/Living_Balcony/A-803_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-803/MasterBedroom_Balcony/A-803_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-804/Living_Balcony/A-804_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-804/MasterBedroom_Balcony/A-804_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.83944444
+    },
+    "A-805/Living_Balcony/A-805_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-805/MasterBedroom_Balcony/A-805_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-901/Bedroom_Balcony/A-901_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-901/Living_Balcony/A-901_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-901/MasterBedroom_Balcony/A-901_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.78944444
+    },
+    "A-902/Bedroom_Balcony/A-902_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-902/Living_Balcony/A-902_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-903/Bedroom_Balcony/A-903_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-903/Living_Balcony/A-903_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-904/Bedroom_Balcony/A-904_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-904/Living_Balcony/A-904_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-905/Bedroom_Balcony/A-905_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-905/Living_Balcony/A-905_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-G01/Bedroom_Balcony/A-G01_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.19611111,
+      "right": 0.83944444
+    },
+    "A-G01/Living_Balcony/A-G01_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-G01/MasterBedroom_Balcony/A-G01_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-G02/Living_Balcony/A-G02_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-G02/MasterBedroom_Balcony/A-G02_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-G03/Living_Balcony/A-G03_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "A-G03/MasterBedroom_Balcony/A-G03_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "A-G04/Living_Balcony/A-G04_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "A-G04/MasterBedroom_Balcony/A-G04_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "A-G05/Living_Balcony/A-G05_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "A-G05/MasterBedroom_Balcony/A-G05_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-1001/Living_Balcony/B-1001_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1001/MasterBedroom_Balcony/B-1001_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-1002/Living_Balcony/B-1002_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-1002/MasterBedroom_Balcony/B-1002_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-1003/Living_Balcony/B-1003_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-1003/MasterBedroom_Balcony/B-1003_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-1004/Living_Balcony/B-1004_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1004/MasterBedroom_Balcony/B-1004_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-1005/Living_Balcony/B-1005_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-1005/MasterBedroom_Balcony/B-1005_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-1006/Living_Balcony/B-1006_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.75944444
+    },
+    "B-1006/MasterBedroom_Balcony/B-1006_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.83944444
+    },
+    "B-101/Living_Balcony/B-101_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-101/MasterBedroom_Balcony/B-101_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-102/Bedroom_Balcony/B-102_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-102/Living_Balcony/B-102_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-103/Bedroom_Balcony/B-103_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-103/Living_Balcony/B-103_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-104/Bedroom_Balcony/B-104_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-104/Living_Balcony/B-104_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-105/Bedroom_Balcony/B-105_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-105/Living_Balcony/B-105_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-106/Bedroom_Balcony/B-106_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.67944444
+    },
+    "B-106/Living_Balcony/B-106_Living_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.79944444
+    },
+    "B-1101/Bedroom_Balcony/B-1101_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1101/Living_Balcony/B-1101_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1102/Bedroom_Balcony/B-1102_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-1102/Living_Balcony/B-1102_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1103/Bedroom_Balcony/B-1103_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-1103/Living_Balcony/B-1103_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1104/Bedroom_Balcony/B-1104_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-1104/Living_Balcony/B-1104_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1105/Bedroom_Balcony/B-1105_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1105/Living_Balcony/B-1105_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1106/Bedroom_Balcony/B-1106_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.67944444
+    },
+    "B-1106/Living_Balcony/B-1106_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1201/Living_Balcony/B-1201_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1201/MasterBedroom_Balcony/B-1201_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-1202/Living_Balcony/B-1202_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-1202/MasterBedroom_Balcony/B-1202_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-1203/Living_Balcony/B-1203_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-1203/MasterBedroom_Balcony/B-1203_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-1204/Living_Balcony/B-1204_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1204/MasterBedroom_Balcony/B-1204_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-1205/Living_Balcony/B-1205_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-1205/MasterBedroom_Balcony/B-1205_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.83944444
+    },
+    "B-1206/Living_Balcony/B-1206_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.75944444
+    },
+    "B-1206/MasterBedroom_Balcony/B-1206_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.83944444
+    },
+    "B-1401/Bedroom_Balcony/B-1401_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1401/Living_Balcony/B-1401_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1402/Bedroom_Balcony/B-1402_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-1402/Living_Balcony/B-1402_Living_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.79944444
+    },
+    "B-1403/Bedroom_Balcony/B-1403_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-1403/Living_Balcony/B-1403_Living_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.79944444
+    },
+    "B-1404/Bedroom_Balcony/B-1404_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-1404/Living_Balcony/B-1404_Living_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.79944444
+    },
+    "B-1405/Bedroom_Balcony/B-1405_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1405/Living_Balcony/B-1405_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-1406/Bedroom_Balcony/B-1406_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.69944444
+    },
+    "B-1406/Living_Balcony/B-1406_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.79944444
+    },
+    "B-201/Living_Balcony/B-201_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-201/MasterBedroom_Balcony/B-201_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-202/Living_Balcony/B-202_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-202/MasterBedroom_Balcony/B-202_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-203/Living_Balcony/B-203_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-203/MasterBedroom_Balcony/B-203_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-204/Living_Balcony/B-204_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-204/MasterBedroom_Balcony/B-204_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-205/Living_Balcony/B-205_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-205/MasterBedroom_Balcony/B-205_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-206/Living_Balcony/B-206_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.75944444
+    },
+    "B-206/MasterBedroom_Balcony/B-206_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.83944444
+    },
+    "B-301/Bedroom_Balcony/B-301_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-301/Living_Balcony/B-301_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-302/Bedroom_Balcony/B-302_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-302/Living_Balcony/B-302_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-303/Bedroom_Balcony/B-303_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-303/Living_Balcony/B-303_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-304/Bedroom_Balcony/B-304_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-304/Living_Balcony/B-304_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-305/Bedroom_Balcony/B-305_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-305/Living_Balcony/B-305_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-306/Bedroom_Balcony/B-306_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.67944444
+    },
+    "B-306/Living_Balcony/B-306_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-401/Living_Balcony/B-401_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-401/MasterBedroom_Balcony/B-401_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-402/Living_Balcony/B-402_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-402/MasterBedroom_Balcony/B-402_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-403/Living_Balcony/B-403_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-403/MasterBedroom_Balcony/B-403_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-404/Living_Balcony/B-404_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-404/MasterBedroom_Balcony/B-404_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-405/Living_Balcony/B-405_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-405/MasterBedroom_Balcony/B-405_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-406/Living_Balcony/B-406_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.75944444
+    },
+    "B-406/MasterBedroom_Balcony/B-406_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.83944444
+    },
+    "B-501/Bedroom_Balcony/B-501_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-501/Living_Balcony/B-501_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-502/Bedroom_Balcony/B-502_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-502/Living_Balcony/B-502_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-503/Bedroom_Balcony/B-503_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-503/Living_Balcony/B-503_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-504/Bedroom_Balcony/B-504_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-504/Living_Balcony/B-504_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-505/Bedroom_Balcony/B-505_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-505/Living_Balcony/B-505_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-506/Bedroom_Balcony/B-506_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.67944444
+    },
+    "B-506/Living_Balcony/B-506_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-601/Living_Balcony/B-601_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-601/MasterBedroom_Balcony/B-601_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-602/Living_Balcony/B-602_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-602/MasterBedroom_Balcony/B-602_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-603/Living_Balcony/B-603_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-603/MasterBedroom_Balcony/B-603_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-604/Living_Balcony/B-604_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-604/MasterBedroom_Balcony/B-604_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-605/Living_Balcony/B-605_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-605/MasterBedroom_Balcony/B-605_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-606/Living_Balcony/B-606_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.75944444
+    },
+    "B-606/MasterBedroom_Balcony/B-606_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.83944444
+    },
+    "B-701/Bedroom_Balcony/B-701_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-701/Living_Balcony/B-701_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-702/Bedroom_Balcony/B-702_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-702/Living_Balcony/B-702_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-703/Bedroom_Balcony/B-703_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-703/Living_Balcony/B-703_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-704/Bedroom_Balcony/B-704_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-704/Living_Balcony/B-704_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-705/Bedroom_Balcony/B-705_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-705/Living_Balcony/B-705_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-706/Bedroom_Balcony/B-706_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.67944444
+    },
+    "B-706/Living_Balcony/B-706_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-801/Living_Balcony/B-801_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-801/MasterBedroom_Balcony/B-801_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-802/Living_Balcony/B-802_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-802/MasterBedroom_Balcony/B-802_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-803/Living_Balcony/B-803_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-803/MasterBedroom_Balcony/B-803_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-804/Living_Balcony/B-804_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-804/MasterBedroom_Balcony/B-804_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-805/Living_Balcony/B-805_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-805/MasterBedroom_Balcony/B-805_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-806/Living_Balcony/B-806_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.75944444
+    },
+    "B-806/MasterBedroom_Balcony/B-806_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.83944444
+    },
+    "B-901/Bedroom_Balcony/B-901_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-901/Living_Balcony/B-901_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-902/Bedroom_Balcony/B-902_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-902/Living_Balcony/B-902_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-903/Bedroom_Balcony/B-903_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-903/Living_Balcony/B-903_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-904/Bedroom_Balcony/B-904_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "B-904/Living_Balcony/B-904_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-905/Bedroom_Balcony/B-905_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-905/Living_Balcony/B-905_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-906/Bedroom_Balcony/B-906_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.67944444
+    },
+    "B-906/Living_Balcony/B-906_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-G01/Living_Balcony/B-G01_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-G01/MasterBedroom_Balcony/B-G01_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-G02/Living_Balcony/B-G02_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-G02/MasterBedroom_Balcony/B-G02_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-G03/Living_Balcony/B-G03_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-G03/MasterBedroom_Balcony/B-G03_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-G04/Living_Balcony/B-G04_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "B-G04/MasterBedroom_Balcony/B-G04_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "B-G05/Living_Balcony/B-G05_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "B-G05/MasterBedroom_Balcony/B-G05_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "B-G06/Living_Balcony/B-G06_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.75944444
+    },
+    "B-G06/MasterBedroom_Balcony/B-G06_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.83944444
+    },
+    "C-1001/Living_Balcony/C-1001_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-1001/MasterBedroom_Balcony/C-1001_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-1002/Living_Balcony/C-1002_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1002/MasterBedroom_Balcony/C-1002_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-1003/Living_Balcony/C-1003_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-1003/MasterBedroom_Balcony/C-1003_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1004/Living_Balcony/C-1004_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1004/MasterBedroom_Balcony/C-1004_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1005/Bedroom_Balcony/C-1005_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1005/Living_Balcony/C-1005_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "C-1005/MasterBedroom_Balcony/C-1005_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-101/Living_Balcony/C-101_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-101/MasterBedroom_Balcony/C-101_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-102/Bedroom_Balcony/C-102_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-102/Living_Balcony/C-102_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-103/Bedroom_Balcony/C-103_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-103/Living_Balcony/C-103_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-104/Bedroom_Balcony/C-104_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-104/Living_Balcony/C-104_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-105/Bedroom_Balcony/C-105_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-105/Living_Balcony/C-105_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "C-105/MasterBedroom_Balcony/C-105_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1101/Bedroom_Balcony/C-1101_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1101/Living_Balcony/C-1101_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1102/Bedroom_Balcony/C-1102_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1102/Living_Balcony/C-1102_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1103/Bedroom_Balcony/C-1103_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-1103/Living_Balcony/C-1103_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1104/Bedroom_Balcony/C-1104_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-1104/Living_Balcony/C-1104_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1105/Bedroom_Balcony/C-1105_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-1105/Living_Balcony/C-1105_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1105/MasterBedroom_Balcony/C-1105_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1201/Living_Balcony/C-1201_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-1201/MasterBedroom_Balcony/C-1201_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.83944444
+    },
+    "C-1202/Living_Balcony/C-1202_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1202/MasterBedroom_Balcony/C-1202_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.83944444
+    },
+    "C-1203/Living_Balcony/C-1203_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-1203/MasterBedroom_Balcony/C-1203_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1204/Living_Balcony/C-1204_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1204/MasterBedroom_Balcony/C-1204_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1205/Bedroom_Balcony/C-1205_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1205/Living_Balcony/C-1205_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "C-1205/MasterBedroom_Balcony/C-1205_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1401/Bedroom_Balcony/C-1401_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1401/Living_Balcony/C-1401_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.79944444
+    },
+    "C-1402/Bedroom_Balcony/C-1402_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-1402/Living_Balcony/C-1402_Living_Balcony_Drone_Composite": {
+      "left": 0.23611111,
+      "right": 0.79944444
+    },
+    "C-1403/Bedroom_Balcony/C-1403_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1403/Living_Balcony/C-1403_Living_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.79944444
+    },
+    "C-1404/Bedroom_Balcony/C-1404_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1404/Living_Balcony/C-1404_Living_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.79944444
+    },
+    "C-1405/Bedroom_Balcony/C-1405_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-1405/Living_Balcony/C-1405_Living_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.79944444
+    },
+    "C-1405/MasterBedroom_Balcony/C-1405_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-201/Living_Balcony/C-201_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-201/MasterBedroom_Balcony/C-201_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-202/Living_Balcony/C-202_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-202/MasterBedroom_Balcony/C-202_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-203/Living_Balcony/C-203_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-203/MasterBedroom_Balcony/C-203_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-204/Living_Balcony/C-204_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-204/MasterBedroom_Balcony/C-204_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-205/Bedroom_Balcony/C-205_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-205/Living_Balcony/C-205_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "C-205/MasterBedroom_Balcony/C-205_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-301/Bedroom_Balcony/C-301_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-301/Living_Balcony/C-301_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-302/Bedroom_Balcony/C-302_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-302/Living_Balcony/C-302_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-303/Bedroom_Balcony/C-303_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-303/Living_Balcony/C-303_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-304/Bedroom_Balcony/C-304_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-304/Living_Balcony/C-304_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-305/Bedroom_Balcony/C-305_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-305/Living_Balcony/C-305_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-305/MasterBedroom_Balcony/C-305_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-401/Living_Balcony/C-401_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-401/MasterBedroom_Balcony/C-401_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-402/Living_Balcony/C-402_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-402/MasterBedroom_Balcony/C-402_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-403/Living_Balcony/C-403_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-403/MasterBedroom_Balcony/C-403_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-404/Living_Balcony/C-404_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-404/MasterBedroom_Balcony/C-404_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-405/Bedroom_Balcony/C-405_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-405/Living_Balcony/C-405_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "C-405/MasterBedroom_Balcony/C-405_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-501/Bedroom_Balcony/C-501_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-501/Living_Balcony/C-501_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-502/Bedroom_Balcony/C-502_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-502/Living_Balcony/C-502_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-503/Bedroom_Balcony/C-503_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-503/Living_Balcony/C-503_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-504/Bedroom_Balcony/C-504_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-504/Living_Balcony/C-504_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-505/Bedroom_Balcony/C-505_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-505/Living_Balcony/C-505_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "C-505/MasterBedroom_Balcony/C-505_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-601/Living_Balcony/C-601_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-601/MasterBedroom_Balcony/C-601_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-602/Living_Balcony/C-602_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-602/MasterBedroom_Balcony/C-602_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-603/Living_Balcony/C-603_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-603/MasterBedroom_Balcony/C-603_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-604/Living_Balcony/C-604_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-604/MasterBedroom_Balcony/C-604_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-605/Bedroom_Balcony/C-605_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-605/Living_Balcony/C-605_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "C-605/MasterBedroom_Balcony/C-605_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-701/Bedroom_Balcony/C-701_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-701/Living_Balcony/C-701_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-702/Bedroom_Balcony/C-702_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-702/Living_Balcony/C-702_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-703/Bedroom_Balcony/C-703_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-703/Living_Balcony/C-703_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-704/Bedroom_Balcony/C-704_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-704/Living_Balcony/C-704_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-705/Bedroom_Balcony/C-705_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-705/Living_Balcony/C-705_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-705/MasterBedroom_Balcony/C-705_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-801/Living_Balcony/C-801_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-801/MasterBedroom_Balcony/C-801_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-802/Living_Balcony/C-802_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-802/MasterBedroom_Balcony/C-802_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-803/Living_Balcony/C-803_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-803/MasterBedroom_Balcony/C-803_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-804/Living_Balcony/C-804_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-804/MasterBedroom_Balcony/C-804_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-805/Bedroom_Balcony/C-805_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-805/Living_Balcony/C-805_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "C-805/MasterBedroom_Balcony/C-805_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-901/Bedroom_Balcony/C-901_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-901/Living_Balcony/C-901_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-902/Bedroom_Balcony/C-902_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-902/Living_Balcony/C-902_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-903/Bedroom_Balcony/C-903_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-903/Living_Balcony/C-903_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-904/Bedroom_Balcony/C-904_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-904/Living_Balcony/C-904_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-905/Bedroom_Balcony/C-905_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.20611111,
+      "right": 0.82944444
+    },
+    "C-905/Living_Balcony/C-905_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-905/MasterBedroom_Balcony/C-905_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-G01/Living_Balcony/C-G01_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-G01/MasterBedroom_Balcony/C-G01_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-G02/Living_Balcony/C-G02_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-G02/MasterBedroom_Balcony/C-G02_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "C-G03/Living_Balcony/C-G03_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.77944444
+    },
+    "C-G03/MasterBedroom_Balcony/C-G03_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-G04/Living_Balcony/C-G04_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "C-G04/MasterBedroom_Balcony/C-G04_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-G05/Bedroom_Balcony/C-G05_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "C-G05/Living_Balcony/C-G05_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "C-G05/MasterBedroom_Balcony/C-G05_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1001/Living_Balcony/D-1001_Living_Balcony_Drone_Composite": {
+      "left": 0.27611111,
+      "right": 0.79944444
+    },
+    "D-1001/MasterBedroom_Balcony/D-1001_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1002/Living_Balcony/D-1002_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-1002/MasterBedroom_Balcony/D-1002_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1003/Living_Balcony/D-1003_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-1003/MasterBedroom_Balcony/D-1003_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1004/Bedroom_Balcony/D-1004_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1004/Living_Balcony/D-1004_Living_Balcony_Drone_Composite": {
+      "left": 0.25611111,
+      "right": 0.79944444
+    },
+    "D-1004/MasterBedroom_Balcony/D-1004_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1005/Living_Balcony/D-1005_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-1005/MasterBedroom_Balcony/D-1005_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-101/Bedroom_Balcony/D-101_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.83944444
+    },
+    "D-101/Living_Balcony/D-101_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-102/Bedroom_Balcony/D-102_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-102/Living_Balcony/D-102_Living_Balcony_Drone_Composite": {
+      "left": 0.27611111,
+      "right": 0.79944444
+    },
+    "D-103/Bedroom_Balcony/D-103_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-103/Living_Balcony/D-103_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-104/Bedroom_Balcony/D-104_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-104/Living_Balcony/D-104_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-104/MasterBedroom_Balcony/D-104_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-105/Living_Balcony/D-105_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-105/MasterBedroom_Balcony/D-105_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1101/Bedroom_Balcony/D-1101_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.82944444
+    },
+    "D-1101/Living_Balcony/D-1101_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-1102/Bedroom_Balcony/D-1102_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1102/Living_Balcony/D-1102_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-1103/Bedroom_Balcony/D-1103_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1103/Living_Balcony/D-1103_Living_Balcony_Drone_Composite": {
+      "left": 0.27611111,
+      "right": 0.79944444
+    },
+    "D-1104/Bedroom_Balcony/D-1104_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1104/Living_Balcony/D-1104_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-1104/MasterBedroom_Balcony/D-1104_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1105/Bedroom_Balcony/D-1105_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1105/Living_Balcony/D-1105_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-1201/Living_Balcony/D-1201_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-1201/MasterBedroom_Balcony/D-1201_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1202/Living_Balcony/D-1202_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-1202/MasterBedroom_Balcony/D-1202_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1203/Living_Balcony/D-1203_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-1203/MasterBedroom_Balcony/D-1203_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1204/Bedroom_Balcony/D-1204_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1204/Living_Balcony/D-1204_Living_Balcony_Drone_Composite": {
+      "left": 0.27611111,
+      "right": 0.79944444
+    },
+    "D-1204/MasterBedroom_Balcony/D-1204_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1205/Living_Balcony/D-1205_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-1205/MasterBedroom_Balcony/D-1205_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1401/Bedroom_Balcony/D-1401_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.82944444
+    },
+    "D-1401/Living_Balcony/D-1401_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-1402/Bedroom_Balcony/D-1402_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1402/Living_Balcony/D-1402_Living_Balcony_Drone_Composite": {
+      "left": 0.27611111,
+      "right": 0.79944444
+    },
+    "D-1403/Bedroom_Balcony/D-1403_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1403/Living_Balcony/D-1403_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-1404/Bedroom_Balcony/D-1404_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1404/Living_Balcony/D-1404_Living_Balcony_Drone_Composite": {
+      "left": 0.24611111,
+      "right": 0.79944444
+    },
+    "D-1404/MasterBedroom_Balcony/D-1404_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1405/Bedroom_Balcony/D-1405_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-1405/Living_Balcony/D-1405_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-201/Living_Balcony/D-201_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-201/MasterBedroom_Balcony/D-201_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-202/Living_Balcony/D-202_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-202/MasterBedroom_Balcony/D-202_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-203/Living_Balcony/D-203_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-203/MasterBedroom_Balcony/D-203_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-204/Bedroom_Balcony/D-204_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-204/Living_Balcony/D-204_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-204/MasterBedroom_Balcony/D-204_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-205/Living_Balcony/D-205_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-205/MasterBedroom_Balcony/D-205_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-301/Bedroom_Balcony/D-301_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.82944444
+    },
+    "D-301/Living_Balcony/D-301_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-302/Bedroom_Balcony/D-302_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-302/Living_Balcony/D-302_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-303/Bedroom_Balcony/D-303_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-303/Living_Balcony/D-303_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-304/Bedroom_Balcony/D-304_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-304/Living_Balcony/D-304_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-304/MasterBedroom_Balcony/D-304_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-305/Bedroom_Balcony/D-305_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-305/Living_Balcony/D-305_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-401/Living_Balcony/D-401_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-401/MasterBedroom_Balcony/D-401_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-402/Living_Balcony/D-402_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-402/MasterBedroom_Balcony/D-402_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-403/Living_Balcony/D-403_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-403/MasterBedroom_Balcony/D-403_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-404/Bedroom_Balcony/D-404_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-404/Living_Balcony/D-404_Living_Balcony_Drone_Composite": {
+      "left": 0.27611111,
+      "right": 0.79944444
+    },
+    "D-404/MasterBedroom_Balcony/D-404_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-405/Living_Balcony/D-405_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-405/MasterBedroom_Balcony/D-405_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-501/Bedroom_Balcony/D-501_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.82944444
+    },
+    "D-501/Living_Balcony/D-501_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-502/Bedroom_Balcony/D-502_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-502/Living_Balcony/D-502_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-503/Bedroom_Balcony/D-503_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-503/Living_Balcony/D-503_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-504/Bedroom_Balcony/D-504_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-504/Living_Balcony/D-504_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-504/MasterBedroom_Balcony/D-504_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-505/Bedroom_Balcony/D-505_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-505/Living_Balcony/D-505_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-601/Living_Balcony/D-601_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-601/MasterBedroom_Balcony/D-601_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-602/Living_Balcony/D-602_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-602/MasterBedroom_Balcony/D-602_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-603/Living_Balcony/D-603_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-603/MasterBedroom_Balcony/D-603_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-604/Bedroom_Balcony/D-604_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-604/Living_Balcony/D-604_Living_Balcony_Drone_Composite": {
+      "left": 0.27611111,
+      "right": 0.79944444
+    },
+    "D-604/MasterBedroom_Balcony/D-604_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-605/Living_Balcony/D-605_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-605/MasterBedroom_Balcony/D-605_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-701/Bedroom_Balcony/D-701_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.82944444
+    },
+    "D-701/Living_Balcony/D-701_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-702/Bedroom_Balcony/D-702_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-702/Living_Balcony/D-702_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-703/Bedroom_Balcony/D-703_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-703/Living_Balcony/D-703_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-704/Bedroom_Balcony/D-704_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-704/Living_Balcony/D-704_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-704/MasterBedroom_Balcony/D-704_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-705/Bedroom_Balcony/D-705_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-705/Living_Balcony/D-705_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-801/Living_Balcony/D-801_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-801/MasterBedroom_Balcony/D-801_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-802/Living_Balcony/D-802_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-802/MasterBedroom_Balcony/D-802_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-803/Living_Balcony/D-803_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-803/MasterBedroom_Balcony/D-803_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-804/Bedroom_Balcony/D-804_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-804/Living_Balcony/D-804_Living_Balcony_Drone_Composite": {
+      "left": 0.27611111,
+      "right": 0.79944444
+    },
+    "D-804/MasterBedroom_Balcony/D-804_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-805/Living_Balcony/D-805_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-805/MasterBedroom_Balcony/D-805_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-901/Bedroom_Balcony/D-901_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.22611111,
+      "right": 0.82944444
+    },
+    "D-901/Living_Balcony/D-901_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-902/Bedroom_Balcony/D-902_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-902/Living_Balcony/D-902_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-903/Bedroom_Balcony/D-903_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-903/Living_Balcony/D-903_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-904/Bedroom_Balcony/D-904_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-904/Living_Balcony/D-904_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-904/MasterBedroom_Balcony/D-904_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-905/Bedroom_Balcony/D-905_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-905/Living_Balcony/D-905_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-G01/Living_Balcony/D-G01_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-G01/MasterBedroom_Balcony/D-G01_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-G02/Living_Balcony/D-G02_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-G02/MasterBedroom_Balcony/D-G02_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-G03/Living_Balcony/D-G03_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.79944444
+    },
+    "D-G03/MasterBedroom_Balcony/D-G03_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-G04/Bedroom_Balcony/D-G04_Bedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-G04/Living_Balcony/D-G04_Living_Balcony_Drone_Composite": {
+      "left": 0.28611111,
+      "right": 0.79944444
+    },
+    "D-G04/MasterBedroom_Balcony/D-G04_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    },
+    "D-G05/Living_Balcony/D-G05_Living_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.75944444
+    },
+    "D-G05/MasterBedroom_Balcony/D-G05_MasterBedroom_Balcony_Drone_Composite": {
+      "left": 0.21611111,
+      "right": 0.82944444
+    }
+  }
+}
+

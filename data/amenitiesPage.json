@@ -1,0 +1,119 @@
+{
+  "eyebrow": "Amenities",
+  "title": "Amenities",
+  "description": "Explore the wellness, recreation, and shared spaces at AIRA by Ranav.",
+  "summary": "4K amenity films with full-resolution first-frame previews.",
+  "items": [
+    {
+      "id": "swimming-pool",
+      "title": "Swimming Pool",
+      "category": "Wellness",
+      "shortDescription": "A waterside setting for swimming and relaxation.",
+      "details": "A waterside setting for swimming and relaxation.",
+      "videoSrc": "https://cdn.sthyra.com/RANAV/AIRA/Videos/amenity-videos/swimming-pool.mp4",
+      "thumbnailSrc": "https://cdn.sthyra.com/RANAV/AIRA/Images/first-frames/swimming-pool.avif",
+      "tags": [
+        "Swimming",
+        "Wellness"
+      ]
+    },
+    {
+      "id": "fitness-studio",
+      "title": "Fitness Studio",
+      "category": "Wellness",
+      "shortDescription": "A dedicated indoor space for everyday fitness.",
+      "details": "A dedicated indoor space for everyday fitness.",
+      "videoSrc": "https://cdn.sthyra.com/RANAV/AIRA/Videos/amenity-videos/fitness-studio.mp4",
+      "thumbnailSrc": "https://cdn.sthyra.com/RANAV/AIRA/Images/first-frames/fitness-studio.avif",
+      "tags": [
+        "Fitness",
+        "Wellness",
+        "Indoor"
+      ]
+    },
+    {
+      "id": "billiards",
+      "title": "Billiards",
+      "category": "Recreation",
+      "shortDescription": "An indoor setting for a relaxed game of billiards.",
+      "details": "An indoor setting for a relaxed game of billiards.",
+      "videoSrc": "https://cdn.sthyra.com/RANAV/AIRA/Videos/amenity-videos/billiards.mp4",
+      "thumbnailSrc": "https://cdn.sthyra.com/RANAV/AIRA/Images/first-frames/billiards.avif",
+      "tags": [
+        "Billiards",
+        "Recreation",
+        "Indoor"
+      ]
+    },
+    {
+      "id": "kids-indoor-play-room",
+      "title": "Kids’ Indoor Play Room",
+      "category": "Recreation",
+      "shortDescription": "An indoor play space for children.",
+      "details": "An indoor play space for children.",
+      "videoSrc": "https://cdn.sthyra.com/RANAV/AIRA/Videos/amenity-videos/kids-indoor-play-room.mp4",
+      "thumbnailSrc": "https://cdn.sthyra.com/RANAV/AIRA/Images/first-frames/kids-indoor-play-room.avif",
+      "tags": [
+        "Children",
+        "Play",
+        "Indoor"
+      ]
+    },
+    {
+      "id": "lounge",
+      "title": "Lounge",
+      "category": "Leisure",
+      "shortDescription": "A shared setting for conversation and quiet moments.",
+      "details": "A shared setting for conversation and quiet moments.",
+      "videoSrc": "https://cdn.sthyra.com/RANAV/AIRA/Videos/amenity-videos/lounge.mp4",
+      "thumbnailSrc": "https://cdn.sthyra.com/RANAV/AIRA/Images/first-frames/lounge.avif",
+      "tags": [
+        "Lounge",
+        "Leisure",
+        "Indoor"
+      ]
+    },
+    {
+      "id": "multipurpose-court",
+      "title": "Multipurpose Court",
+      "category": "Sport",
+      "shortDescription": "An outdoor court for games and recreation.",
+      "details": "An outdoor court for games and recreation.",
+      "videoSrc": "https://cdn.sthyra.com/RANAV/AIRA/Videos/amenity-videos/multipurpose-court.mp4",
+      "thumbnailSrc": "https://cdn.sthyra.com/RANAV/AIRA/Images/first-frames/multipurpose-court.avif",
+      "tags": [
+        "Sport",
+        "Games",
+        "Outdoor"
+      ]
+    },
+    {
+      "id": "outdoor-play-area",
+      "title": "Outdoor Play Area",
+      "category": "Recreation",
+      "shortDescription": "An outdoor space for children to play.",
+      "details": "An outdoor space for children to play.",
+      "videoSrc": "https://cdn.sthyra.com/RANAV/AIRA/Videos/amenity-videos/outdoor-play-area.mp4",
+      "thumbnailSrc": "https://cdn.sthyra.com/RANAV/AIRA/Images/first-frames/outdoor-play-area.avif",
+      "tags": [
+        "Children",
+        "Play",
+        "Outdoor"
+      ]
+    },
+    {
+      "id": "sit-out",
+      "title": "Sit-out",
+      "category": "Leisure",
+      "shortDescription": "An outdoor setting for a quiet pause.",
+      "details": "An outdoor setting for a quiet pause.",
+      "videoSrc": "https://cdn.sthyra.com/RANAV/AIRA/Videos/amenity-videos/sit-out.mp4",
+      "thumbnailSrc": "https://cdn.sthyra.com/RANAV/AIRA/Images/first-frames/sit-out.avif",
+      "tags": [
+        "Seating",
+        "Leisure",
+        "Outdoor"
+      ]
+    }
+  ]
+}

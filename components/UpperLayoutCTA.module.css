@@ -1,0 +1,64 @@
+/* Use the sidebar's warm glass finish without changing the top bar layout. */
+.surface {
+  border-color: #fff9e8a3;
+  background: linear-gradient(100deg, #fffaf045, transparent 16%, transparent 82%, #fff1d830),
+    radial-gradient(ellipse at 15% 0, #fff9e954, transparent 45%),
+    linear-gradient(160deg, #e9ddcc9c, #cbb79e94 48%, #ad957d91 80%, #e3cfb9a1);
+  color: #fff;
+  box-shadow: inset 1px 1px 2px #ffffffe0, inset -1px -1px 3px #fff0d499, 0 5px 22px #59463624;
+  -webkit-backdrop-filter: blur(22px) saturate(.85);
+  backdrop-filter: blur(22px) saturate(.85);
+}
+
+.control {
+  border-color: transparent;
+  background: transparent;
+  color: #fff;
+  box-shadow: none;
+}
+
+.control:hover {
+  border-color: #fff3dd8c;
+  background: #f6e7d438;
+}
+
+.active {
+  border-color: #fff3dd8c;
+  background: #f6e7d438;
+  box-shadow: inset 0 1px 2px #fff8eb99, 0 2px 8px #604c3b12;
+}
+
+.surface .active {
+  border-radius: 50%;
+}
+
+.foreground {
+  color: #fff;
+  filter: drop-shadow(0 1px 1px #604c3b66);
+}
+
+.surface a:focus-visible, .surface button:focus-visible {
+  outline: 2px solid #fff3dd;
+  outline-offset: -2px;
+  border-radius: .9rem;
+}
+
+/* Hide during route loading, pano preparation, and the preloader's exit fade.
+   Visibility also keeps the links out of keyboard navigation while loading. */
+.exteriorNavigation { visibility: hidden; }
+:global(body:has([data-exterior-navigation-ready="true"]):not(:has([data-aira-exterior-preloader]))) .exteriorNavigation {
+  visibility: visible;
+}
+
+/* Leave the exterior scene-menu button clear on narrow screens. */
+@media (max-width: 640px) {
+  .walkthroughPosition { top: max(76px, calc(env(safe-area-inset-top) + 64px)); }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .surface { background: #aa9580; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .surface { background: #aa9580; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}

@@ -1,0 +1,63 @@
+{
+  "source": "Labels transcribed from Whispers of Trees - Corrected Transparent Unit Plans, v3-corrected. These are image annotations, not independently surveyed measurements.",
+  "roomNames": {
+    "foyer": "Foyer", "living": "Living / Dining", "kitchen": "Kitchen", "utility": "Utility",
+    "study": "Study / Home Office", "master": "Master Bedroom", "bed1": "Bedroom", "bed2": "Bedroom", "bed3": "Bedroom",
+    "wardrobe": "Walk-in Wardrobe", "toilet1": "Toilet", "toilet2": "Toilet", "toilet3": "Toilet", "toilet4": "Toilet"
+  },
+  "sets": {
+    "a4": {
+      "foyer": "8′4″ × 5′7″", "living": "23′0″ × 16′0″", "kitchen": "12′6″ × 9′0″", "utility": "9′0″ × 5′0″",
+      "study": "10′0″ × 9′0″", "master": "16′0″ × 12′0″", "bed1": "12′0″ × 11′0″", "bed2": "13′0″ × 11′0″", "bed3": "13′0″ × 11′0″",
+      "wardrobe": "9′0″ × 5′4″", "toilet1": "9′0″ × 6′0″", "toilet2": "8′0″ × 5′0″", "toilet3": "8′0″ × 5′0″", "toilet4": "8′0″ × 5′0″"
+    },
+    "c4": {
+      "foyer": "9′0″ × 5′2″", "living": "23′0″ × 16′0″", "kitchen": "12′2″ × 9′0″", "utility": "9′0″ × 5′0″",
+      "study": "10′0″ × 9′0″", "master": "16′0″ × 12′0″", "bed1": "12′0″ × 11′0″", "bed2": "13′0″ × 11′0″", "bed3": "13′0″ × 11′0″",
+      "wardrobe": "9′0″ × 5′4″", "toilet1": "9′0″ × 6′0″", "toilet2": "8′0″ × 5′0″", "toilet3": "8′0″ × 5′0″", "toilet4": "8′0″ × 5′0″"
+    },
+    "a3": {
+      "foyer": "9′0″ × 5′0″", "living": "21′0″ × 15′0″", "kitchen": "11′0″ × 9′0″", "utility": "8′8″ × 4′6″",
+      "master": "15′0″ × 12′0″", "bed1": "11′0″ × 11′0″", "bed2": "13′0″ × 11′10″", "wardrobe": "9′0″ × 5′4″",
+      "toilet1": "9′0″ × 6′0″", "toilet2": "8′0″ × 5′0″", "toilet3": "8′0″ × 5′0″"
+    },
+    "aStudy3": {
+      "foyer": "9′0″ × 5′2″", "living": "22′0″ × 16′0″", "kitchen": "11′8″ × 9′0″", "utility": "9′0″ × 4′6″", "study": "9′0″ × 8′0″",
+      "master": "16′0″ × 11′6″", "bed1": "12′0″ × 11′0″", "bed2": "16′0″ × 11′1″", "wardrobe": "9′0″ × 5′5″",
+      "toilet1": "9′0″ × 6′0″", "toilet2": "8′0″ × 5′0″", "toilet3": "9′0″ × 5′0″"
+    },
+    "bStudy3": {
+      "foyer": "9′0″ × 5′2″", "living": "22′0″ × 16′0″", "kitchen": "12′0″ × 9′0″", "utility": "9′0″ × 4′6″", "study": "9′0″ × 8′0″",
+      "master": "16′0″ × 11′6″", "bed1": "12′0″ × 11′0″", "bed2": "16′0″ × 11′1″", "wardrobe": "9′0″ × 5′4″",
+      "toilet1": "9′0″ × 6′0″", "toilet2": "8′0″ × 5′0″", "toilet3": "8′0″ × 5′0″"
+    },
+    "dStudy3": {
+      "foyer": "9′0″ × 5′2″", "living": "22′0″ × 16′0″", "kitchen": "12′0″ × 9′0″", "utility": "9′0″ × 4′6″", "study": "9′0″ × 8′0″",
+      "master": "16′0″ × 11′6″", "bed1": "12′0″ × 11′0″", "bed2": "16′0″ × 11′1″", "wardrobe": "9′0″ × 5′5″",
+      "toilet1": "9′0″ × 6′0″", "toilet2": "8′0″ × 5′0″", "toilet3": "9′0″ × 5′0″"
+    },
+    "b3": {
+      "foyer": "9′0″ × 5′0″", "living": "20′0″ × 14′0″", "kitchen": "10′0″ × 9′0″", "utility": "8′8″ × 4′6″",
+      "master": "15′0″ × 11′6″", "bed1": "11′0″ × 10′0″", "bed2": "12′0″ × 11′10″", "wardrobe": "5′4″ × 5′0″",
+      "toilet1": "8′0″ × 5′0″", "toilet2": "8′0″ × 5′0″", "toilet3": "8′0″ × 5′0″"
+    },
+    "b6": {
+      "foyer": "9′0″ × 5′0″", "living": "20′0″ × 14′0″", "kitchen": "10′0″ × 9′0″", "utility": "9′0″ × 4′6″",
+      "master": "14′0″ × 11′6″", "bed1": "11′0″ × 10′0″", "bed2": "13′0″ × 11′0″",
+      "toilet1": "8′0″ × 5′0″", "toilet2": "8′0″ × 5′0″", "toilet3": "9′0″ × 5′0″"
+    },
+    "upper3": {
+      "foyer": "9′0″ × 5′2″", "living": "21′0″ × 15′0″", "kitchen": "11′0″ × 9′0″", "utility": "9′0″ × 4′6″",
+      "master": "16′0″ × 11′6″", "bed1": "11′0″ × 11′0″", "bed2": "15′0″ × 11′1″", "wardrobe": "9′0″ × 5′4″",
+      "toilet1": "9′0″ × 6′0″", "toilet2": "8′0″ × 5′0″", "toilet3": "8′0″ × 5′0″"
+    },
+    "a2": {
+      "foyer": "6′0″ × 5′2″", "living": "20′0″ × 10′6″", "kitchen": "11′9″ × 11′0″", "utility": "5′2″ × 4′6″",
+      "master": "12′2″ × 11′6″", "bed1": "12′2″ × 10′2″", "toilet1": "9′10″ × 3′11″", "toilet2": "9′11″ × 5′8″"
+    },
+    "b2": {
+      "foyer": "7′0″ × 5′8″", "living": "20′0″ × 10′6″", "kitchen": "12′0″ × 11′8″", "utility": "5′8″ × 4′6″",
+      "master": "13′10″ × 11′6″", "bed1": "13′10″ × 11′2″", "toilet1": "9′0″ × 3′11″", "toilet2": "8′0″ × 5′0″"
+    }
+  }
+}

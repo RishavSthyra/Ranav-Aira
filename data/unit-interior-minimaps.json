@@ -1,0 +1,726 @@
+{
+  "version": 1,
+  "registration": "Foyer-width scale and entrance alignment with a 75 cm inset; D tower coordinates rotated -13 degrees. Visually reviewed on the supplied corrected unit plans. Positions are approximate navigation aids, not survey measurements.",
+  "plans": {
+    "P01": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 01 - 4BHK 4T Type 1 - Ground + Even Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08974171087031198,
+          "y": 0,
+          "offset": 668.4072578725719
+        },
+        "top": {
+          "x": 0,
+          "y": 0.042234692678340575,
+          "offset": 339.85701169350097
+        }
+      }
+    },
+    "P02": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 01 - 4BHK 4T Type 1 - First + Odd Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08678838698129607,
+          "y": 0,
+          "offset": 646.5847607236208
+        },
+        "top": {
+          "x": 0,
+          "y": 0.04003114349512281,
+          "offset": 322.19317928076157
+        }
+      }
+    },
+    "P03": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 02 - 3BHK 3T Type 1 - Ground + Even Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.054543963254593174,
+          "y": 0,
+          "offset": 314.0530265748031
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09313803757454543,
+          "offset": 759.6255010546307
+        }
+      }
+    },
+    "P04": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 02 - 3BHK 3T Type 1 - First + Odd Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05495406824146982,
+          "y": 0,
+          "offset": 315.720718503937
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09363845493754173,
+          "offset": 763.5443133506075
+        }
+      }
+    },
+    "P05": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 03 - 3BHK 3T Type 1a - Ground + Even Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.054543963254593174,
+          "y": 0,
+          "offset": 214.91031003937007
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09313803757454543,
+          "offset": 758.9803275657778
+        }
+      }
+    },
+    "P06": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 03 - 3BHK 3T Type 1a - First + Odd Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.054543963254593174,
+          "y": 0,
+          "offset": 214.59781003937007
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09293966049770935,
+          "offset": 757.7897411385877
+        }
+      }
+    },
+    "P07": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 04 - 3.5BHK 3T Type 1 - Ground + Even Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05437198374396749,
+          "y": 0,
+          "offset": 208.81564325628653
+        },
+        "top": {
+          "x": 0,
+          "y": 0.07981208622967705,
+          "offset": 552.1424942849886
+        }
+      }
+    },
+    "P08": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 04 - 3.5BHK 3T Type 1 - First + Odd Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05397510795021591,
+          "y": 0,
+          "offset": 208.43667449834902
+        },
+        "top": {
+          "x": 0,
+          "y": 0.08653323919874294,
+          "offset": 599.853173453842
+        }
+      }
+    },
+    "P09": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 05 - 2BHK 2T Type 1 - Ground Floor - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.07636616580422703,
+          "y": 0,
+          "offset": 490.1366954367895
+        },
+        "top": {
+          "x": 0,
+          "y": 0.0730251460502921,
+          "offset": 507.1047910845822
+        }
+      }
+    },
+    "P10": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 05 - 2BHK 2T Type 1 - First Floor - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.07653109768760255,
+          "y": 0,
+          "offset": 491.0001828472712
+        },
+        "top": {
+          "x": 0,
+          "y": 0.07342202184404369,
+          "offset": 509.5194231013462
+        }
+      }
+    },
+    "P11": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 05 - 3BHK 3T Type 4 - Second + Even Floors - North - Special.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.055562611125222254,
+          "y": 0,
+          "offset": 345.85648971297945
+        },
+        "top": {
+          "x": 0,
+          "y": 0.0882822023836699,
+          "offset": 610.9012629147404
+        }
+      }
+    },
+    "P12": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 05 - 3BHK 3T Type 4 - Third + Odd Floors - North - Special.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05516573533147066,
+          "y": 0,
+          "offset": 343.55394335788674
+        },
+        "top": {
+          "x": 0,
+          "y": 0.0888873882480897,
+          "offset": 615.5228202702125
+        }
+      }
+    },
+    "P13": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 01 - 2BHK 2T Type 2 - Ground Floor - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08871652339848161,
+          "y": 0,
+          "offset": 169.53915854769048
+        },
+        "top": {
+          "x": 0,
+          "y": 0.08322718851320056,
+          "offset": 576.3755355488652
+        }
+      }
+    },
+    "P14": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 01 - 2BHK 2T Type 2 - First Floor - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08842754780347495,
+          "y": 0,
+          "offset": 169.27944660211048
+        },
+        "top": {
+          "x": 0,
+          "y": 0.08395090319592403,
+          "offset": 580.0085977304307
+        }
+      }
+    },
+    "P15": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 01 - 3.5BHK 3T Type 2 - Second + Even Floors - North - Special.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05437198374396749,
+          "y": 0,
+          "offset": 105.84467075184149
+        },
+        "top": {
+          "x": 0,
+          "y": 0.08025385054460146,
+          "offset": 553.4413202590243
+        }
+      }
+    },
+    "P16": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 01 - 3.5BHK 3T Type 2 - Third + Odd Floors - North - Special.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05476885953771909,
+          "y": 0,
+          "offset": 105.99819024638049
+        },
+        "top": {
+          "x": 0,
+          "y": 0.08780578683401857,
+          "offset": 606.4998170076501
+        }
+      }
+    },
+    "P17": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 02 - 3BHK 3T Type 2 - Ground + Even Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05700459317585302,
+          "y": 0,
+          "offset": 118.87159612860894
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09540517686335233,
+          "offset": 775.2103718468246
+        }
+      }
+    },
+    "P18": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 02 - 3BHK 3T Type 2 - First + Odd Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05700459317585302,
+          "y": 0,
+          "offset": 118.37159612860893
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09530548493350557,
+          "offset": 774.4003296609867
+        }
+      }
+    },
+    "P19": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 03 - 3BHK 3T Type 1 - Ground + Even Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.054543963254593174,
+          "y": 0,
+          "offset": -11.683521981627294
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09313803757454543,
+          "offset": 759.2519685039371
+        }
+      }
+    },
+    "P20": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 03 - 3BHK 3T Type 1 - First + Odd Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.054543963254593174,
+          "y": 0,
+          "offset": -11.996021981627294
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09293966049770935,
+          "offset": 758.2737960470596
+        }
+      }
+    },
+    "P21": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 04 - 3BHK 3T Type 2a - Ground + Even Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05476885953771909,
+          "y": 0,
+          "offset": -117.0042068834138
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09185552962300894,
+          "offset": 749.6824860526032
+        }
+      }
+    },
+    "P22": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 04 - 3BHK 3T Type 2a - First + Odd Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05476885953771909,
+          "y": 0,
+          "offset": -117.19170688341379
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09204850342473796,
+          "offset": 750.4171131241424
+        }
+      }
+    },
+    "P23": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 05 - 3.5BHK 3T Type 1 - Ground + Even Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05437198374396749,
+          "y": 0,
+          "offset": -111.78875889001777
+        },
+        "top": {
+          "x": 0,
+          "y": 0.07894298910194918,
+          "offset": 547.0216250777329
+        }
+      }
+    },
+    "P24": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 05 - 3.5BHK 3T Type 1 - First + Odd Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05397510795021591,
+          "y": 0,
+          "offset": -110.85736283972571
+        },
+        "top": {
+          "x": 0,
+          "y": 0.08567477452415223,
+          "offset": 593.9022491140222
+        }
+      }
+    },
+    "P25": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 06 - 3BHK 3T Type 3 - Ground + Even Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05946522309711286,
+          "y": 0,
+          "offset": -12.969160104986868
+        },
+        "top": {
+          "x": 0,
+          "y": 0.08587035826297885,
+          "offset": 594.7556899476012
+        }
+      }
+    },
+    "P26": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 06 - 3BHK 3T Type 3 - First + Odd Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05946522309711286,
+          "y": 0,
+          "offset": -13.219160104986868
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09192691493273486,
+          "offset": 636.7046419922146
+        }
+      }
+    },
+    "P27": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 01 - 2BHK 2T Type 1 - Ground Floor - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.07657488053911322,
+          "y": 0,
+          "offset": -437.3211565153086
+        },
+        "top": {
+          "x": 0,
+          "y": 0.07461264922529845,
+          "offset": 516.1883588392177
+        }
+      }
+    },
+    "P28": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 01 - 2BHK 2T Type 1 - First Floor - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.07531123292965965,
+          "y": 0,
+          "offset": -428.4974989263006
+        },
+        "top": {
+          "x": 0,
+          "y": 0.07262827025654052,
+          "offset": 503.5651590678182
+        }
+      }
+    },
+    "P29": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 01 - 3BHK 3T Type 4 - Second + Even Floors - North - Special.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.055562611125222254,
+          "y": 0,
+          "offset": -327.8957327914656
+        },
+        "top": {
+          "x": 0,
+          "y": 0.08664734678397232,
+          "offset": 601.4401284163193
+        }
+      }
+    },
+    "P30": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 01 - 3BHK 3T Type 4 - Third + Odd Floors - North - Special.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05437198374396749,
+          "y": 0,
+          "offset": -318.289314516129
+        },
+        "top": {
+          "x": 0,
+          "y": 0.086821530928491,
+          "offset": 600.1301308989844
+        }
+      }
+    },
+    "P31": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 02 - 3.5BHK 3T Type 2 - Ground + Even Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05437198374396749,
+          "y": 0,
+          "offset": -215.3850092075184
+        },
+        "top": {
+          "x": 0,
+          "y": 0.0792305774046885,
+          "offset": 547.6597369406032
+        }
+      }
+    },
+    "P32": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 02 - 3.5BHK 3T Type 2 - First + Odd Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.05437198374396749,
+          "y": 0,
+          "offset": -215.6350092075184
+        },
+        "top": {
+          "x": 0,
+          "y": 0.08690826572462336,
+          "offset": 600.629761399383
+        }
+      }
+    },
+    "P33": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flats 03 & 04 - 3BHK 3T Type 1 - Ground + Even Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.054543963254593174,
+          "y": 0,
+          "offset": -216.71427985564299
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09313803757454543,
+          "offset": 759.6924483959248
+        }
+      }
+    },
+    "P34": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flats 03 & 04 - 3BHK 3T Type 1 - First + Odd Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.054543963254593174,
+          "y": 0,
+          "offset": -217.026779855643
+        },
+        "top": {
+          "x": 0,
+          "y": 0.09293966049770935,
+          "offset": 758.7133377497141
+        }
+      }
+    },
+    "P35": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 05 - 4BHK 4T Type 1a - Ground + Even Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08677539705015552,
+          "y": 0,
+          "offset": -709.4990837491254
+        },
+        "top": {
+          "x": 0,
+          "y": 0.04246570993141986,
+          "offset": 344.2800990601981
+        }
+      }
+    },
+    "P36": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 05 - 4BHK 4T Type 1a - First + Odd Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08670700072323839,
+          "y": 0,
+          "offset": -708.3906194586151
+        },
+        "top": {
+          "x": 0,
+          "y": 0.040481330962661925,
+          "offset": 327.9872205994412
+        }
+      }
+    },
+    "P37": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 01 - 3.5BHK 3T Type 1 - Ground + Even Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.07670625988002472,
+          "y": 0.01770903546650866,
+          "offset": -724.0002239502215
+        },
+        "top": {
+          "x": -0.012141757441724998,
+          "y": 0.05259172943024194,
+          "offset": 294.4633114511963
+        }
+      }
+    },
+    "P38": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 01 - 3.5BHK 3T Type 1 - First + Odd Floors - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08495942243340225,
+          "y": 0.019614428176272163,
+          "offset": -812.5611179453753
+        },
+        "top": {
+          "x": -0.012320312698220953,
+          "y": 0.05336513721598079,
+          "offset": 298.3663103361355
+        }
+      }
+    },
+    "P39": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 02 - 3BHK 3T Type 1 - Ground + Even Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08594119916478973,
+          "y": 0.01984108919433676,
+          "offset": -927.390049168846
+        },
+        "top": {
+          "x": -0.012177468493024188,
+          "y": 0.052746410987389705,
+          "offset": 294.6596628885078
+        }
+      }
+    },
+    "P40": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 02 - 3BHK 3T Type 1 - First + Odd Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08646952620883559,
+          "y": 0.01996306310331834,
+          "offset": -933.8990240143446
+        },
+        "top": {
+          "x": -0.012177468493024188,
+          "y": 0.052746410987389705,
+          "offset": 295.02871390724533
+        }
+      }
+    },
+    "P41": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 03 - 3BHK 3T Type 1 - Ground + Even Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08585377169870145,
+          "y": 0.019820904973386268,
+          "offset": -926.5758391171005
+        },
+        "top": {
+          "x": -0.012177468493024188,
+          "y": 0.052746410987389705,
+          "offset": 192.07632840649052
+        }
+      }
+    },
+    "P42": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 03 - 3BHK 3T Type 1 - First + Odd Floors - West.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.0856794493196178,
+          "y": 0.019780659481054518,
+          "offset": -924.4548443556738
+        },
+        "top": {
+          "x": -0.012177468493024188,
+          "y": 0.052746410987389705,
+          "offset": 192.43982775201474
+        }
+      }
+    },
+    "P43": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 04 - 4BHK 4T Type 1 - Ground + Even Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.04151006563458077,
+          "y": 0.009583353766559062,
+          "offset": -390.63079393885016
+        },
+        "top": {
+          "x": -0.019632991071055695,
+          "y": 0.085039827164314,
+          "offset": 103.68427267034149
+        }
+      }
+    },
+    "P44": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 04 - 4BHK 4T Type 1 - First + Odd Floors - North.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.03972083866757298,
+          "y": 0.009170278173172895,
+          "offset": -369.2568434167186
+        },
+        "top": {
+          "x": -0.019800870549361176,
+          "y": 0.0857669930743816,
+          "offset": 104.52189072676283
+        }
+      }
+    },
+    "P45": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 05 - 2BHK 2T Type 1 - Ground Floor - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.06999340460936611,
+          "y": 0.016159250712884005,
+          "offset": -651.8021083157703
+        },
+        "top": {
+          "x": -0.016616196105793322,
+          "y": 0.07197265255461811,
+          "offset": 171.9191421940126
+        }
+      }
+    },
+    "P46": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 05 - 2BHK 2T Type 1 - First Floor - East.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.06999340460936611,
+          "y": 0.016159250712884005,
+          "offset": -651.8648393759598
+        },
+        "top": {
+          "x": -0.016616196105793322,
+          "y": 0.07197265255461811,
+          "offset": 171.92508889542705
+        }
+      }
+    },
+    "P47": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 05 - 3BHK 3T Type 4 - Second + Even Floors - East - Special.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.0850672065026314,
+          "y": 0.019639312089367252,
+          "offset": -813.8176258350295
+        },
+        "top": {
+          "x": -0.012409590326468932,
+          "y": 0.053751841108850215,
+          "offset": 169.20922404584064
+        }
+      }
+    },
+    "P48": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 05 - 3BHK 3T Type 4 - Third + Odd Floors - East - Special.avif",
+      "coordinateProjection": {
+        "left": {
+          "x": 0.08634833913068307,
+          "y": 0.01993508486179748,
+          "offset": -827.3654086879629
+        },
+        "top": {
+          "x": -0.012409590326468932,
+          "y": 0.053751841108850215,
+          "offset": 169.58933631099913
+        }
+      }
+    }
+  }
+}

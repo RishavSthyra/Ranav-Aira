@@ -1,0 +1,59 @@
+.root { display:none; }
+.trigger {
+  position:fixed; z-index:70; left:max(12px,env(safe-area-inset-left));
+  bottom:max(12px,env(safe-area-inset-bottom));
+  display:grid; place-items:center;
+  width:48px; height:48px; padding:0; border:1px solid #fff5e580;
+  border-radius:50%; color:#fff;
+  background:linear-gradient(145deg,#b9aa98c9,#8d7966c9);
+  box-shadow:inset 1px 1px 2px #ffffffb3,inset -1px -1px 3px #fff1d875,0 6px 20px #49372726;
+  backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); cursor:pointer;
+  transition:background 180ms ease,transform 180ms ease;
+}
+.trigger:hover { background:linear-gradient(145deg,#c4b5a3d9,#97816bd9); }
+.trigger:active { transform:scale(.96); }
+@media (prefers-reduced-motion:reduce) { .trigger { transition:none; } }
+.trigger:focus-visible,.close:focus-visible,.link:focus-visible { outline:2px solid #fff3dd; outline-offset:3px; }
+.dialog {
+  position:fixed; inset:0; width:100%; max-width:none; height:100dvh; max-height:none;
+  margin:0; padding:0; border:0; background:transparent; color:white;
+  overflow:hidden; overscroll-behavior:contain;
+}
+.dialog::backdrop { background:#221c194f; backdrop-filter:blur(7px); -webkit-backdrop-filter:blur(7px); }
+.panel {
+  position:absolute; inset:auto 0 0; max-height:calc(100dvh - max(12px,env(safe-area-inset-top)));
+  overflow-y:auto; overscroll-behavior:contain; scrollbar-width:none;
+  padding:20px 22px max(20px,env(safe-area-inset-bottom)); border-radius:28px 28px 0 0;
+  background:radial-gradient(ellipse at 8% 0,#e5dbca54,transparent 55%),linear-gradient(155deg,#a79a8ce8,#8c7b68ed 60%,#a69485ed);
+  box-shadow:inset 0 1px 2px #fff9e8b3,inset 1px 0 10px #fff6e526,0 -12px 50px #3b30252e;
+  backdrop-filter:blur(30px) saturate(.8); -webkit-backdrop-filter:blur(30px) saturate(.8);
+}
+.panel::-webkit-scrollbar { display:none; }
+.header { display:flex; align-items:center; justify-content:space-between; gap:16px; max-width:544px; margin:0 auto 14px; }
+.header p { margin:0 0 6px; font-size:9px; letter-spacing:.22em; color:#fff3dd; }
+.header h2 { margin:0; font-size:22px; font-weight:500; letter-spacing:-.025em; }
+.close { display:grid; place-items:center; flex:none; width:44px; height:44px; padding:0; border:1px solid #fff4e54d; border-radius:50%; background:#ffffff14; color:white; cursor:pointer; }
+.links { max-width:544px; margin:auto; }
+.link { display:flex; align-items:center; gap:14px; min-height:62px; border-bottom:1px solid #fff4e52b; color:#fffaf3; text-decoration:none; }
+.link:last-child { border-bottom:0; }
+.icon { display:grid; place-items:center; width:38px; height:38px; flex:none; border:1px solid #fff5e536; border-radius:50%; background:#fff7e80d; }
+.icon svg { width:19px; height:19px; }
+.label { display:flex; min-width:0; overflow:hidden; font-size:clamp(18px,4.8vw,26px); font-weight:500; letter-spacing:-.035em; }
+.label > span { display:inline-block; }
+.arrow { margin-left:auto; flex:none; opacity:.65; }
+.link[aria-current="page"] .icon { color:#70563f; background:#f4ecdf; border-color:#fff3dd; }
+.link[aria-current="page"] .arrow { opacity:1; }
+.utilities { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; max-width:544px; margin:18px auto 0; }
+.utilities a,.utilities button { display:flex; align-items:center; justify-content:center; gap:7px; min-height:44px; border:1px solid #fff4e54d; border-radius:999px; background:#ffffff0f; color:#fffaf3; font-size:11px; text-decoration:none; cursor:pointer; }
+.utilities button { background:#f4ecdf; color:#70563f; border-color:#fff3dd; }
+.utilities a:focus-visible,.utilities button:focus-visible { outline:2px solid #fff3dd; outline-offset:2px; }
+@media (max-width:1023px) { .root { display:block; } }
+@media (min-width:640px) { .panel { left:50%; right:auto; width:min(600px,100%); translate:-50% 0; } }
+@media (max-height:480px) {
+  .panel { padding-top:12px; }
+  .header { margin-bottom:6px; }
+  .header h2 { font-size:18px; }
+  .link { min-height:48px; }
+  .label { font-size:18px; }
+}
+@media (prefers-reduced-transparency:reduce) { .panel { background:#958574; } .trigger { background:#958574; } }

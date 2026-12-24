@@ -1,0 +1,39 @@
+{
+  "modelAssetKey": "local:models/Aira-60-Units-and-Dummies4.glb",
+  "positionUnits": "millimeters",
+  "rotationUnits": "degrees",
+  "horizontalFovDegrees": 57.222,
+  "verticalTiltDegrees": 11,
+  "cameraStops": [
+    {
+      "name": "360_01",
+      "frame": 0,
+      "position": { "x": -1535.889, "y": -11258.965, "z": 812.076 },
+      "rotationDegrees": { "x": 82.043, "y": 0, "z": -63.613 }
+    },
+    {
+      "name": "360_2",
+      "frame": 90,
+      "position": { "x": 80, "y": -7635, "z": 981.307 },
+      "rotationDegrees": { "x": 78.679, "y": 0, "z": -158.388 }
+    },
+    {
+      "name": "360_3",
+      "frame": 180,
+      "position": { "x": 3421.306, "y": -8991.809, "z": 1010.07 },
+      "rotationDegrees": { "x": 78.733, "y": 0, "z": 114.281 }
+    },
+    {
+      "name": "360_4",
+      "frame": 270,
+      "position": { "x": 2015.768, "y": -12235.499, "z": 1010.07 },
+      "rotationDegrees": { "x": 78.57, "y": 0, "z": 24.695 }
+    }
+  ],
+  "dummyAnchors": [
+    { "name": "dummy_1", "position": { "x": 444.126, "y": -9969.618, "z": 1120.817 } },
+    { "name": "dummy_2", "position": { "x": 541.521, "y": -10235.265, "z": 1113.07 } },
+    { "name": "dummy_003", "position": { "x": 1481.534, "y": -9745.257, "z": 87.884 } },
+    { "name": "dummy_004", "position": { "x": 1586.303, "y": -10029.076, "z": 87.884 } }
+  ]
+}

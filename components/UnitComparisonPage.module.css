@@ -1,0 +1,137 @@
+.page {
+  scrollbar-gutter: stable;
+}
+
+.expandedComparison {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  padding: clamp(0.75rem, 1.5vw, 3rem);
+  color: #fff;
+  background: transparent;
+  border: 0;
+  overflow: hidden;
+}
+
+.expandedComparison::backdrop {
+  background: rgb(32 35 21 / 78%);
+  backdrop-filter: blur(12px);
+}
+
+.expandedComparison[open] {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.75rem, 1vw, 2rem);
+}
+
+.expandedPlans {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1vw, 2rem);
+  flex: 1;
+  min-height: 0;
+}
+
+.expandedPlans::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: rgb(255 255 255 / 35%);
+  pointer-events: none;
+}
+
+.layout {
+  display: grid;
+  min-height: 100%;
+  width: 100%;
+}
+
+.sidebar {
+  padding: 1.5rem;
+}
+
+.content {
+  container-type: inline-size;
+  display: grid;
+  align-content: start;
+  min-width: 0;
+  gap: clamp(1rem, 1vw, 2rem);
+  padding: 1rem 1rem 7rem;
+}
+
+.plans {
+  gap: clamp(1rem, 1vw, 2rem);
+}
+
+.planCard {
+  min-height: 25rem;
+  grid-template-rows: minmax(4.5rem, auto) minmax(17rem, 1fr) minmax(3.5rem, auto);
+}
+
+.facts > * {
+  min-width: 0;
+}
+
+.facts dt,
+.facts dd {
+  overflow-wrap: anywhere;
+}
+
+.differences {
+  border-block: 1px solid rgb(0 0 0 / 7%);
+  padding-block: 1rem;
+}
+
+/* Use the available comparison width, not the whole screen, for facts. */
+@container (min-width: 48rem) {
+  .facts {
+    grid-template-columns: minmax(0, 1fr) minmax(12rem, 0.72fr) minmax(0, 1fr);
+  }
+
+  .differences {
+    border-block: 0;
+    border-inline: 1px solid rgb(0 0 0 / 7%);
+    padding: 0 1.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .plans {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    grid-template-columns: clamp(22rem, 22vw, 36rem) minmax(0, 1fr);
+  }
+
+  .sidebar {
+    /* Reserve space for the fixed navigation rail, even on narrow desktops. */
+    padding: 2rem clamp(1.5rem, 1.4vw, 3rem) 2rem 8rem;
+  }
+
+  .content {
+    align-content: stretch;
+    grid-template-rows: minmax(25rem, 1fr) auto;
+    padding: 6rem clamp(1.25rem, 1.5vw, 3.5rem) 2rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  .planCard {
+    grid-template-rows: minmax(5.5rem, auto) minmax(20rem, 1fr) minmax(4.5rem, auto);
+  }
+
+  .facts {
+    padding: clamp(1.25rem, 1vw, 2.5rem);
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "checkedOn": "2026-12-23",
+  "provider": "Tripadvisor",
+  "methodology": "Public listing snapshots, ranked by review count. Counts indicate review activity on this provider, not visitor footfall or live popularity. Unlisted places have no verified review data in this snapshot.",
+  "places": [
+    {
+      "poiId": 311,
+      "name": "Phoenix Marketcity",
+      "rating": 4.4,
+      "reviewCount": 673,
+      "sourceUrl": "https://www.tripadvisor.com/Attraction_Review-g297628-d2557691-Reviews-Phoenix_Marketcity-Bengaluru_Bangalore_District_Karnataka.html"
+    },
+    {
+      "poiId": 21892048781,
+      "name": "Windmills Craftworks",
+      "rating": 4.3,
+      "reviewCount": 868,
+      "sourceUrl": "https://www.tripadvisor.ca/Restaurant_Review-g297628-d3667278-Reviews-Windmills_Craftworks-Bengaluru_Bangalore_District_Karnataka.html"
+    },
+    {
+      "poiId": 312,
+      "name": "Park Square Mall",
+      "rating": 3.4,
+      "reviewCount": 38,
+      "sourceUrl": "https://www.tripadvisor.co.uk/Attraction_Review-g297628-d5782146-Reviews-Park_Square_Mall-Bengaluru_Bangalore_District_Karnataka.html"
+    },
+    {
+      "poiId": 14837135281,
+      "name": "Jagriti Theatre",
+      "rating": 2.9,
+      "reviewCount": 10,
+      "sourceUrl": "https://www.tripadvisor.in/Attraction_Review-g297628-d13075728-Reviews-Jagriti_Theatre-Bengaluru_Bangalore_District_Karnataka.html"
+    }
+  ]
+}

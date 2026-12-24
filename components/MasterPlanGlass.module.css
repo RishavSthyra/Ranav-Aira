@@ -1,0 +1,33 @@
+/* Keep the desktop glass, replacing green with a soft beige/taupe palette. */
+.theme {
+  --mp-glass-background: rgb(255 255 255 / 60%);
+  --mp-glass-solid: #f3eee4;
+  --mp-glass-text: #66513c;
+  --mp-glass-ink: var(--mp-glass-text);
+  --mp-glass-muted: var(--mp-glass-text);
+  --mp-glass-accent: var(--mp-glass-text);
+  --mp-glass-line: rgb(137 111 79 / 30%);
+  --mp-glass-control: rgb(250 241 224 / 30%);
+  --mp-glass-control-hover: rgb(255 246 230 / 55%);
+  --mp-glass-active-background: #f2e6d0;
+  --mp-glass-active-ink: var(--mp-glass-text);
+  --mp-glass-active-border: #fff4df;
+  --mp-glass-hover-border: rgb(137 111 79 / 55%);
+  --mp-glass-scrollbar: rgb(137 111 79 / 58%);
+  --mp-glass-range-track: rgb(137 111 79 / 24%);
+  --mp-glass-thumb: #f4ead9;
+  --mp-glass-blur: blur(24px) saturate(.85);
+  --mp-glass-shadow: 0 12px 32px rgb(47 34 20 / 12%), inset 0 1px 0 rgb(255 255 255 / 66%);
+  color-scheme: light;
+}
+
+/* Compact panels sit over black rather than the video, so desktop alpha
+   makes them dark. A near-opaque warm ivory surface stays bright on phones
+   and touch tablets without changing the bottom-sheet layout. */
+@media (max-width: 1023px), (max-width: 1366px) and (hover: none) and (pointer: coarse) {
+  .theme {
+    --mp-glass-background: rgb(250 247 241 / 94%);
+    --mp-glass-control: rgb(255 252 246 / 76%);
+    --mp-glass-control-hover: rgb(255 253 248 / 92%);
+  }
+}

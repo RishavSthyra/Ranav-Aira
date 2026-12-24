@@ -1,0 +1,499 @@
+@import "@fontsource-variable/montserrat";
+@import "tailwindcss" source(none);
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@source "../app";
+@source "../components";
+@source "../lib";
+@source "../data";
+@source "../types";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Montserrat Variable", "Montserrat", Arial, sans-serif;
+  --font-serif: "Montserrat Variable", "Montserrat", Arial, sans-serif;
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --font-montserrat: "Montserrat Variable", "Montserrat", Arial, sans-serif;
+  --font-cormorant: "Montserrat Variable", "Montserrat", Arial, sans-serif;
+  --font-manrope: "Montserrat Variable", "Montserrat", Arial, sans-serif;
+  --font-dm-sans: "Montserrat Variable", "Montserrat", Arial, sans-serif;
+  --font-open: "Montserrat Variable", "Montserrat", Arial, sans-serif;
+  --font-roboto: "Montserrat Variable", "Montserrat", Arial, sans-serif;
+  --font-sora: "Montserrat Variable", "Montserrat", Arial, sans-serif;
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.809 0.105 251.813);
+  --chart-2: oklch(0.623 0.214 259.815);
+  --chart-3: oklch(0.546 0.245 262.881);
+  --chart-4: oklch(0.488 0.243 264.376);
+  --chart-5: oklch(0.424 0.199 265.638);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.809 0.105 251.813);
+  --chart-2: oklch(0.623 0.214 259.815);
+  --chart-3: oklch(0.546 0.245 262.881);
+  --chart-4: oklch(0.488 0.243 264.376);
+  --chart-5: oklch(0.424 0.199 265.638);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    min-height: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .maplibregl-popup-content {
+    @apply bg-transparent! shadow-none! p-0! rounded-none!;
+  }
+
+  .maplibregl-popup-tip {
+    @apply hidden!;
+  }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  html {
+    @apply font-sans;
+  }
+}
+
+@layer utilities {
+  .app-shell {
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  .app-screen {
+    height: 100vh;
+    height: 100svh;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  .gpu-layer {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    will-change: transform, opacity;
+  }
+
+  .surface-contain {
+    contain: layout paint;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+  }
+
+  .glow-border-layer {
+    transform: translateZ(0);
+    will-change: opacity;
+  }
+}
+
+@supports (-webkit-touch-callout: none) {
+  html,
+  body {
+    min-height: -webkit-fill-available;
+  }
+
+  .app-screen {
+    height: -webkit-fill-available;
+    min-height: -webkit-fill-available;
+  }
+}
+
+.maplibregl-ctrl-bottom-left,
+.maplibregl-ctrl-bottom-right,
+.maplibregl-ctrl-top-left,
+.maplibregl-ctrl-top-right {
+  display: none;
+}
+
+.custom-scrollbar::-webkit-scrollbar,
+.custom-scrollbar *::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar,
+.custom-scrollbar * {
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track,
+.custom-scrollbar *::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb,
+.custom-scrollbar *::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  transition: background 0.2s ease;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover,
+.custom-scrollbar *::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.masterplan-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(186, 146, 79, 0.95), rgba(224, 196, 147, 0.95));
+  outline: none;
+}
+
+.masterplan-range::-webkit-slider-runnable-track {
+  height: 0.4rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(186, 146, 79, 0.95), rgba(224, 196, 147, 0.95));
+}
+
+.masterplan-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  margin-top: -0.3rem;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  background: #121212;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+}
+
+.masterplan-range::-moz-range-track {
+  height: 0.4rem;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(186, 146, 79, 0.95), rgba(224, 196, 147, 0.95));
+}
+
+.masterplan-range::-moz-range-thumb {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  background: #121212;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+}
+
+.masterplan-range-dark::-webkit-slider-thumb,
+.masterplan-range-dark::-moz-range-thumb {
+  background: #050505;
+}
+
+.desktop-site-rail {
+  --rail-width: 5rem;
+  --rail-padding-x: 0.6rem;
+  --rail-padding-top: 1rem;
+  --rail-padding-bottom: 1.25rem;
+  --rail-brand-size: 2.35rem;
+  --rail-brand-icon-size: 1.1rem;
+  --rail-title-gap: 0.625rem;
+  --rail-title-size: 1.38rem;
+  --rail-nav-margin-top: 1.75rem;
+  --rail-nav-gap: 1.25rem;
+  --rail-active-button-size: 2.55rem;
+  --rail-inactive-button-size: 2rem;
+  --rail-active-icon-size: 1rem;
+  --rail-inactive-icon-size: 0.98rem;
+  --rail-divider-margin-top: 1.75rem;
+  --rail-divider-width: 2rem;
+  --rail-filter-margin-top: 1.25rem;
+  --rail-filter-button-size: 2.05rem;
+  --rail-filter-icon-size: 0.84rem;
+  --rail-filter-label-gap: 0.625rem;
+  --rail-filter-label-size: 0.64rem;
+  --rail-leaf-margin-top: 1rem;
+  --rail-leaf-height: 11rem;
+  width: var(--rail-width);
+  padding: var(--rail-padding-top) var(--rail-padding-x)
+    var(--rail-padding-bottom);
+}
+
+.desktop-site-rail__brand-mark {
+  width: var(--rail-brand-size);
+  height: var(--rail-brand-size);
+}
+
+.desktop-site-rail__brand-icon {
+  width: var(--rail-brand-icon-size);
+  height: var(--rail-brand-icon-size);
+}
+
+.desktop-site-rail__title {
+  margin-top: var(--rail-title-gap);
+  font-size: var(--rail-title-size);
+}
+
+.desktop-site-rail__nav {
+  margin-top: var(--rail-nav-margin-top);
+  gap: var(--rail-nav-gap);
+}
+
+.desktop-site-rail__nav-button--active {
+  width: var(--rail-active-button-size);
+  height: var(--rail-active-button-size);
+}
+
+.desktop-site-rail__nav-button--inactive {
+  width: var(--rail-inactive-button-size);
+  height: var(--rail-inactive-button-size);
+}
+
+.desktop-site-rail__nav-icon--active {
+  width: var(--rail-active-icon-size);
+  height: var(--rail-active-icon-size);
+}
+
+.desktop-site-rail__nav-icon--inactive {
+  width: var(--rail-inactive-icon-size);
+  height: var(--rail-inactive-icon-size);
+}
+
+.desktop-site-rail__divider {
+  margin-top: var(--rail-divider-margin-top);
+  width: var(--rail-divider-width);
+}
+
+.desktop-site-rail__filter {
+  margin-top: var(--rail-filter-margin-top);
+}
+
+.desktop-site-rail__filter-button {
+  width: var(--rail-filter-button-size);
+  height: var(--rail-filter-button-size);
+}
+
+.desktop-site-rail__filter-icon {
+  width: var(--rail-filter-icon-size);
+  height: var(--rail-filter-icon-size);
+}
+
+.desktop-site-rail__filter-label {
+  margin-top: var(--rail-filter-label-gap);
+  font-size: var(--rail-filter-label-size);
+}
+
+.desktop-site-rail__filter-tooltip {
+  top: calc(var(--rail-filter-button-size) / 2);
+}
+
+.desktop-site-rail__leaf {
+  margin-top: var(--rail-leaf-margin-top);
+  height: var(--rail-leaf-height);
+}
+
+@media (min-width: 1536px) and (min-height: 960px) {
+  .desktop-site-rail {
+    --rail-width: 5.35rem;
+    --rail-padding-bottom: 1.5rem;
+    --rail-brand-size: 2.55rem;
+    --rail-title-size: 1.52rem;
+    --rail-nav-gap: 1.15rem;
+    --rail-active-button-size: 2.8rem;
+    --rail-inactive-button-size: 2.1rem;
+    --rail-active-icon-size: 1.08rem;
+    --rail-inactive-icon-size: 1.02rem;
+    --rail-filter-button-size: 2.3rem;
+    --rail-filter-icon-size: 0.92rem;
+    --rail-filter-label-size: 0.68rem;
+    --rail-leaf-margin-top: 1rem;
+    --rail-leaf-height: 13rem;
+  }
+}
+
+@media (max-height: 920px) {
+  .desktop-site-rail {
+    --rail-width: 4.8rem;
+    --rail-padding-x: 0.55rem;
+    --rail-padding-top: 0.875rem;
+    --rail-padding-bottom: 1rem;
+    --rail-brand-size: 2.15rem;
+    --rail-brand-icon-size: 1rem;
+    --rail-title-gap: 0.5rem;
+    --rail-title-size: 1.25rem;
+    --rail-nav-margin-top: 1.35rem;
+    --rail-nav-gap: 1rem;
+    --rail-active-button-size: 2.35rem;
+    --rail-inactive-button-size: 1.85rem;
+    --rail-active-icon-size: 0.92rem;
+    --rail-inactive-icon-size: 0.88rem;
+    --rail-divider-margin-top: 1.3rem;
+    --rail-divider-width: 1.75rem;
+    --rail-filter-margin-top: 1rem;
+    --rail-filter-button-size: 2.16rem;
+    --rail-filter-icon-size: 0.84rem;
+    --rail-filter-label-gap: 0.5rem;
+    --rail-filter-label-size: 0.6rem;
+    --rail-leaf-margin-top: 0.82rem;
+    --rail-leaf-height: 8.5rem;
+  }
+}
+
+@media (max-height: 820px) {
+  .desktop-site-rail {
+    --rail-width: 4.55rem;
+    --rail-padding-x: 0.5rem;
+    --rail-padding-top: 0.75rem;
+    --rail-padding-bottom: 0.92rem;
+    --rail-brand-size: 2rem;
+    --rail-brand-icon-size: 0.92rem;
+    --rail-title-gap: 0.42rem;
+    --rail-title-size: 1.12rem;
+    --rail-nav-margin-top: 1.1rem;
+    --rail-nav-gap: 0.72rem;
+    --rail-active-button-size: 2.15rem;
+    --rail-inactive-button-size: 1.65rem;
+    --rail-active-icon-size: 0.88rem;
+    --rail-inactive-icon-size: 0.82rem;
+    --rail-divider-margin-top: 0.95rem;
+    --rail-divider-width: 1.55rem;
+    --rail-filter-margin-top: 0.85rem;
+    --rail-filter-button-size: 2rem;
+    --rail-filter-icon-size: 0.78rem;
+    --rail-filter-label-gap: 0.42rem;
+    --rail-filter-label-size: 0.56rem;
+    --rail-leaf-margin-top: 0.58rem;
+    --rail-leaf-height: 6rem;
+  }
+}
+
+@media (max-height: 740px) {
+  .desktop-site-rail {
+    --rail-width: 4.3rem;
+    --rail-padding-top: 0.65rem;
+    --rail-padding-bottom: 0.78rem;
+    --rail-brand-size: 1.85rem;
+    --rail-brand-icon-size: 0.84rem;
+    --rail-title-size: 1.02rem;
+    --rail-nav-margin-top: 0.9rem;
+    --rail-nav-gap: 0.55rem;
+    --rail-active-button-size: 1.95rem;
+    --rail-inactive-button-size: 1.48rem;
+    --rail-active-icon-size: 0.8rem;
+    --rail-inactive-icon-size: 0.76rem;
+    --rail-divider-margin-top: 0.8rem;
+    --rail-filter-margin-top: 0.7rem;
+    --rail-filter-button-size: 1.86rem;
+    --rail-filter-icon-size: 0.72rem;
+    --rail-filter-label-size: 0.52rem;
+    --rail-leaf-margin-top: 0.45rem;
+    --rail-leaf-height: 4.4rem;
+  }
+}

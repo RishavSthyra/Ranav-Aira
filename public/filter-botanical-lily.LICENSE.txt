@@ -1,0 +1,14 @@
+Asset: filter-botanical-lily.png
+Title: Lily flower line art vector image
+Publisher listed by source: OpenClipart
+Source: https://freesvg.org/lily-flower-line-art-vector-image
+Downloaded image: https://freesvg.org/img/lily.png
+Source SVG ID: 32213
+License: Public Domain / CC0 1.0
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Retrieved: 2026-12-23
+
+The source lists this illustration as Public Domain and states that its
+CC0 images may be copied, modified and used commercially without attribution.
+The downloaded PNG is unchanged. CSS supplies a champagne tint, vertical
+reflection, positioning and low opacity in the AIRA filter panel.

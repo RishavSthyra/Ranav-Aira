@@ -1,0 +1,11 @@
+{
+  "description": "Rendered equirectangular centre headings, in Max XY degrees. Corrections verified by gravity-constrained spherical feature matching of cloud preview images; values snapped to the cardinal camera orientations. Original coordinate exports remain unchanged.",
+  "3-5bhk": {
+    "pano_3.00000.jpeg": 180,
+    "pano_3.00001.jpeg": 90
+  },
+  "4bhk": {
+    "Pano03.00000.png": 0,
+    "Pano06.00001.png": 180
+  }
+}

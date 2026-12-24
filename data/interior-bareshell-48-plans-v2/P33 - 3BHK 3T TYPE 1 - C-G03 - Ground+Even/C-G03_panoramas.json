@@ -1,0 +1,542 @@
+[
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0000",
+        "x": 4827.500,
+        "y": -7236.500,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": -90.0000,
+        "roll": 0.0,
+        "frame": 0,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0000.jpg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0001",
+        "x": 4825.538,
+        "y": -7390.296,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": -125.3361,
+        "roll": 0.0,
+        "frame": 58,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0001.jpg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.578,
+            "y": -0.816,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.816,
+            "y": -0.578,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.816,
+            "y": 0.578,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0002",
+        "x": 4055.490,
+        "y": -7247.064,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": -157.9952,
+        "roll": 0.0,
+        "frame": 419,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0002.jpg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -0.927,
+            "y": -0.375,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.375,
+            "y": -0.927,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.375,
+            "y": 0.927,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0003",
+        "x": 4225.060,
+        "y": -7611.161,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 63.2491,
+        "roll": 0.0,
+        "frame": 619,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0003.jpg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.450,
+            "y": 0.893,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.893,
+            "y": 0.450,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.893,
+            "y": -0.450,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0004",
+        "x": 4077.500,
+        "y": -7459.773,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 79.0784,
+        "roll": 0.0,
+        "frame": 749,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0004.jpg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.189,
+            "y": 0.982,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.982,
+            "y": 0.189,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.982,
+            "y": -0.189,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0005",
+        "x": 4201.548,
+        "y": -7416.500,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 806,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0005.jpg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0006",
+        "x": 4334.275,
+        "y": -7416.500,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 856,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0006.jpg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0007",
+        "x": 4504.165,
+        "y": -7416.500,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 920,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0007.jpg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0008",
+        "x": 4527.500,
+        "y": -7590.958,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 85.2751,
+        "roll": 0.0,
+        "frame": 1153,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0008.jpg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.082,
+            "y": 0.997,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.997,
+            "y": 0.082,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.997,
+            "y": -0.082,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0009",
+        "x": 4673.705,
+        "y": -7416.500,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 1258,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0009.jpg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0010",
+        "x": 4847.170,
+        "y": -7564.874,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": -26.2148,
+        "roll": 0.0,
+        "frame": 1374,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0010.jpg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 0.897,
+            "y": -0.442,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.442,
+            "y": 0.897,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.442,
+            "y": -0.897,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0011",
+        "x": 5167.497,
+        "y": -7577.005,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 105.1650,
+        "roll": 0.0,
+        "frame": 1511,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0011.jpg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": -0.262,
+            "y": 0.965,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.965,
+            "y": -0.262,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.965,
+            "y": 0.262,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0012",
+        "x": 4988.479,
+        "y": -7576.500,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 180.0000,
+        "roll": 0.0,
+        "frame": 1594,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0012.jpg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0013",
+        "x": 5011.236,
+        "y": -7436.500,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 1757,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0013.jpg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0014",
+        "x": 5487.440,
+        "y": -7194.198,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 108.7602,
+        "roll": 0.0,
+        "frame": 2031,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0014.jpg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": -0.322,
+            "y": 0.947,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.947,
+            "y": -0.322,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.947,
+            "y": 0.322,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0015",
+        "x": 5281.780,
+        "y": -7196.500,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": 180.0000,
+        "roll": 0.0,
+        "frame": 2123,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0015.jpg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0016",
+        "x": 5177.500,
+        "y": -7352.451,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": -90.0000,
+        "roll": 0.0,
+        "frame": 2215,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0016.jpg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0017",
+        "x": 5402.656,
+        "y": -7455.150,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": -78.7229,
+        "roll": 0.0,
+        "frame": 2328,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0017.jpg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.196,
+            "y": -0.981,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.981,
+            "y": 0.196,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.981,
+            "y": -0.196,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0018",
+        "x": 5527.479,
+        "y": -7597.748,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": -67.1681,
+        "roll": 0.0,
+        "frame": 2418,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0018.jpg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.388,
+            "y": -0.922,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.922,
+            "y": 0.388,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.922,
+            "y": -0.388,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "C_G03_Walk_Path_Eye_1600mm_F0019",
+        "x": 5537.500,
+        "y": -7786.500,
+        "z": 279.987,
+        "pitch": 0.0,
+        "yaw": -90.0000,
+        "roll": 0.0,
+        "frame": 2490,
+        "image_filename": "LS_C_G03_Walk_Path_Eye_1600mm_F0019.jpg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    }
+]

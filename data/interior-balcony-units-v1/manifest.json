@@ -1,0 +1,4376 @@
+{
+  "version": 1,
+  "publicBasePath": "/interior-balcony-units-v1/",
+  "unitCount": 294,
+  "panoramaCount": 630,
+  "units": {
+    "A-1001": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1001/Bedroom_Balcony/A-1001_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1001/Bedroom_Balcony/A-1001_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1001/Living_Balcony/A-1001_Living_Balcony_Drone_Composite",
+        "source": "A-1001/Living_Balcony/A-1001_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1001/MasterBedroom_Balcony/A-1001_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1001/MasterBedroom_Balcony/A-1001_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1002": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1002/Living_Balcony/A-1002_Living_Balcony_Drone_Composite",
+        "source": "A-1002/Living_Balcony/A-1002_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1002/MasterBedroom_Balcony/A-1002_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1002/MasterBedroom_Balcony/A-1002_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1003": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1003/Living_Balcony/A-1003_Living_Balcony_Drone_Composite",
+        "source": "A-1003/Living_Balcony/A-1003_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1003/MasterBedroom_Balcony/A-1003_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1003/MasterBedroom_Balcony/A-1003_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1004": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1004/Living_Balcony/A-1004_Living_Balcony_Drone_Composite",
+        "source": "A-1004/Living_Balcony/A-1004_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1004/MasterBedroom_Balcony/A-1004_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1004/MasterBedroom_Balcony/A-1004_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1005": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1005/Living_Balcony/A-1005_Living_Balcony_Drone_Composite",
+        "source": "A-1005/Living_Balcony/A-1005_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1005/MasterBedroom_Balcony/A-1005_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1005/MasterBedroom_Balcony/A-1005_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-101": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-101/Bedroom_Balcony/A-101_Bedroom_Balcony_Drone_Composite",
+        "source": "A-101/Bedroom_Balcony/A-101_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-101/Living_Balcony/A-101_Living_Balcony_Drone_Composite",
+        "source": "A-101/Living_Balcony/A-101_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-101/MasterBedroom_Balcony/A-101_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-101/MasterBedroom_Balcony/A-101_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-102": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-102/Bedroom_Balcony/A-102_Bedroom_Balcony_Drone_Composite",
+        "source": "A-102/Bedroom_Balcony/A-102_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-102/Living_Balcony/A-102_Living_Balcony_Drone_Composite",
+        "source": "A-102/Living_Balcony/A-102_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-103": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-103/Bedroom_Balcony/A-103_Bedroom_Balcony_Drone_Composite",
+        "source": "A-103/Bedroom_Balcony/A-103_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-103/Living_Balcony/A-103_Living_Balcony_Drone_Composite",
+        "source": "A-103/Living_Balcony/A-103_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-104": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-104/Bedroom_Balcony/A-104_Bedroom_Balcony_Drone_Composite",
+        "source": "A-104/Bedroom_Balcony/A-104_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-104/Living_Balcony/A-104_Living_Balcony_Drone_Composite",
+        "source": "A-104/Living_Balcony/A-104_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-105": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-105/Living_Balcony/A-105_Living_Balcony_Drone_Composite",
+        "source": "A-105/Living_Balcony/A-105_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-105/MasterBedroom_Balcony/A-105_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-105/MasterBedroom_Balcony/A-105_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1101": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1101/Bedroom_Balcony/A-1101_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1101/Bedroom_Balcony/A-1101_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1101/Living_Balcony/A-1101_Living_Balcony_Drone_Composite",
+        "source": "A-1101/Living_Balcony/A-1101_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1101/MasterBedroom_Balcony/A-1101_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1101/MasterBedroom_Balcony/A-1101_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1102": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1102/Bedroom_Balcony/A-1102_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1102/Bedroom_Balcony/A-1102_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1102/Living_Balcony/A-1102_Living_Balcony_Drone_Composite",
+        "source": "A-1102/Living_Balcony/A-1102_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1103": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1103/Bedroom_Balcony/A-1103_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1103/Bedroom_Balcony/A-1103_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1103/Living_Balcony/A-1103_Living_Balcony_Drone_Composite",
+        "source": "A-1103/Living_Balcony/A-1103_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1104": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1104/Bedroom_Balcony/A-1104_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1104/Bedroom_Balcony/A-1104_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1104/Living_Balcony/A-1104_Living_Balcony_Drone_Composite",
+        "source": "A-1104/Living_Balcony/A-1104_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1105": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1105/Bedroom_Balcony/A-1105_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1105/Bedroom_Balcony/A-1105_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1105/Living_Balcony/A-1105_Living_Balcony_Drone_Composite",
+        "source": "A-1105/Living_Balcony/A-1105_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1201": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1201/Bedroom_Balcony/A-1201_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1201/Bedroom_Balcony/A-1201_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1201/Living_Balcony/A-1201_Living_Balcony_Drone_Composite",
+        "source": "A-1201/Living_Balcony/A-1201_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1201/MasterBedroom_Balcony/A-1201_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1201/MasterBedroom_Balcony/A-1201_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1202": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1202/Living_Balcony/A-1202_Living_Balcony_Drone_Composite",
+        "source": "A-1202/Living_Balcony/A-1202_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1202/MasterBedroom_Balcony/A-1202_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1202/MasterBedroom_Balcony/A-1202_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1203": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1203/Living_Balcony/A-1203_Living_Balcony_Drone_Composite",
+        "source": "A-1203/Living_Balcony/A-1203_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1203/MasterBedroom_Balcony/A-1203_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1203/MasterBedroom_Balcony/A-1203_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1204": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1204/Living_Balcony/A-1204_Living_Balcony_Drone_Composite",
+        "source": "A-1204/Living_Balcony/A-1204_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1204/MasterBedroom_Balcony/A-1204_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1204/MasterBedroom_Balcony/A-1204_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1205": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1205/Living_Balcony/A-1205_Living_Balcony_Drone_Composite",
+        "source": "A-1205/Living_Balcony/A-1205_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1205/MasterBedroom_Balcony/A-1205_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1205/MasterBedroom_Balcony/A-1205_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1401": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1401/Bedroom_Balcony/A-1401_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1401/Bedroom_Balcony/A-1401_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1401/Living_Balcony/A-1401_Living_Balcony_Drone_Composite",
+        "source": "A-1401/Living_Balcony/A-1401_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-1401/MasterBedroom_Balcony/A-1401_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-1401/MasterBedroom_Balcony/A-1401_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1402": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1402/Bedroom_Balcony/A-1402_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1402/Bedroom_Balcony/A-1402_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1402/Living_Balcony/A-1402_Living_Balcony_Drone_Composite",
+        "source": "A-1402/Living_Balcony/A-1402_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1403": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1403/Bedroom_Balcony/A-1403_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1403/Bedroom_Balcony/A-1403_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1403/Living_Balcony/A-1403_Living_Balcony_Drone_Composite",
+        "source": "A-1403/Living_Balcony/A-1403_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1404": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1404/Bedroom_Balcony/A-1404_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1404/Bedroom_Balcony/A-1404_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1404/Living_Balcony/A-1404_Living_Balcony_Drone_Composite",
+        "source": "A-1404/Living_Balcony/A-1404_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-1405": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-1405/Bedroom_Balcony/A-1405_Bedroom_Balcony_Drone_Composite",
+        "source": "A-1405/Bedroom_Balcony/A-1405_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-1405/Living_Balcony/A-1405_Living_Balcony_Drone_Composite",
+        "source": "A-1405/Living_Balcony/A-1405_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-201": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-201/Bedroom_Balcony/A-201_Bedroom_Balcony_Drone_Composite",
+        "source": "A-201/Bedroom_Balcony/A-201_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-201/Living_Balcony/A-201_Living_Balcony_Drone_Composite",
+        "source": "A-201/Living_Balcony/A-201_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-201/MasterBedroom_Balcony/A-201_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-201/MasterBedroom_Balcony/A-201_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-202": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-202/Living_Balcony/A-202_Living_Balcony_Drone_Composite",
+        "source": "A-202/Living_Balcony/A-202_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-202/MasterBedroom_Balcony/A-202_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-202/MasterBedroom_Balcony/A-202_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-203": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-203/Living_Balcony/A-203_Living_Balcony_Drone_Composite",
+        "source": "A-203/Living_Balcony/A-203_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-203/MasterBedroom_Balcony/A-203_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-203/MasterBedroom_Balcony/A-203_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-204": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-204/Living_Balcony/A-204_Living_Balcony_Drone_Composite",
+        "source": "A-204/Living_Balcony/A-204_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-204/MasterBedroom_Balcony/A-204_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-204/MasterBedroom_Balcony/A-204_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-205": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-205/Living_Balcony/A-205_Living_Balcony_Drone_Composite",
+        "source": "A-205/Living_Balcony/A-205_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-205/MasterBedroom_Balcony/A-205_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-205/MasterBedroom_Balcony/A-205_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-301": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-301/Bedroom_Balcony/A-301_Bedroom_Balcony_Drone_Composite",
+        "source": "A-301/Bedroom_Balcony/A-301_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-301/Living_Balcony/A-301_Living_Balcony_Drone_Composite",
+        "source": "A-301/Living_Balcony/A-301_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-301/MasterBedroom_Balcony/A-301_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-301/MasterBedroom_Balcony/A-301_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-302": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-302/Bedroom_Balcony/A-302_Bedroom_Balcony_Drone_Composite",
+        "source": "A-302/Bedroom_Balcony/A-302_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-302/Living_Balcony/A-302_Living_Balcony_Drone_Composite",
+        "source": "A-302/Living_Balcony/A-302_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-303": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-303/Bedroom_Balcony/A-303_Bedroom_Balcony_Drone_Composite",
+        "source": "A-303/Bedroom_Balcony/A-303_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-303/Living_Balcony/A-303_Living_Balcony_Drone_Composite",
+        "source": "A-303/Living_Balcony/A-303_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-304": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-304/Bedroom_Balcony/A-304_Bedroom_Balcony_Drone_Composite",
+        "source": "A-304/Bedroom_Balcony/A-304_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-304/Living_Balcony/A-304_Living_Balcony_Drone_Composite",
+        "source": "A-304/Living_Balcony/A-304_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-305": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-305/Bedroom_Balcony/A-305_Bedroom_Balcony_Drone_Composite",
+        "source": "A-305/Bedroom_Balcony/A-305_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-305/Living_Balcony/A-305_Living_Balcony_Drone_Composite",
+        "source": "A-305/Living_Balcony/A-305_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-401": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-401/Bedroom_Balcony/A-401_Bedroom_Balcony_Drone_Composite",
+        "source": "A-401/Bedroom_Balcony/A-401_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-401/Living_Balcony/A-401_Living_Balcony_Drone_Composite",
+        "source": "A-401/Living_Balcony/A-401_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-401/MasterBedroom_Balcony/A-401_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-401/MasterBedroom_Balcony/A-401_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-402": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-402/Living_Balcony/A-402_Living_Balcony_Drone_Composite",
+        "source": "A-402/Living_Balcony/A-402_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-402/MasterBedroom_Balcony/A-402_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-402/MasterBedroom_Balcony/A-402_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-403": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-403/Living_Balcony/A-403_Living_Balcony_Drone_Composite",
+        "source": "A-403/Living_Balcony/A-403_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-403/MasterBedroom_Balcony/A-403_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-403/MasterBedroom_Balcony/A-403_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-404": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-404/Living_Balcony/A-404_Living_Balcony_Drone_Composite",
+        "source": "A-404/Living_Balcony/A-404_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-404/MasterBedroom_Balcony/A-404_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-404/MasterBedroom_Balcony/A-404_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-405": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-405/Living_Balcony/A-405_Living_Balcony_Drone_Composite",
+        "source": "A-405/Living_Balcony/A-405_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-405/MasterBedroom_Balcony/A-405_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-405/MasterBedroom_Balcony/A-405_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-501": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-501/Bedroom_Balcony/A-501_Bedroom_Balcony_Drone_Composite",
+        "source": "A-501/Bedroom_Balcony/A-501_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-501/Living_Balcony/A-501_Living_Balcony_Drone_Composite",
+        "source": "A-501/Living_Balcony/A-501_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-501/MasterBedroom_Balcony/A-501_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-501/MasterBedroom_Balcony/A-501_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-502": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-502/Bedroom_Balcony/A-502_Bedroom_Balcony_Drone_Composite",
+        "source": "A-502/Bedroom_Balcony/A-502_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-502/Living_Balcony/A-502_Living_Balcony_Drone_Composite",
+        "source": "A-502/Living_Balcony/A-502_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-503": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-503/Bedroom_Balcony/A-503_Bedroom_Balcony_Drone_Composite",
+        "source": "A-503/Bedroom_Balcony/A-503_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-503/Living_Balcony/A-503_Living_Balcony_Drone_Composite",
+        "source": "A-503/Living_Balcony/A-503_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-504": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-504/Bedroom_Balcony/A-504_Bedroom_Balcony_Drone_Composite",
+        "source": "A-504/Bedroom_Balcony/A-504_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-504/Living_Balcony/A-504_Living_Balcony_Drone_Composite",
+        "source": "A-504/Living_Balcony/A-504_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-505": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-505/Bedroom_Balcony/A-505_Bedroom_Balcony_Drone_Composite",
+        "source": "A-505/Bedroom_Balcony/A-505_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-505/Living_Balcony/A-505_Living_Balcony_Drone_Composite",
+        "source": "A-505/Living_Balcony/A-505_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-601": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-601/Bedroom_Balcony/A-601_Bedroom_Balcony_Drone_Composite",
+        "source": "A-601/Bedroom_Balcony/A-601_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-601/Living_Balcony/A-601_Living_Balcony_Drone_Composite",
+        "source": "A-601/Living_Balcony/A-601_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-601/MasterBedroom_Balcony/A-601_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-601/MasterBedroom_Balcony/A-601_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-602": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-602/Living_Balcony/A-602_Living_Balcony_Drone_Composite",
+        "source": "A-602/Living_Balcony/A-602_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-602/MasterBedroom_Balcony/A-602_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-602/MasterBedroom_Balcony/A-602_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-603": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-603/Living_Balcony/A-603_Living_Balcony_Drone_Composite",
+        "source": "A-603/Living_Balcony/A-603_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-603/MasterBedroom_Balcony/A-603_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-603/MasterBedroom_Balcony/A-603_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-604": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-604/Living_Balcony/A-604_Living_Balcony_Drone_Composite",
+        "source": "A-604/Living_Balcony/A-604_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-604/MasterBedroom_Balcony/A-604_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-604/MasterBedroom_Balcony/A-604_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-605": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-605/Living_Balcony/A-605_Living_Balcony_Drone_Composite",
+        "source": "A-605/Living_Balcony/A-605_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-605/MasterBedroom_Balcony/A-605_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-605/MasterBedroom_Balcony/A-605_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-701": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-701/Bedroom_Balcony/A-701_Bedroom_Balcony_Drone_Composite",
+        "source": "A-701/Bedroom_Balcony/A-701_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-701/Living_Balcony/A-701_Living_Balcony_Drone_Composite",
+        "source": "A-701/Living_Balcony/A-701_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-701/MasterBedroom_Balcony/A-701_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-701/MasterBedroom_Balcony/A-701_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-702": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-702/Bedroom_Balcony/A-702_Bedroom_Balcony_Drone_Composite",
+        "source": "A-702/Bedroom_Balcony/A-702_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-702/Living_Balcony/A-702_Living_Balcony_Drone_Composite",
+        "source": "A-702/Living_Balcony/A-702_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-703": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-703/Bedroom_Balcony/A-703_Bedroom_Balcony_Drone_Composite",
+        "source": "A-703/Bedroom_Balcony/A-703_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-703/Living_Balcony/A-703_Living_Balcony_Drone_Composite",
+        "source": "A-703/Living_Balcony/A-703_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-704": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-704/Bedroom_Balcony/A-704_Bedroom_Balcony_Drone_Composite",
+        "source": "A-704/Bedroom_Balcony/A-704_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-704/Living_Balcony/A-704_Living_Balcony_Drone_Composite",
+        "source": "A-704/Living_Balcony/A-704_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-705": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-705/Bedroom_Balcony/A-705_Bedroom_Balcony_Drone_Composite",
+        "source": "A-705/Bedroom_Balcony/A-705_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-705/Living_Balcony/A-705_Living_Balcony_Drone_Composite",
+        "source": "A-705/Living_Balcony/A-705_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-801": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-801/Bedroom_Balcony/A-801_Bedroom_Balcony_Drone_Composite",
+        "source": "A-801/Bedroom_Balcony/A-801_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-801/Living_Balcony/A-801_Living_Balcony_Drone_Composite",
+        "source": "A-801/Living_Balcony/A-801_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-801/MasterBedroom_Balcony/A-801_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-801/MasterBedroom_Balcony/A-801_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-802": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-802/Living_Balcony/A-802_Living_Balcony_Drone_Composite",
+        "source": "A-802/Living_Balcony/A-802_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-802/MasterBedroom_Balcony/A-802_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-802/MasterBedroom_Balcony/A-802_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-803": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-803/Living_Balcony/A-803_Living_Balcony_Drone_Composite",
+        "source": "A-803/Living_Balcony/A-803_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-803/MasterBedroom_Balcony/A-803_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-803/MasterBedroom_Balcony/A-803_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-804": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-804/Living_Balcony/A-804_Living_Balcony_Drone_Composite",
+        "source": "A-804/Living_Balcony/A-804_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-804/MasterBedroom_Balcony/A-804_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-804/MasterBedroom_Balcony/A-804_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-805": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-805/Living_Balcony/A-805_Living_Balcony_Drone_Composite",
+        "source": "A-805/Living_Balcony/A-805_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-805/MasterBedroom_Balcony/A-805_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-805/MasterBedroom_Balcony/A-805_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-901": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-901/Bedroom_Balcony/A-901_Bedroom_Balcony_Drone_Composite",
+        "source": "A-901/Bedroom_Balcony/A-901_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-901/Living_Balcony/A-901_Living_Balcony_Drone_Composite",
+        "source": "A-901/Living_Balcony/A-901_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-901/MasterBedroom_Balcony/A-901_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-901/MasterBedroom_Balcony/A-901_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-902": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-902/Bedroom_Balcony/A-902_Bedroom_Balcony_Drone_Composite",
+        "source": "A-902/Bedroom_Balcony/A-902_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-902/Living_Balcony/A-902_Living_Balcony_Drone_Composite",
+        "source": "A-902/Living_Balcony/A-902_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-903": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-903/Bedroom_Balcony/A-903_Bedroom_Balcony_Drone_Composite",
+        "source": "A-903/Bedroom_Balcony/A-903_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-903/Living_Balcony/A-903_Living_Balcony_Drone_Composite",
+        "source": "A-903/Living_Balcony/A-903_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-904": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-904/Bedroom_Balcony/A-904_Bedroom_Balcony_Drone_Composite",
+        "source": "A-904/Bedroom_Balcony/A-904_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-904/Living_Balcony/A-904_Living_Balcony_Drone_Composite",
+        "source": "A-904/Living_Balcony/A-904_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-905": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-905/Bedroom_Balcony/A-905_Bedroom_Balcony_Drone_Composite",
+        "source": "A-905/Bedroom_Balcony/A-905_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-905/Living_Balcony/A-905_Living_Balcony_Drone_Composite",
+        "source": "A-905/Living_Balcony/A-905_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-G01": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "A-G01/Bedroom_Balcony/A-G01_Bedroom_Balcony_Drone_Composite",
+        "source": "A-G01/Bedroom_Balcony/A-G01_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-G01/Living_Balcony/A-G01_Living_Balcony_Drone_Composite",
+        "source": "A-G01/Living_Balcony/A-G01_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-G01/MasterBedroom_Balcony/A-G01_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-G01/MasterBedroom_Balcony/A-G01_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-G02": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-G02/Living_Balcony/A-G02_Living_Balcony_Drone_Composite",
+        "source": "A-G02/Living_Balcony/A-G02_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-G02/MasterBedroom_Balcony/A-G02_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-G02/MasterBedroom_Balcony/A-G02_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-G03": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-G03/Living_Balcony/A-G03_Living_Balcony_Drone_Composite",
+        "source": "A-G03/Living_Balcony/A-G03_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-G03/MasterBedroom_Balcony/A-G03_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-G03/MasterBedroom_Balcony/A-G03_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-G04": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-G04/Living_Balcony/A-G04_Living_Balcony_Drone_Composite",
+        "source": "A-G04/Living_Balcony/A-G04_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-G04/MasterBedroom_Balcony/A-G04_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-G04/MasterBedroom_Balcony/A-G04_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "A-G05": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "A-G05/Living_Balcony/A-G05_Living_Balcony_Drone_Composite",
+        "source": "A-G05/Living_Balcony/A-G05_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "A-G05/MasterBedroom_Balcony/A-G05_MasterBedroom_Balcony_Drone_Composite",
+        "source": "A-G05/MasterBedroom_Balcony/A-G05_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1001": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1001/Living_Balcony/B-1001_Living_Balcony_Drone_Composite",
+        "source": "B-1001/Living_Balcony/B-1001_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1001/MasterBedroom_Balcony/B-1001_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1001/MasterBedroom_Balcony/B-1001_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1002": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1002/Living_Balcony/B-1002_Living_Balcony_Drone_Composite",
+        "source": "B-1002/Living_Balcony/B-1002_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1002/MasterBedroom_Balcony/B-1002_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1002/MasterBedroom_Balcony/B-1002_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1003": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1003/Living_Balcony/B-1003_Living_Balcony_Drone_Composite",
+        "source": "B-1003/Living_Balcony/B-1003_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1003/MasterBedroom_Balcony/B-1003_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1003/MasterBedroom_Balcony/B-1003_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1004": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1004/Living_Balcony/B-1004_Living_Balcony_Drone_Composite",
+        "source": "B-1004/Living_Balcony/B-1004_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1004/MasterBedroom_Balcony/B-1004_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1004/MasterBedroom_Balcony/B-1004_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1005": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1005/Living_Balcony/B-1005_Living_Balcony_Drone_Composite",
+        "source": "B-1005/Living_Balcony/B-1005_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1005/MasterBedroom_Balcony/B-1005_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1005/MasterBedroom_Balcony/B-1005_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1006": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1006/Living_Balcony/B-1006_Living_Balcony_Drone_Composite",
+        "source": "B-1006/Living_Balcony/B-1006_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1006/MasterBedroom_Balcony/B-1006_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1006/MasterBedroom_Balcony/B-1006_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-101": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-101/Living_Balcony/B-101_Living_Balcony_Drone_Composite",
+        "source": "B-101/Living_Balcony/B-101_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-101/MasterBedroom_Balcony/B-101_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-101/MasterBedroom_Balcony/B-101_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-102": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-102/Bedroom_Balcony/B-102_Bedroom_Balcony_Drone_Composite",
+        "source": "B-102/Bedroom_Balcony/B-102_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-102/Living_Balcony/B-102_Living_Balcony_Drone_Composite",
+        "source": "B-102/Living_Balcony/B-102_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-103": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-103/Bedroom_Balcony/B-103_Bedroom_Balcony_Drone_Composite",
+        "source": "B-103/Bedroom_Balcony/B-103_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-103/Living_Balcony/B-103_Living_Balcony_Drone_Composite",
+        "source": "B-103/Living_Balcony/B-103_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-104": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-104/Bedroom_Balcony/B-104_Bedroom_Balcony_Drone_Composite",
+        "source": "B-104/Bedroom_Balcony/B-104_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-104/Living_Balcony/B-104_Living_Balcony_Drone_Composite",
+        "source": "B-104/Living_Balcony/B-104_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-105": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-105/Bedroom_Balcony/B-105_Bedroom_Balcony_Drone_Composite",
+        "source": "B-105/Bedroom_Balcony/B-105_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-105/Living_Balcony/B-105_Living_Balcony_Drone_Composite",
+        "source": "B-105/Living_Balcony/B-105_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-106": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-106/Bedroom_Balcony/B-106_Bedroom_Balcony_Drone_Composite",
+        "source": "B-106/Bedroom_Balcony/B-106_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-106/Living_Balcony/B-106_Living_Balcony_Drone_Composite",
+        "source": "B-106/Living_Balcony/B-106_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1101": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1101/Bedroom_Balcony/B-1101_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1101/Bedroom_Balcony/B-1101_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1101/Living_Balcony/B-1101_Living_Balcony_Drone_Composite",
+        "source": "B-1101/Living_Balcony/B-1101_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1102": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1102/Bedroom_Balcony/B-1102_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1102/Bedroom_Balcony/B-1102_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1102/Living_Balcony/B-1102_Living_Balcony_Drone_Composite",
+        "source": "B-1102/Living_Balcony/B-1102_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1103": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1103/Bedroom_Balcony/B-1103_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1103/Bedroom_Balcony/B-1103_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1103/Living_Balcony/B-1103_Living_Balcony_Drone_Composite",
+        "source": "B-1103/Living_Balcony/B-1103_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1104": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1104/Bedroom_Balcony/B-1104_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1104/Bedroom_Balcony/B-1104_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1104/Living_Balcony/B-1104_Living_Balcony_Drone_Composite",
+        "source": "B-1104/Living_Balcony/B-1104_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1105": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1105/Bedroom_Balcony/B-1105_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1105/Bedroom_Balcony/B-1105_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1105/Living_Balcony/B-1105_Living_Balcony_Drone_Composite",
+        "source": "B-1105/Living_Balcony/B-1105_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1106": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1106/Bedroom_Balcony/B-1106_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1106/Bedroom_Balcony/B-1106_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1106/Living_Balcony/B-1106_Living_Balcony_Drone_Composite",
+        "source": "B-1106/Living_Balcony/B-1106_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1201": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1201/Living_Balcony/B-1201_Living_Balcony_Drone_Composite",
+        "source": "B-1201/Living_Balcony/B-1201_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1201/MasterBedroom_Balcony/B-1201_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1201/MasterBedroom_Balcony/B-1201_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1202": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1202/Living_Balcony/B-1202_Living_Balcony_Drone_Composite",
+        "source": "B-1202/Living_Balcony/B-1202_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1202/MasterBedroom_Balcony/B-1202_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1202/MasterBedroom_Balcony/B-1202_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1203": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1203/Living_Balcony/B-1203_Living_Balcony_Drone_Composite",
+        "source": "B-1203/Living_Balcony/B-1203_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1203/MasterBedroom_Balcony/B-1203_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1203/MasterBedroom_Balcony/B-1203_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1204": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1204/Living_Balcony/B-1204_Living_Balcony_Drone_Composite",
+        "source": "B-1204/Living_Balcony/B-1204_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1204/MasterBedroom_Balcony/B-1204_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1204/MasterBedroom_Balcony/B-1204_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1205": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1205/Living_Balcony/B-1205_Living_Balcony_Drone_Composite",
+        "source": "B-1205/Living_Balcony/B-1205_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1205/MasterBedroom_Balcony/B-1205_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1205/MasterBedroom_Balcony/B-1205_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1206": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1206/Living_Balcony/B-1206_Living_Balcony_Drone_Composite",
+        "source": "B-1206/Living_Balcony/B-1206_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-1206/MasterBedroom_Balcony/B-1206_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-1206/MasterBedroom_Balcony/B-1206_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1401": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1401/Bedroom_Balcony/B-1401_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1401/Bedroom_Balcony/B-1401_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1401/Living_Balcony/B-1401_Living_Balcony_Drone_Composite",
+        "source": "B-1401/Living_Balcony/B-1401_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1402": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1402/Bedroom_Balcony/B-1402_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1402/Bedroom_Balcony/B-1402_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1402/Living_Balcony/B-1402_Living_Balcony_Drone_Composite",
+        "source": "B-1402/Living_Balcony/B-1402_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1403": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1403/Bedroom_Balcony/B-1403_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1403/Bedroom_Balcony/B-1403_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1403/Living_Balcony/B-1403_Living_Balcony_Drone_Composite",
+        "source": "B-1403/Living_Balcony/B-1403_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1404": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1404/Bedroom_Balcony/B-1404_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1404/Bedroom_Balcony/B-1404_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1404/Living_Balcony/B-1404_Living_Balcony_Drone_Composite",
+        "source": "B-1404/Living_Balcony/B-1404_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1405": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1405/Bedroom_Balcony/B-1405_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1405/Bedroom_Balcony/B-1405_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1405/Living_Balcony/B-1405_Living_Balcony_Drone_Composite",
+        "source": "B-1405/Living_Balcony/B-1405_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-1406": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-1406/Bedroom_Balcony/B-1406_Bedroom_Balcony_Drone_Composite",
+        "source": "B-1406/Bedroom_Balcony/B-1406_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-1406/Living_Balcony/B-1406_Living_Balcony_Drone_Composite",
+        "source": "B-1406/Living_Balcony/B-1406_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-201": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-201/Living_Balcony/B-201_Living_Balcony_Drone_Composite",
+        "source": "B-201/Living_Balcony/B-201_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-201/MasterBedroom_Balcony/B-201_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-201/MasterBedroom_Balcony/B-201_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-202": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-202/Living_Balcony/B-202_Living_Balcony_Drone_Composite",
+        "source": "B-202/Living_Balcony/B-202_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-202/MasterBedroom_Balcony/B-202_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-202/MasterBedroom_Balcony/B-202_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-203": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-203/Living_Balcony/B-203_Living_Balcony_Drone_Composite",
+        "source": "B-203/Living_Balcony/B-203_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-203/MasterBedroom_Balcony/B-203_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-203/MasterBedroom_Balcony/B-203_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-204": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-204/Living_Balcony/B-204_Living_Balcony_Drone_Composite",
+        "source": "B-204/Living_Balcony/B-204_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-204/MasterBedroom_Balcony/B-204_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-204/MasterBedroom_Balcony/B-204_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-205": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-205/Living_Balcony/B-205_Living_Balcony_Drone_Composite",
+        "source": "B-205/Living_Balcony/B-205_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-205/MasterBedroom_Balcony/B-205_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-205/MasterBedroom_Balcony/B-205_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-206": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-206/Living_Balcony/B-206_Living_Balcony_Drone_Composite",
+        "source": "B-206/Living_Balcony/B-206_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-206/MasterBedroom_Balcony/B-206_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-206/MasterBedroom_Balcony/B-206_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-301": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-301/Bedroom_Balcony/B-301_Bedroom_Balcony_Drone_Composite",
+        "source": "B-301/Bedroom_Balcony/B-301_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-301/Living_Balcony/B-301_Living_Balcony_Drone_Composite",
+        "source": "B-301/Living_Balcony/B-301_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-302": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-302/Bedroom_Balcony/B-302_Bedroom_Balcony_Drone_Composite",
+        "source": "B-302/Bedroom_Balcony/B-302_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-302/Living_Balcony/B-302_Living_Balcony_Drone_Composite",
+        "source": "B-302/Living_Balcony/B-302_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-303": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-303/Bedroom_Balcony/B-303_Bedroom_Balcony_Drone_Composite",
+        "source": "B-303/Bedroom_Balcony/B-303_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-303/Living_Balcony/B-303_Living_Balcony_Drone_Composite",
+        "source": "B-303/Living_Balcony/B-303_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-304": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-304/Bedroom_Balcony/B-304_Bedroom_Balcony_Drone_Composite",
+        "source": "B-304/Bedroom_Balcony/B-304_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-304/Living_Balcony/B-304_Living_Balcony_Drone_Composite",
+        "source": "B-304/Living_Balcony/B-304_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-305": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-305/Bedroom_Balcony/B-305_Bedroom_Balcony_Drone_Composite",
+        "source": "B-305/Bedroom_Balcony/B-305_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-305/Living_Balcony/B-305_Living_Balcony_Drone_Composite",
+        "source": "B-305/Living_Balcony/B-305_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-306": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-306/Bedroom_Balcony/B-306_Bedroom_Balcony_Drone_Composite",
+        "source": "B-306/Bedroom_Balcony/B-306_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-306/Living_Balcony/B-306_Living_Balcony_Drone_Composite",
+        "source": "B-306/Living_Balcony/B-306_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-401": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-401/Living_Balcony/B-401_Living_Balcony_Drone_Composite",
+        "source": "B-401/Living_Balcony/B-401_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-401/MasterBedroom_Balcony/B-401_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-401/MasterBedroom_Balcony/B-401_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-402": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-402/Living_Balcony/B-402_Living_Balcony_Drone_Composite",
+        "source": "B-402/Living_Balcony/B-402_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-402/MasterBedroom_Balcony/B-402_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-402/MasterBedroom_Balcony/B-402_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-403": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-403/Living_Balcony/B-403_Living_Balcony_Drone_Composite",
+        "source": "B-403/Living_Balcony/B-403_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-403/MasterBedroom_Balcony/B-403_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-403/MasterBedroom_Balcony/B-403_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-404": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-404/Living_Balcony/B-404_Living_Balcony_Drone_Composite",
+        "source": "B-404/Living_Balcony/B-404_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-404/MasterBedroom_Balcony/B-404_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-404/MasterBedroom_Balcony/B-404_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-405": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-405/Living_Balcony/B-405_Living_Balcony_Drone_Composite",
+        "source": "B-405/Living_Balcony/B-405_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-405/MasterBedroom_Balcony/B-405_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-405/MasterBedroom_Balcony/B-405_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-406": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-406/Living_Balcony/B-406_Living_Balcony_Drone_Composite",
+        "source": "B-406/Living_Balcony/B-406_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-406/MasterBedroom_Balcony/B-406_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-406/MasterBedroom_Balcony/B-406_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-501": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-501/Bedroom_Balcony/B-501_Bedroom_Balcony_Drone_Composite",
+        "source": "B-501/Bedroom_Balcony/B-501_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-501/Living_Balcony/B-501_Living_Balcony_Drone_Composite",
+        "source": "B-501/Living_Balcony/B-501_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-502": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-502/Bedroom_Balcony/B-502_Bedroom_Balcony_Drone_Composite",
+        "source": "B-502/Bedroom_Balcony/B-502_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-502/Living_Balcony/B-502_Living_Balcony_Drone_Composite",
+        "source": "B-502/Living_Balcony/B-502_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-503": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-503/Bedroom_Balcony/B-503_Bedroom_Balcony_Drone_Composite",
+        "source": "B-503/Bedroom_Balcony/B-503_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-503/Living_Balcony/B-503_Living_Balcony_Drone_Composite",
+        "source": "B-503/Living_Balcony/B-503_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-504": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-504/Bedroom_Balcony/B-504_Bedroom_Balcony_Drone_Composite",
+        "source": "B-504/Bedroom_Balcony/B-504_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-504/Living_Balcony/B-504_Living_Balcony_Drone_Composite",
+        "source": "B-504/Living_Balcony/B-504_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-505": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-505/Bedroom_Balcony/B-505_Bedroom_Balcony_Drone_Composite",
+        "source": "B-505/Bedroom_Balcony/B-505_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-505/Living_Balcony/B-505_Living_Balcony_Drone_Composite",
+        "source": "B-505/Living_Balcony/B-505_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-506": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-506/Bedroom_Balcony/B-506_Bedroom_Balcony_Drone_Composite",
+        "source": "B-506/Bedroom_Balcony/B-506_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-506/Living_Balcony/B-506_Living_Balcony_Drone_Composite",
+        "source": "B-506/Living_Balcony/B-506_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-601": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-601/Living_Balcony/B-601_Living_Balcony_Drone_Composite",
+        "source": "B-601/Living_Balcony/B-601_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-601/MasterBedroom_Balcony/B-601_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-601/MasterBedroom_Balcony/B-601_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-602": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-602/Living_Balcony/B-602_Living_Balcony_Drone_Composite",
+        "source": "B-602/Living_Balcony/B-602_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-602/MasterBedroom_Balcony/B-602_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-602/MasterBedroom_Balcony/B-602_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-603": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-603/Living_Balcony/B-603_Living_Balcony_Drone_Composite",
+        "source": "B-603/Living_Balcony/B-603_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-603/MasterBedroom_Balcony/B-603_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-603/MasterBedroom_Balcony/B-603_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-604": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-604/Living_Balcony/B-604_Living_Balcony_Drone_Composite",
+        "source": "B-604/Living_Balcony/B-604_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-604/MasterBedroom_Balcony/B-604_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-604/MasterBedroom_Balcony/B-604_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-605": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-605/Living_Balcony/B-605_Living_Balcony_Drone_Composite",
+        "source": "B-605/Living_Balcony/B-605_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-605/MasterBedroom_Balcony/B-605_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-605/MasterBedroom_Balcony/B-605_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-606": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-606/Living_Balcony/B-606_Living_Balcony_Drone_Composite",
+        "source": "B-606/Living_Balcony/B-606_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-606/MasterBedroom_Balcony/B-606_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-606/MasterBedroom_Balcony/B-606_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-701": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-701/Bedroom_Balcony/B-701_Bedroom_Balcony_Drone_Composite",
+        "source": "B-701/Bedroom_Balcony/B-701_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-701/Living_Balcony/B-701_Living_Balcony_Drone_Composite",
+        "source": "B-701/Living_Balcony/B-701_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-702": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-702/Bedroom_Balcony/B-702_Bedroom_Balcony_Drone_Composite",
+        "source": "B-702/Bedroom_Balcony/B-702_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-702/Living_Balcony/B-702_Living_Balcony_Drone_Composite",
+        "source": "B-702/Living_Balcony/B-702_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-703": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-703/Bedroom_Balcony/B-703_Bedroom_Balcony_Drone_Composite",
+        "source": "B-703/Bedroom_Balcony/B-703_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-703/Living_Balcony/B-703_Living_Balcony_Drone_Composite",
+        "source": "B-703/Living_Balcony/B-703_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-704": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-704/Bedroom_Balcony/B-704_Bedroom_Balcony_Drone_Composite",
+        "source": "B-704/Bedroom_Balcony/B-704_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-704/Living_Balcony/B-704_Living_Balcony_Drone_Composite",
+        "source": "B-704/Living_Balcony/B-704_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-705": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-705/Bedroom_Balcony/B-705_Bedroom_Balcony_Drone_Composite",
+        "source": "B-705/Bedroom_Balcony/B-705_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-705/Living_Balcony/B-705_Living_Balcony_Drone_Composite",
+        "source": "B-705/Living_Balcony/B-705_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-706": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-706/Bedroom_Balcony/B-706_Bedroom_Balcony_Drone_Composite",
+        "source": "B-706/Bedroom_Balcony/B-706_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-706/Living_Balcony/B-706_Living_Balcony_Drone_Composite",
+        "source": "B-706/Living_Balcony/B-706_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-801": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-801/Living_Balcony/B-801_Living_Balcony_Drone_Composite",
+        "source": "B-801/Living_Balcony/B-801_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-801/MasterBedroom_Balcony/B-801_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-801/MasterBedroom_Balcony/B-801_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-802": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-802/Living_Balcony/B-802_Living_Balcony_Drone_Composite",
+        "source": "B-802/Living_Balcony/B-802_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-802/MasterBedroom_Balcony/B-802_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-802/MasterBedroom_Balcony/B-802_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-803": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-803/Living_Balcony/B-803_Living_Balcony_Drone_Composite",
+        "source": "B-803/Living_Balcony/B-803_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-803/MasterBedroom_Balcony/B-803_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-803/MasterBedroom_Balcony/B-803_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-804": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-804/Living_Balcony/B-804_Living_Balcony_Drone_Composite",
+        "source": "B-804/Living_Balcony/B-804_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-804/MasterBedroom_Balcony/B-804_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-804/MasterBedroom_Balcony/B-804_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-805": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-805/Living_Balcony/B-805_Living_Balcony_Drone_Composite",
+        "source": "B-805/Living_Balcony/B-805_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-805/MasterBedroom_Balcony/B-805_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-805/MasterBedroom_Balcony/B-805_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-806": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-806/Living_Balcony/B-806_Living_Balcony_Drone_Composite",
+        "source": "B-806/Living_Balcony/B-806_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-806/MasterBedroom_Balcony/B-806_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-806/MasterBedroom_Balcony/B-806_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-901": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-901/Bedroom_Balcony/B-901_Bedroom_Balcony_Drone_Composite",
+        "source": "B-901/Bedroom_Balcony/B-901_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-901/Living_Balcony/B-901_Living_Balcony_Drone_Composite",
+        "source": "B-901/Living_Balcony/B-901_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-902": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-902/Bedroom_Balcony/B-902_Bedroom_Balcony_Drone_Composite",
+        "source": "B-902/Bedroom_Balcony/B-902_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-902/Living_Balcony/B-902_Living_Balcony_Drone_Composite",
+        "source": "B-902/Living_Balcony/B-902_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-903": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-903/Bedroom_Balcony/B-903_Bedroom_Balcony_Drone_Composite",
+        "source": "B-903/Bedroom_Balcony/B-903_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-903/Living_Balcony/B-903_Living_Balcony_Drone_Composite",
+        "source": "B-903/Living_Balcony/B-903_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-904": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-904/Bedroom_Balcony/B-904_Bedroom_Balcony_Drone_Composite",
+        "source": "B-904/Bedroom_Balcony/B-904_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-904/Living_Balcony/B-904_Living_Balcony_Drone_Composite",
+        "source": "B-904/Living_Balcony/B-904_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-905": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-905/Bedroom_Balcony/B-905_Bedroom_Balcony_Drone_Composite",
+        "source": "B-905/Bedroom_Balcony/B-905_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-905/Living_Balcony/B-905_Living_Balcony_Drone_Composite",
+        "source": "B-905/Living_Balcony/B-905_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-906": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "B-906/Bedroom_Balcony/B-906_Bedroom_Balcony_Drone_Composite",
+        "source": "B-906/Bedroom_Balcony/B-906_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-906/Living_Balcony/B-906_Living_Balcony_Drone_Composite",
+        "source": "B-906/Living_Balcony/B-906_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-G01": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-G01/Living_Balcony/B-G01_Living_Balcony_Drone_Composite",
+        "source": "B-G01/Living_Balcony/B-G01_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-G01/MasterBedroom_Balcony/B-G01_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-G01/MasterBedroom_Balcony/B-G01_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-G02": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-G02/Living_Balcony/B-G02_Living_Balcony_Drone_Composite",
+        "source": "B-G02/Living_Balcony/B-G02_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-G02/MasterBedroom_Balcony/B-G02_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-G02/MasterBedroom_Balcony/B-G02_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-G03": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-G03/Living_Balcony/B-G03_Living_Balcony_Drone_Composite",
+        "source": "B-G03/Living_Balcony/B-G03_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-G03/MasterBedroom_Balcony/B-G03_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-G03/MasterBedroom_Balcony/B-G03_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-G04": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-G04/Living_Balcony/B-G04_Living_Balcony_Drone_Composite",
+        "source": "B-G04/Living_Balcony/B-G04_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-G04/MasterBedroom_Balcony/B-G04_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-G04/MasterBedroom_Balcony/B-G04_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-G05": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-G05/Living_Balcony/B-G05_Living_Balcony_Drone_Composite",
+        "source": "B-G05/Living_Balcony/B-G05_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-G05/MasterBedroom_Balcony/B-G05_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-G05/MasterBedroom_Balcony/B-G05_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "B-G06": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "B-G06/Living_Balcony/B-G06_Living_Balcony_Drone_Composite",
+        "source": "B-G06/Living_Balcony/B-G06_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "B-G06/MasterBedroom_Balcony/B-G06_MasterBedroom_Balcony_Drone_Composite",
+        "source": "B-G06/MasterBedroom_Balcony/B-G06_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1001": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1001/Living_Balcony/C-1001_Living_Balcony_Drone_Composite",
+        "source": "C-1001/Living_Balcony/C-1001_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1001/MasterBedroom_Balcony/C-1001_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1001/MasterBedroom_Balcony/C-1001_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1002": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1002/Living_Balcony/C-1002_Living_Balcony_Drone_Composite",
+        "source": "C-1002/Living_Balcony/C-1002_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1002/MasterBedroom_Balcony/C-1002_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1002/MasterBedroom_Balcony/C-1002_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1003": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1003/Living_Balcony/C-1003_Living_Balcony_Drone_Composite",
+        "source": "C-1003/Living_Balcony/C-1003_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1003/MasterBedroom_Balcony/C-1003_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1003/MasterBedroom_Balcony/C-1003_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1004": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1004/Living_Balcony/C-1004_Living_Balcony_Drone_Composite",
+        "source": "C-1004/Living_Balcony/C-1004_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1004/MasterBedroom_Balcony/C-1004_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1004/MasterBedroom_Balcony/C-1004_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1005": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1005/Bedroom_Balcony/C-1005_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1005/Bedroom_Balcony/C-1005_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1005/Living_Balcony/C-1005_Living_Balcony_Drone_Composite",
+        "source": "C-1005/Living_Balcony/C-1005_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1005/MasterBedroom_Balcony/C-1005_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1005/MasterBedroom_Balcony/C-1005_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-101": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-101/Living_Balcony/C-101_Living_Balcony_Drone_Composite",
+        "source": "C-101/Living_Balcony/C-101_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-101/MasterBedroom_Balcony/C-101_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-101/MasterBedroom_Balcony/C-101_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-102": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-102/Bedroom_Balcony/C-102_Bedroom_Balcony_Drone_Composite",
+        "source": "C-102/Bedroom_Balcony/C-102_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-102/Living_Balcony/C-102_Living_Balcony_Drone_Composite",
+        "source": "C-102/Living_Balcony/C-102_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-103": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-103/Bedroom_Balcony/C-103_Bedroom_Balcony_Drone_Composite",
+        "source": "C-103/Bedroom_Balcony/C-103_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-103/Living_Balcony/C-103_Living_Balcony_Drone_Composite",
+        "source": "C-103/Living_Balcony/C-103_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-104": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-104/Bedroom_Balcony/C-104_Bedroom_Balcony_Drone_Composite",
+        "source": "C-104/Bedroom_Balcony/C-104_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-104/Living_Balcony/C-104_Living_Balcony_Drone_Composite",
+        "source": "C-104/Living_Balcony/C-104_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-105": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-105/Bedroom_Balcony/C-105_Bedroom_Balcony_Drone_Composite",
+        "source": "C-105/Bedroom_Balcony/C-105_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-105/Living_Balcony/C-105_Living_Balcony_Drone_Composite",
+        "source": "C-105/Living_Balcony/C-105_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-105/MasterBedroom_Balcony/C-105_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-105/MasterBedroom_Balcony/C-105_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1101": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1101/Bedroom_Balcony/C-1101_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1101/Bedroom_Balcony/C-1101_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1101/Living_Balcony/C-1101_Living_Balcony_Drone_Composite",
+        "source": "C-1101/Living_Balcony/C-1101_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1102": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1102/Bedroom_Balcony/C-1102_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1102/Bedroom_Balcony/C-1102_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1102/Living_Balcony/C-1102_Living_Balcony_Drone_Composite",
+        "source": "C-1102/Living_Balcony/C-1102_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1103": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1103/Bedroom_Balcony/C-1103_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1103/Bedroom_Balcony/C-1103_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1103/Living_Balcony/C-1103_Living_Balcony_Drone_Composite",
+        "source": "C-1103/Living_Balcony/C-1103_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1104": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1104/Bedroom_Balcony/C-1104_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1104/Bedroom_Balcony/C-1104_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1104/Living_Balcony/C-1104_Living_Balcony_Drone_Composite",
+        "source": "C-1104/Living_Balcony/C-1104_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1105": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1105/Bedroom_Balcony/C-1105_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1105/Bedroom_Balcony/C-1105_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1105/Living_Balcony/C-1105_Living_Balcony_Drone_Composite",
+        "source": "C-1105/Living_Balcony/C-1105_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1105/MasterBedroom_Balcony/C-1105_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1105/MasterBedroom_Balcony/C-1105_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1201": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1201/Living_Balcony/C-1201_Living_Balcony_Drone_Composite",
+        "source": "C-1201/Living_Balcony/C-1201_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1201/MasterBedroom_Balcony/C-1201_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1201/MasterBedroom_Balcony/C-1201_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1202": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1202/Living_Balcony/C-1202_Living_Balcony_Drone_Composite",
+        "source": "C-1202/Living_Balcony/C-1202_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1202/MasterBedroom_Balcony/C-1202_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1202/MasterBedroom_Balcony/C-1202_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1203": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1203/Living_Balcony/C-1203_Living_Balcony_Drone_Composite",
+        "source": "C-1203/Living_Balcony/C-1203_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1203/MasterBedroom_Balcony/C-1203_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1203/MasterBedroom_Balcony/C-1203_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1204": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1204/Living_Balcony/C-1204_Living_Balcony_Drone_Composite",
+        "source": "C-1204/Living_Balcony/C-1204_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1204/MasterBedroom_Balcony/C-1204_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1204/MasterBedroom_Balcony/C-1204_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1205": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1205/Bedroom_Balcony/C-1205_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1205/Bedroom_Balcony/C-1205_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1205/Living_Balcony/C-1205_Living_Balcony_Drone_Composite",
+        "source": "C-1205/Living_Balcony/C-1205_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1205/MasterBedroom_Balcony/C-1205_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1205/MasterBedroom_Balcony/C-1205_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1401": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1401/Bedroom_Balcony/C-1401_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1401/Bedroom_Balcony/C-1401_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1401/Living_Balcony/C-1401_Living_Balcony_Drone_Composite",
+        "source": "C-1401/Living_Balcony/C-1401_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1402": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1402/Bedroom_Balcony/C-1402_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1402/Bedroom_Balcony/C-1402_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1402/Living_Balcony/C-1402_Living_Balcony_Drone_Composite",
+        "source": "C-1402/Living_Balcony/C-1402_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1403": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1403/Bedroom_Balcony/C-1403_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1403/Bedroom_Balcony/C-1403_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1403/Living_Balcony/C-1403_Living_Balcony_Drone_Composite",
+        "source": "C-1403/Living_Balcony/C-1403_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1404": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1404/Bedroom_Balcony/C-1404_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1404/Bedroom_Balcony/C-1404_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1404/Living_Balcony/C-1404_Living_Balcony_Drone_Composite",
+        "source": "C-1404/Living_Balcony/C-1404_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-1405": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-1405/Bedroom_Balcony/C-1405_Bedroom_Balcony_Drone_Composite",
+        "source": "C-1405/Bedroom_Balcony/C-1405_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-1405/Living_Balcony/C-1405_Living_Balcony_Drone_Composite",
+        "source": "C-1405/Living_Balcony/C-1405_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-1405/MasterBedroom_Balcony/C-1405_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-1405/MasterBedroom_Balcony/C-1405_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-201": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-201/Living_Balcony/C-201_Living_Balcony_Drone_Composite",
+        "source": "C-201/Living_Balcony/C-201_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-201/MasterBedroom_Balcony/C-201_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-201/MasterBedroom_Balcony/C-201_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-202": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-202/Living_Balcony/C-202_Living_Balcony_Drone_Composite",
+        "source": "C-202/Living_Balcony/C-202_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-202/MasterBedroom_Balcony/C-202_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-202/MasterBedroom_Balcony/C-202_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-203": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-203/Living_Balcony/C-203_Living_Balcony_Drone_Composite",
+        "source": "C-203/Living_Balcony/C-203_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-203/MasterBedroom_Balcony/C-203_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-203/MasterBedroom_Balcony/C-203_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-204": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-204/Living_Balcony/C-204_Living_Balcony_Drone_Composite",
+        "source": "C-204/Living_Balcony/C-204_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-204/MasterBedroom_Balcony/C-204_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-204/MasterBedroom_Balcony/C-204_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-205": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-205/Bedroom_Balcony/C-205_Bedroom_Balcony_Drone_Composite",
+        "source": "C-205/Bedroom_Balcony/C-205_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-205/Living_Balcony/C-205_Living_Balcony_Drone_Composite",
+        "source": "C-205/Living_Balcony/C-205_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-205/MasterBedroom_Balcony/C-205_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-205/MasterBedroom_Balcony/C-205_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-301": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-301/Bedroom_Balcony/C-301_Bedroom_Balcony_Drone_Composite",
+        "source": "C-301/Bedroom_Balcony/C-301_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-301/Living_Balcony/C-301_Living_Balcony_Drone_Composite",
+        "source": "C-301/Living_Balcony/C-301_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-302": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-302/Bedroom_Balcony/C-302_Bedroom_Balcony_Drone_Composite",
+        "source": "C-302/Bedroom_Balcony/C-302_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-302/Living_Balcony/C-302_Living_Balcony_Drone_Composite",
+        "source": "C-302/Living_Balcony/C-302_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-303": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-303/Bedroom_Balcony/C-303_Bedroom_Balcony_Drone_Composite",
+        "source": "C-303/Bedroom_Balcony/C-303_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-303/Living_Balcony/C-303_Living_Balcony_Drone_Composite",
+        "source": "C-303/Living_Balcony/C-303_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-304": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-304/Bedroom_Balcony/C-304_Bedroom_Balcony_Drone_Composite",
+        "source": "C-304/Bedroom_Balcony/C-304_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-304/Living_Balcony/C-304_Living_Balcony_Drone_Composite",
+        "source": "C-304/Living_Balcony/C-304_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-305": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-305/Bedroom_Balcony/C-305_Bedroom_Balcony_Drone_Composite",
+        "source": "C-305/Bedroom_Balcony/C-305_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-305/Living_Balcony/C-305_Living_Balcony_Drone_Composite",
+        "source": "C-305/Living_Balcony/C-305_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-305/MasterBedroom_Balcony/C-305_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-305/MasterBedroom_Balcony/C-305_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-401": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-401/Living_Balcony/C-401_Living_Balcony_Drone_Composite",
+        "source": "C-401/Living_Balcony/C-401_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-401/MasterBedroom_Balcony/C-401_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-401/MasterBedroom_Balcony/C-401_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-402": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-402/Living_Balcony/C-402_Living_Balcony_Drone_Composite",
+        "source": "C-402/Living_Balcony/C-402_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-402/MasterBedroom_Balcony/C-402_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-402/MasterBedroom_Balcony/C-402_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-403": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-403/Living_Balcony/C-403_Living_Balcony_Drone_Composite",
+        "source": "C-403/Living_Balcony/C-403_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-403/MasterBedroom_Balcony/C-403_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-403/MasterBedroom_Balcony/C-403_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-404": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-404/Living_Balcony/C-404_Living_Balcony_Drone_Composite",
+        "source": "C-404/Living_Balcony/C-404_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-404/MasterBedroom_Balcony/C-404_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-404/MasterBedroom_Balcony/C-404_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-405": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-405/Bedroom_Balcony/C-405_Bedroom_Balcony_Drone_Composite",
+        "source": "C-405/Bedroom_Balcony/C-405_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-405/Living_Balcony/C-405_Living_Balcony_Drone_Composite",
+        "source": "C-405/Living_Balcony/C-405_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-405/MasterBedroom_Balcony/C-405_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-405/MasterBedroom_Balcony/C-405_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-501": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-501/Bedroom_Balcony/C-501_Bedroom_Balcony_Drone_Composite",
+        "source": "C-501/Bedroom_Balcony/C-501_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-501/Living_Balcony/C-501_Living_Balcony_Drone_Composite",
+        "source": "C-501/Living_Balcony/C-501_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-502": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-502/Bedroom_Balcony/C-502_Bedroom_Balcony_Drone_Composite",
+        "source": "C-502/Bedroom_Balcony/C-502_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-502/Living_Balcony/C-502_Living_Balcony_Drone_Composite",
+        "source": "C-502/Living_Balcony/C-502_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-503": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-503/Bedroom_Balcony/C-503_Bedroom_Balcony_Drone_Composite",
+        "source": "C-503/Bedroom_Balcony/C-503_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-503/Living_Balcony/C-503_Living_Balcony_Drone_Composite",
+        "source": "C-503/Living_Balcony/C-503_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-504": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-504/Bedroom_Balcony/C-504_Bedroom_Balcony_Drone_Composite",
+        "source": "C-504/Bedroom_Balcony/C-504_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-504/Living_Balcony/C-504_Living_Balcony_Drone_Composite",
+        "source": "C-504/Living_Balcony/C-504_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-505": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-505/Bedroom_Balcony/C-505_Bedroom_Balcony_Drone_Composite",
+        "source": "C-505/Bedroom_Balcony/C-505_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-505/Living_Balcony/C-505_Living_Balcony_Drone_Composite",
+        "source": "C-505/Living_Balcony/C-505_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-505/MasterBedroom_Balcony/C-505_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-505/MasterBedroom_Balcony/C-505_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-601": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-601/Living_Balcony/C-601_Living_Balcony_Drone_Composite",
+        "source": "C-601/Living_Balcony/C-601_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-601/MasterBedroom_Balcony/C-601_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-601/MasterBedroom_Balcony/C-601_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-602": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-602/Living_Balcony/C-602_Living_Balcony_Drone_Composite",
+        "source": "C-602/Living_Balcony/C-602_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-602/MasterBedroom_Balcony/C-602_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-602/MasterBedroom_Balcony/C-602_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-603": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-603/Living_Balcony/C-603_Living_Balcony_Drone_Composite",
+        "source": "C-603/Living_Balcony/C-603_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-603/MasterBedroom_Balcony/C-603_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-603/MasterBedroom_Balcony/C-603_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-604": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-604/Living_Balcony/C-604_Living_Balcony_Drone_Composite",
+        "source": "C-604/Living_Balcony/C-604_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-604/MasterBedroom_Balcony/C-604_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-604/MasterBedroom_Balcony/C-604_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-605": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-605/Bedroom_Balcony/C-605_Bedroom_Balcony_Drone_Composite",
+        "source": "C-605/Bedroom_Balcony/C-605_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-605/Living_Balcony/C-605_Living_Balcony_Drone_Composite",
+        "source": "C-605/Living_Balcony/C-605_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-605/MasterBedroom_Balcony/C-605_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-605/MasterBedroom_Balcony/C-605_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-701": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-701/Bedroom_Balcony/C-701_Bedroom_Balcony_Drone_Composite",
+        "source": "C-701/Bedroom_Balcony/C-701_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-701/Living_Balcony/C-701_Living_Balcony_Drone_Composite",
+        "source": "C-701/Living_Balcony/C-701_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-702": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-702/Bedroom_Balcony/C-702_Bedroom_Balcony_Drone_Composite",
+        "source": "C-702/Bedroom_Balcony/C-702_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-702/Living_Balcony/C-702_Living_Balcony_Drone_Composite",
+        "source": "C-702/Living_Balcony/C-702_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-703": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-703/Bedroom_Balcony/C-703_Bedroom_Balcony_Drone_Composite",
+        "source": "C-703/Bedroom_Balcony/C-703_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-703/Living_Balcony/C-703_Living_Balcony_Drone_Composite",
+        "source": "C-703/Living_Balcony/C-703_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-704": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-704/Bedroom_Balcony/C-704_Bedroom_Balcony_Drone_Composite",
+        "source": "C-704/Bedroom_Balcony/C-704_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-704/Living_Balcony/C-704_Living_Balcony_Drone_Composite",
+        "source": "C-704/Living_Balcony/C-704_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-705": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-705/Bedroom_Balcony/C-705_Bedroom_Balcony_Drone_Composite",
+        "source": "C-705/Bedroom_Balcony/C-705_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-705/Living_Balcony/C-705_Living_Balcony_Drone_Composite",
+        "source": "C-705/Living_Balcony/C-705_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-705/MasterBedroom_Balcony/C-705_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-705/MasterBedroom_Balcony/C-705_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-801": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-801/Living_Balcony/C-801_Living_Balcony_Drone_Composite",
+        "source": "C-801/Living_Balcony/C-801_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-801/MasterBedroom_Balcony/C-801_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-801/MasterBedroom_Balcony/C-801_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-802": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-802/Living_Balcony/C-802_Living_Balcony_Drone_Composite",
+        "source": "C-802/Living_Balcony/C-802_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-802/MasterBedroom_Balcony/C-802_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-802/MasterBedroom_Balcony/C-802_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-803": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-803/Living_Balcony/C-803_Living_Balcony_Drone_Composite",
+        "source": "C-803/Living_Balcony/C-803_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-803/MasterBedroom_Balcony/C-803_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-803/MasterBedroom_Balcony/C-803_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-804": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-804/Living_Balcony/C-804_Living_Balcony_Drone_Composite",
+        "source": "C-804/Living_Balcony/C-804_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-804/MasterBedroom_Balcony/C-804_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-804/MasterBedroom_Balcony/C-804_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-805": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-805/Bedroom_Balcony/C-805_Bedroom_Balcony_Drone_Composite",
+        "source": "C-805/Bedroom_Balcony/C-805_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-805/Living_Balcony/C-805_Living_Balcony_Drone_Composite",
+        "source": "C-805/Living_Balcony/C-805_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-805/MasterBedroom_Balcony/C-805_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-805/MasterBedroom_Balcony/C-805_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-901": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-901/Bedroom_Balcony/C-901_Bedroom_Balcony_Drone_Composite",
+        "source": "C-901/Bedroom_Balcony/C-901_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-901/Living_Balcony/C-901_Living_Balcony_Drone_Composite",
+        "source": "C-901/Living_Balcony/C-901_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-902": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-902/Bedroom_Balcony/C-902_Bedroom_Balcony_Drone_Composite",
+        "source": "C-902/Bedroom_Balcony/C-902_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-902/Living_Balcony/C-902_Living_Balcony_Drone_Composite",
+        "source": "C-902/Living_Balcony/C-902_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-903": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-903/Bedroom_Balcony/C-903_Bedroom_Balcony_Drone_Composite",
+        "source": "C-903/Bedroom_Balcony/C-903_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-903/Living_Balcony/C-903_Living_Balcony_Drone_Composite",
+        "source": "C-903/Living_Balcony/C-903_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-904": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-904/Bedroom_Balcony/C-904_Bedroom_Balcony_Drone_Composite",
+        "source": "C-904/Bedroom_Balcony/C-904_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-904/Living_Balcony/C-904_Living_Balcony_Drone_Composite",
+        "source": "C-904/Living_Balcony/C-904_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-905": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-905/Bedroom_Balcony/C-905_Bedroom_Balcony_Drone_Composite",
+        "source": "C-905/Bedroom_Balcony/C-905_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-905/Living_Balcony/C-905_Living_Balcony_Drone_Composite",
+        "source": "C-905/Living_Balcony/C-905_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-905/MasterBedroom_Balcony/C-905_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-905/MasterBedroom_Balcony/C-905_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-G01": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-G01/Living_Balcony/C-G01_Living_Balcony_Drone_Composite",
+        "source": "C-G01/Living_Balcony/C-G01_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-G01/MasterBedroom_Balcony/C-G01_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-G01/MasterBedroom_Balcony/C-G01_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-G02": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-G02/Living_Balcony/C-G02_Living_Balcony_Drone_Composite",
+        "source": "C-G02/Living_Balcony/C-G02_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-G02/MasterBedroom_Balcony/C-G02_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-G02/MasterBedroom_Balcony/C-G02_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-G03": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-G03/Living_Balcony/C-G03_Living_Balcony_Drone_Composite",
+        "source": "C-G03/Living_Balcony/C-G03_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-G03/MasterBedroom_Balcony/C-G03_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-G03/MasterBedroom_Balcony/C-G03_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-G04": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-G04/Living_Balcony/C-G04_Living_Balcony_Drone_Composite",
+        "source": "C-G04/Living_Balcony/C-G04_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-G04/MasterBedroom_Balcony/C-G04_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-G04/MasterBedroom_Balcony/C-G04_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "C-G05": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "C-G05/Bedroom_Balcony/C-G05_Bedroom_Balcony_Drone_Composite",
+        "source": "C-G05/Bedroom_Balcony/C-G05_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "C-G05/Living_Balcony/C-G05_Living_Balcony_Drone_Composite",
+        "source": "C-G05/Living_Balcony/C-G05_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "C-G05/MasterBedroom_Balcony/C-G05_MasterBedroom_Balcony_Drone_Composite",
+        "source": "C-G05/MasterBedroom_Balcony/C-G05_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1001": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1001/Living_Balcony/D-1001_Living_Balcony_Drone_Composite",
+        "source": "D-1001/Living_Balcony/D-1001_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1001/MasterBedroom_Balcony/D-1001_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1001/MasterBedroom_Balcony/D-1001_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1002": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1002/Living_Balcony/D-1002_Living_Balcony_Drone_Composite",
+        "source": "D-1002/Living_Balcony/D-1002_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1002/MasterBedroom_Balcony/D-1002_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1002/MasterBedroom_Balcony/D-1002_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1003": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1003/Living_Balcony/D-1003_Living_Balcony_Drone_Composite",
+        "source": "D-1003/Living_Balcony/D-1003_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1003/MasterBedroom_Balcony/D-1003_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1003/MasterBedroom_Balcony/D-1003_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1004": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1004/Bedroom_Balcony/D-1004_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1004/Bedroom_Balcony/D-1004_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1004/Living_Balcony/D-1004_Living_Balcony_Drone_Composite",
+        "source": "D-1004/Living_Balcony/D-1004_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1004/MasterBedroom_Balcony/D-1004_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1004/MasterBedroom_Balcony/D-1004_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1005": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1005/Living_Balcony/D-1005_Living_Balcony_Drone_Composite",
+        "source": "D-1005/Living_Balcony/D-1005_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1005/MasterBedroom_Balcony/D-1005_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1005/MasterBedroom_Balcony/D-1005_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-101": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-101/Bedroom_Balcony/D-101_Bedroom_Balcony_Drone_Composite",
+        "source": "D-101/Bedroom_Balcony/D-101_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-101/Living_Balcony/D-101_Living_Balcony_Drone_Composite",
+        "source": "D-101/Living_Balcony/D-101_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-102": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-102/Bedroom_Balcony/D-102_Bedroom_Balcony_Drone_Composite",
+        "source": "D-102/Bedroom_Balcony/D-102_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-102/Living_Balcony/D-102_Living_Balcony_Drone_Composite",
+        "source": "D-102/Living_Balcony/D-102_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-103": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-103/Bedroom_Balcony/D-103_Bedroom_Balcony_Drone_Composite",
+        "source": "D-103/Bedroom_Balcony/D-103_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-103/Living_Balcony/D-103_Living_Balcony_Drone_Composite",
+        "source": "D-103/Living_Balcony/D-103_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-104": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-104/Bedroom_Balcony/D-104_Bedroom_Balcony_Drone_Composite",
+        "source": "D-104/Bedroom_Balcony/D-104_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-104/Living_Balcony/D-104_Living_Balcony_Drone_Composite",
+        "source": "D-104/Living_Balcony/D-104_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-104/MasterBedroom_Balcony/D-104_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-104/MasterBedroom_Balcony/D-104_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-105": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-105/Living_Balcony/D-105_Living_Balcony_Drone_Composite",
+        "source": "D-105/Living_Balcony/D-105_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-105/MasterBedroom_Balcony/D-105_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-105/MasterBedroom_Balcony/D-105_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1101": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1101/Bedroom_Balcony/D-1101_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1101/Bedroom_Balcony/D-1101_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1101/Living_Balcony/D-1101_Living_Balcony_Drone_Composite",
+        "source": "D-1101/Living_Balcony/D-1101_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1102": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1102/Bedroom_Balcony/D-1102_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1102/Bedroom_Balcony/D-1102_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1102/Living_Balcony/D-1102_Living_Balcony_Drone_Composite",
+        "source": "D-1102/Living_Balcony/D-1102_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1103": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1103/Bedroom_Balcony/D-1103_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1103/Bedroom_Balcony/D-1103_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1103/Living_Balcony/D-1103_Living_Balcony_Drone_Composite",
+        "source": "D-1103/Living_Balcony/D-1103_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1104": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1104/Bedroom_Balcony/D-1104_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1104/Bedroom_Balcony/D-1104_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1104/Living_Balcony/D-1104_Living_Balcony_Drone_Composite",
+        "source": "D-1104/Living_Balcony/D-1104_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1104/MasterBedroom_Balcony/D-1104_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1104/MasterBedroom_Balcony/D-1104_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1105": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1105/Bedroom_Balcony/D-1105_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1105/Bedroom_Balcony/D-1105_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1105/Living_Balcony/D-1105_Living_Balcony_Drone_Composite",
+        "source": "D-1105/Living_Balcony/D-1105_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1201": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1201/Living_Balcony/D-1201_Living_Balcony_Drone_Composite",
+        "source": "D-1201/Living_Balcony/D-1201_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1201/MasterBedroom_Balcony/D-1201_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1201/MasterBedroom_Balcony/D-1201_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1202": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1202/Living_Balcony/D-1202_Living_Balcony_Drone_Composite",
+        "source": "D-1202/Living_Balcony/D-1202_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1202/MasterBedroom_Balcony/D-1202_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1202/MasterBedroom_Balcony/D-1202_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1203": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1203/Living_Balcony/D-1203_Living_Balcony_Drone_Composite",
+        "source": "D-1203/Living_Balcony/D-1203_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1203/MasterBedroom_Balcony/D-1203_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1203/MasterBedroom_Balcony/D-1203_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1204": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1204/Bedroom_Balcony/D-1204_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1204/Bedroom_Balcony/D-1204_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1204/Living_Balcony/D-1204_Living_Balcony_Drone_Composite",
+        "source": "D-1204/Living_Balcony/D-1204_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1204/MasterBedroom_Balcony/D-1204_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1204/MasterBedroom_Balcony/D-1204_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1205": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1205/Living_Balcony/D-1205_Living_Balcony_Drone_Composite",
+        "source": "D-1205/Living_Balcony/D-1205_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1205/MasterBedroom_Balcony/D-1205_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1205/MasterBedroom_Balcony/D-1205_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1401": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1401/Bedroom_Balcony/D-1401_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1401/Bedroom_Balcony/D-1401_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1401/Living_Balcony/D-1401_Living_Balcony_Drone_Composite",
+        "source": "D-1401/Living_Balcony/D-1401_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1402": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1402/Bedroom_Balcony/D-1402_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1402/Bedroom_Balcony/D-1402_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1402/Living_Balcony/D-1402_Living_Balcony_Drone_Composite",
+        "source": "D-1402/Living_Balcony/D-1402_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1403": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1403/Bedroom_Balcony/D-1403_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1403/Bedroom_Balcony/D-1403_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1403/Living_Balcony/D-1403_Living_Balcony_Drone_Composite",
+        "source": "D-1403/Living_Balcony/D-1403_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1404": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1404/Bedroom_Balcony/D-1404_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1404/Bedroom_Balcony/D-1404_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1404/Living_Balcony/D-1404_Living_Balcony_Drone_Composite",
+        "source": "D-1404/Living_Balcony/D-1404_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-1404/MasterBedroom_Balcony/D-1404_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-1404/MasterBedroom_Balcony/D-1404_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-1405": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-1405/Bedroom_Balcony/D-1405_Bedroom_Balcony_Drone_Composite",
+        "source": "D-1405/Bedroom_Balcony/D-1405_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-1405/Living_Balcony/D-1405_Living_Balcony_Drone_Composite",
+        "source": "D-1405/Living_Balcony/D-1405_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-201": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-201/Living_Balcony/D-201_Living_Balcony_Drone_Composite",
+        "source": "D-201/Living_Balcony/D-201_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-201/MasterBedroom_Balcony/D-201_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-201/MasterBedroom_Balcony/D-201_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-202": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-202/Living_Balcony/D-202_Living_Balcony_Drone_Composite",
+        "source": "D-202/Living_Balcony/D-202_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-202/MasterBedroom_Balcony/D-202_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-202/MasterBedroom_Balcony/D-202_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-203": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-203/Living_Balcony/D-203_Living_Balcony_Drone_Composite",
+        "source": "D-203/Living_Balcony/D-203_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-203/MasterBedroom_Balcony/D-203_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-203/MasterBedroom_Balcony/D-203_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-204": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-204/Bedroom_Balcony/D-204_Bedroom_Balcony_Drone_Composite",
+        "source": "D-204/Bedroom_Balcony/D-204_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-204/Living_Balcony/D-204_Living_Balcony_Drone_Composite",
+        "source": "D-204/Living_Balcony/D-204_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-204/MasterBedroom_Balcony/D-204_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-204/MasterBedroom_Balcony/D-204_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-205": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-205/Living_Balcony/D-205_Living_Balcony_Drone_Composite",
+        "source": "D-205/Living_Balcony/D-205_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-205/MasterBedroom_Balcony/D-205_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-205/MasterBedroom_Balcony/D-205_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-301": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-301/Bedroom_Balcony/D-301_Bedroom_Balcony_Drone_Composite",
+        "source": "D-301/Bedroom_Balcony/D-301_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-301/Living_Balcony/D-301_Living_Balcony_Drone_Composite",
+        "source": "D-301/Living_Balcony/D-301_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-302": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-302/Bedroom_Balcony/D-302_Bedroom_Balcony_Drone_Composite",
+        "source": "D-302/Bedroom_Balcony/D-302_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-302/Living_Balcony/D-302_Living_Balcony_Drone_Composite",
+        "source": "D-302/Living_Balcony/D-302_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-303": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-303/Bedroom_Balcony/D-303_Bedroom_Balcony_Drone_Composite",
+        "source": "D-303/Bedroom_Balcony/D-303_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-303/Living_Balcony/D-303_Living_Balcony_Drone_Composite",
+        "source": "D-303/Living_Balcony/D-303_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-304": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-304/Bedroom_Balcony/D-304_Bedroom_Balcony_Drone_Composite",
+        "source": "D-304/Bedroom_Balcony/D-304_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-304/Living_Balcony/D-304_Living_Balcony_Drone_Composite",
+        "source": "D-304/Living_Balcony/D-304_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-304/MasterBedroom_Balcony/D-304_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-304/MasterBedroom_Balcony/D-304_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-305": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-305/Bedroom_Balcony/D-305_Bedroom_Balcony_Drone_Composite",
+        "source": "D-305/Bedroom_Balcony/D-305_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-305/Living_Balcony/D-305_Living_Balcony_Drone_Composite",
+        "source": "D-305/Living_Balcony/D-305_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-401": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-401/Living_Balcony/D-401_Living_Balcony_Drone_Composite",
+        "source": "D-401/Living_Balcony/D-401_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-401/MasterBedroom_Balcony/D-401_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-401/MasterBedroom_Balcony/D-401_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-402": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-402/Living_Balcony/D-402_Living_Balcony_Drone_Composite",
+        "source": "D-402/Living_Balcony/D-402_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-402/MasterBedroom_Balcony/D-402_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-402/MasterBedroom_Balcony/D-402_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-403": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-403/Living_Balcony/D-403_Living_Balcony_Drone_Composite",
+        "source": "D-403/Living_Balcony/D-403_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-403/MasterBedroom_Balcony/D-403_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-403/MasterBedroom_Balcony/D-403_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-404": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-404/Bedroom_Balcony/D-404_Bedroom_Balcony_Drone_Composite",
+        "source": "D-404/Bedroom_Balcony/D-404_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-404/Living_Balcony/D-404_Living_Balcony_Drone_Composite",
+        "source": "D-404/Living_Balcony/D-404_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-404/MasterBedroom_Balcony/D-404_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-404/MasterBedroom_Balcony/D-404_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-405": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-405/Living_Balcony/D-405_Living_Balcony_Drone_Composite",
+        "source": "D-405/Living_Balcony/D-405_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-405/MasterBedroom_Balcony/D-405_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-405/MasterBedroom_Balcony/D-405_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-501": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-501/Bedroom_Balcony/D-501_Bedroom_Balcony_Drone_Composite",
+        "source": "D-501/Bedroom_Balcony/D-501_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-501/Living_Balcony/D-501_Living_Balcony_Drone_Composite",
+        "source": "D-501/Living_Balcony/D-501_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-502": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-502/Bedroom_Balcony/D-502_Bedroom_Balcony_Drone_Composite",
+        "source": "D-502/Bedroom_Balcony/D-502_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-502/Living_Balcony/D-502_Living_Balcony_Drone_Composite",
+        "source": "D-502/Living_Balcony/D-502_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-503": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-503/Bedroom_Balcony/D-503_Bedroom_Balcony_Drone_Composite",
+        "source": "D-503/Bedroom_Balcony/D-503_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-503/Living_Balcony/D-503_Living_Balcony_Drone_Composite",
+        "source": "D-503/Living_Balcony/D-503_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-504": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-504/Bedroom_Balcony/D-504_Bedroom_Balcony_Drone_Composite",
+        "source": "D-504/Bedroom_Balcony/D-504_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-504/Living_Balcony/D-504_Living_Balcony_Drone_Composite",
+        "source": "D-504/Living_Balcony/D-504_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-504/MasterBedroom_Balcony/D-504_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-504/MasterBedroom_Balcony/D-504_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-505": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-505/Bedroom_Balcony/D-505_Bedroom_Balcony_Drone_Composite",
+        "source": "D-505/Bedroom_Balcony/D-505_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-505/Living_Balcony/D-505_Living_Balcony_Drone_Composite",
+        "source": "D-505/Living_Balcony/D-505_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-601": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-601/Living_Balcony/D-601_Living_Balcony_Drone_Composite",
+        "source": "D-601/Living_Balcony/D-601_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-601/MasterBedroom_Balcony/D-601_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-601/MasterBedroom_Balcony/D-601_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-602": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-602/Living_Balcony/D-602_Living_Balcony_Drone_Composite",
+        "source": "D-602/Living_Balcony/D-602_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-602/MasterBedroom_Balcony/D-602_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-602/MasterBedroom_Balcony/D-602_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-603": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-603/Living_Balcony/D-603_Living_Balcony_Drone_Composite",
+        "source": "D-603/Living_Balcony/D-603_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-603/MasterBedroom_Balcony/D-603_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-603/MasterBedroom_Balcony/D-603_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-604": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-604/Bedroom_Balcony/D-604_Bedroom_Balcony_Drone_Composite",
+        "source": "D-604/Bedroom_Balcony/D-604_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-604/Living_Balcony/D-604_Living_Balcony_Drone_Composite",
+        "source": "D-604/Living_Balcony/D-604_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-604/MasterBedroom_Balcony/D-604_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-604/MasterBedroom_Balcony/D-604_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-605": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-605/Living_Balcony/D-605_Living_Balcony_Drone_Composite",
+        "source": "D-605/Living_Balcony/D-605_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-605/MasterBedroom_Balcony/D-605_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-605/MasterBedroom_Balcony/D-605_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-701": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-701/Bedroom_Balcony/D-701_Bedroom_Balcony_Drone_Composite",
+        "source": "D-701/Bedroom_Balcony/D-701_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-701/Living_Balcony/D-701_Living_Balcony_Drone_Composite",
+        "source": "D-701/Living_Balcony/D-701_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-702": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-702/Bedroom_Balcony/D-702_Bedroom_Balcony_Drone_Composite",
+        "source": "D-702/Bedroom_Balcony/D-702_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-702/Living_Balcony/D-702_Living_Balcony_Drone_Composite",
+        "source": "D-702/Living_Balcony/D-702_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-703": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-703/Bedroom_Balcony/D-703_Bedroom_Balcony_Drone_Composite",
+        "source": "D-703/Bedroom_Balcony/D-703_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-703/Living_Balcony/D-703_Living_Balcony_Drone_Composite",
+        "source": "D-703/Living_Balcony/D-703_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-704": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-704/Bedroom_Balcony/D-704_Bedroom_Balcony_Drone_Composite",
+        "source": "D-704/Bedroom_Balcony/D-704_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-704/Living_Balcony/D-704_Living_Balcony_Drone_Composite",
+        "source": "D-704/Living_Balcony/D-704_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-704/MasterBedroom_Balcony/D-704_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-704/MasterBedroom_Balcony/D-704_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-705": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-705/Bedroom_Balcony/D-705_Bedroom_Balcony_Drone_Composite",
+        "source": "D-705/Bedroom_Balcony/D-705_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-705/Living_Balcony/D-705_Living_Balcony_Drone_Composite",
+        "source": "D-705/Living_Balcony/D-705_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-801": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-801/Living_Balcony/D-801_Living_Balcony_Drone_Composite",
+        "source": "D-801/Living_Balcony/D-801_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-801/MasterBedroom_Balcony/D-801_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-801/MasterBedroom_Balcony/D-801_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-802": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-802/Living_Balcony/D-802_Living_Balcony_Drone_Composite",
+        "source": "D-802/Living_Balcony/D-802_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-802/MasterBedroom_Balcony/D-802_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-802/MasterBedroom_Balcony/D-802_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-803": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-803/Living_Balcony/D-803_Living_Balcony_Drone_Composite",
+        "source": "D-803/Living_Balcony/D-803_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-803/MasterBedroom_Balcony/D-803_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-803/MasterBedroom_Balcony/D-803_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-804": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-804/Bedroom_Balcony/D-804_Bedroom_Balcony_Drone_Composite",
+        "source": "D-804/Bedroom_Balcony/D-804_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-804/Living_Balcony/D-804_Living_Balcony_Drone_Composite",
+        "source": "D-804/Living_Balcony/D-804_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-804/MasterBedroom_Balcony/D-804_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-804/MasterBedroom_Balcony/D-804_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-805": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-805/Living_Balcony/D-805_Living_Balcony_Drone_Composite",
+        "source": "D-805/Living_Balcony/D-805_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-805/MasterBedroom_Balcony/D-805_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-805/MasterBedroom_Balcony/D-805_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-901": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-901/Bedroom_Balcony/D-901_Bedroom_Balcony_Drone_Composite",
+        "source": "D-901/Bedroom_Balcony/D-901_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-901/Living_Balcony/D-901_Living_Balcony_Drone_Composite",
+        "source": "D-901/Living_Balcony/D-901_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-902": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-902/Bedroom_Balcony/D-902_Bedroom_Balcony_Drone_Composite",
+        "source": "D-902/Bedroom_Balcony/D-902_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-902/Living_Balcony/D-902_Living_Balcony_Drone_Composite",
+        "source": "D-902/Living_Balcony/D-902_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-903": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-903/Bedroom_Balcony/D-903_Bedroom_Balcony_Drone_Composite",
+        "source": "D-903/Bedroom_Balcony/D-903_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-903/Living_Balcony/D-903_Living_Balcony_Drone_Composite",
+        "source": "D-903/Living_Balcony/D-903_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-904": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-904/Bedroom_Balcony/D-904_Bedroom_Balcony_Drone_Composite",
+        "source": "D-904/Bedroom_Balcony/D-904_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-904/Living_Balcony/D-904_Living_Balcony_Drone_Composite",
+        "source": "D-904/Living_Balcony/D-904_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-904/MasterBedroom_Balcony/D-904_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-904/MasterBedroom_Balcony/D-904_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-905": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-905/Bedroom_Balcony/D-905_Bedroom_Balcony_Drone_Composite",
+        "source": "D-905/Bedroom_Balcony/D-905_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-905/Living_Balcony/D-905_Living_Balcony_Drone_Composite",
+        "source": "D-905/Living_Balcony/D-905_Living_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-G01": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-G01/Living_Balcony/D-G01_Living_Balcony_Drone_Composite",
+        "source": "D-G01/Living_Balcony/D-G01_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-G01/MasterBedroom_Balcony/D-G01_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-G01/MasterBedroom_Balcony/D-G01_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-G02": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-G02/Living_Balcony/D-G02_Living_Balcony_Drone_Composite",
+        "source": "D-G02/Living_Balcony/D-G02_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-G02/MasterBedroom_Balcony/D-G02_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-G02/MasterBedroom_Balcony/D-G02_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-G03": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-G03/Living_Balcony/D-G03_Living_Balcony_Drone_Composite",
+        "source": "D-G03/Living_Balcony/D-G03_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-G03/MasterBedroom_Balcony/D-G03_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-G03/MasterBedroom_Balcony/D-G03_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-G04": [
+      {
+        "room": "Bedroom_Balcony",
+        "label": "Bedroom Balcony",
+        "folder": "D-G04/Bedroom_Balcony/D-G04_Bedroom_Balcony_Drone_Composite",
+        "source": "D-G04/Bedroom_Balcony/D-G04_Bedroom_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-G04/Living_Balcony/D-G04_Living_Balcony_Drone_Composite",
+        "source": "D-G04/Living_Balcony/D-G04_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-G04/MasterBedroom_Balcony/D-G04_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-G04/MasterBedroom_Balcony/D-G04_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ],
+    "D-G05": [
+      {
+        "room": "Living_Balcony",
+        "label": "Living Balcony",
+        "folder": "D-G05/Living_Balcony/D-G05_Living_Balcony_Drone_Composite",
+        "source": "D-G05/Living_Balcony/D-G05_Living_Balcony_Drone_Composite.png"
+      },
+      {
+        "room": "MasterBedroom_Balcony",
+        "label": "Master bedroom Balcony",
+        "folder": "D-G05/MasterBedroom_Balcony/D-G05_MasterBedroom_Balcony_Drone_Composite",
+        "source": "D-G05/MasterBedroom_Balcony/D-G05_MasterBedroom_Balcony_Drone_Composite.png"
+      }
+    ]
+  }
+}

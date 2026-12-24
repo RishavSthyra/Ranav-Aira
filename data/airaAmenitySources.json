@@ -1,0 +1,10 @@
+[
+  { "slug": "swimming-pool", "source": "pool.mp4" },
+  { "slug": "fitness-studio", "source": "fitness studio.mp4" },
+  { "slug": "billiards", "source": "billards.mp4" },
+  { "slug": "kids-indoor-play-room", "source": "kids indoor play room.mp4" },
+  { "slug": "lounge", "source": "lounge.mp4" },
+  { "slug": "multipurpose-court", "source": "multpurpose court.mp4" },
+  { "slug": "outdoor-play-area", "source": "outdoor play area.mp4" },
+  { "slug": "sit-out", "source": "sitout.mp4" }
+]

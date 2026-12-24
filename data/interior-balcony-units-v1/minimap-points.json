@@ -1,0 +1,1062 @@
+{
+  "version": 1,
+  "note": "Fixed visual anchors on original artwork. Never index-based; layout and floor variant checked by asset key.",
+  "plans": {
+    "P01": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 01 - 4BHK 4T Type 1 - Ground + Even Floors - East.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 76.772,
+          "top": 3.704,
+          "entry": {
+            "left": 75.591,
+            "top": 12.963
+          }
+        },
+        "Living_Balcony": {
+          "left": 16.142,
+          "top": 44.444,
+          "entry": {
+            "left": 34.252,
+            "top": 44.444
+          }
+        },
+        "MasterBedroom_Balcony": {
+          "left": 16.929,
+          "top": 91.481,
+          "entry": {
+            "left": 38.189,
+            "top": 90.741
+          }
+        }
+      }
+    },
+    "P02": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 01 - 4BHK 4T Type 1 - First + Odd Floors - East.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 40.562,
+          "top": 3.704,
+          "entry": {
+            "left": 40.161,
+            "top": 12.963
+          }
+        },
+        "Living_Balcony": {
+          "left": 14.056,
+          "top": 42.593,
+          "entry": {
+            "left": 32.129,
+            "top": 42.593
+          }
+        },
+        "MasterBedroom_Balcony": {
+          "left": 16.466,
+          "top": 91.667,
+          "entry": {
+            "left": 37.349,
+            "top": 88.889
+          }
+        }
+      }
+    },
+    "P03": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 02 - 3BHK 3T Type 1 - Ground + Even Floors - East.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 17.898,
+          "entry": {
+            "left": 13.333,
+            "top": 32.955
+          }
+        },
+        "Living_Balcony": {
+          "left": 52.5,
+          "top": 18.75,
+          "entry": {
+            "left": 52.5,
+            "top": 35.795
+          }
+        }
+      }
+    },
+    "P04": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 02 - 3BHK 3T Type 1 - First + Odd Floors - East.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 87.5,
+          "top": 8.807,
+          "entry": {
+            "left": 87.5,
+            "top": 27.273
+          }
+        },
+        "Living_Balcony": {
+          "left": 60.833,
+          "top": 18.75,
+          "entry": {
+            "left": 60.833,
+            "top": 34.375
+          }
+        }
+      }
+    },
+    "P05": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 03 - 3BHK 3T Type 1a - Ground + Even Floors - West.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 18.75,
+          "entry": {
+            "left": 12.5,
+            "top": 32.955
+          }
+        },
+        "Living_Balcony": {
+          "left": 56.667,
+          "top": 18.75,
+          "entry": {
+            "left": 56.667,
+            "top": 35.795
+          }
+        }
+      }
+    },
+    "P06": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 03 - 3BHK 3T Type 1a - First + Odd Floors - West.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 87.5,
+          "top": 8.239,
+          "entry": {
+            "left": 87.5,
+            "top": 27.273
+          }
+        },
+        "Living_Balcony": {
+          "left": 56.667,
+          "top": 18.75,
+          "entry": {
+            "left": 56.667,
+            "top": 35.795
+          }
+        }
+      }
+    },
+    "P07": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 04 - 3.5BHK 3T Type 1 - Ground + Even Floors - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 91.198,
+          "entry": {
+            "left": 12.5,
+            "top": 76.528
+          }
+        },
+        "Living_Balcony": {
+          "left": 40.833,
+          "top": 75.306,
+          "entry": {
+            "left": 40.833,
+            "top": 61.125
+          }
+        }
+      }
+    },
+    "P08": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 04 - 3.5BHK 3T Type 1 - First + Odd Floors - North.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 89.167,
+          "top": 82.086,
+          "entry": {
+            "left": 89.167,
+            "top": 66.043
+          }
+        },
+        "Living_Balcony": {
+          "left": 41.667,
+          "top": 81.818,
+          "entry": {
+            "left": 41.667,
+            "top": 66.845
+          }
+        }
+      }
+    },
+    "P09": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 05 - 2BHK 2T Type 1 - Ground Floor - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 18.992,
+          "top": 90.741,
+          "entry": {
+            "left": 18.992,
+            "top": 78.704
+          }
+        },
+        "Living_Balcony": {
+          "left": 81.008,
+          "top": 87.963,
+          "entry": {
+            "left": 81.008,
+            "top": 73.148
+          }
+        }
+      }
+    },
+    "P10": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 05 - 2BHK 2T Type 1 - First Floor - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 19.498,
+          "top": 90,
+          "entry": {
+            "left": 19.112,
+            "top": 77.778
+          }
+        },
+        "Living_Balcony": {
+          "left": 79.923,
+          "top": 87.963,
+          "entry": {
+            "left": 79.923,
+            "top": 74.074
+          }
+        }
+      }
+    },
+    "P11": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 05 - 3BHK 3T Type 4 - Second + Even Floors - North - Special.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 90.741,
+          "entry": {
+            "left": 11.667,
+            "top": 73.81
+          }
+        },
+        "Living_Balcony": {
+          "left": 40,
+          "top": 79.101,
+          "entry": {
+            "left": 40,
+            "top": 64.55
+          }
+        }
+      }
+    },
+    "P12": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 05 - 3BHK 3T Type 4 - Third + Odd Floors - North - Special.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 88.333,
+          "top": 81.452,
+          "entry": {
+            "left": 88.333,
+            "top": 64.785
+          }
+        },
+        "Living_Balcony": {
+          "left": 40.833,
+          "top": 80.914,
+          "entry": {
+            "left": 40.833,
+            "top": 66.129
+          }
+        }
+      }
+    },
+    "P13": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 01 - 2BHK 2T Type 2 - Ground Floor - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 18.54,
+          "top": 90.741,
+          "entry": {
+            "left": 18.54,
+            "top": 77.778
+          }
+        },
+        "Living_Balcony": {
+          "left": 80.671,
+          "top": 85.926,
+          "entry": {
+            "left": 80.671,
+            "top": 72.222
+          }
+        }
+      }
+    },
+    "P14": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 01 - 2BHK 2T Type 2 - First Floor - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 17.934,
+          "top": 90.741,
+          "entry": {
+            "left": 17.934,
+            "top": 77.778
+          }
+        },
+        "Living_Balcony": {
+          "left": 80.312,
+          "top": 85.185,
+          "entry": {
+            "left": 80.312,
+            "top": 72.222
+          }
+        }
+      }
+    },
+    "P15": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 01 - 3.5BHK 3T Type 2 - Second + Even Floors - North - Special.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.333,
+          "top": 91.4,
+          "entry": {
+            "left": 11.333,
+            "top": 75.921
+          }
+        },
+        "Living_Balcony": {
+          "left": 40,
+          "top": 74.693,
+          "entry": {
+            "left": 40,
+            "top": 61.179
+          }
+        }
+      }
+    },
+    "P16": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 01 - 3.5BHK 3T Type 2 - Third + Odd Floors - North - Special.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 89.167,
+          "top": 82.086,
+          "entry": {
+            "left": 89.167,
+            "top": 64.706
+          }
+        },
+        "Living_Balcony": {
+          "left": 41.667,
+          "top": 82.086,
+          "entry": {
+            "left": 41.667,
+            "top": 66.043
+          }
+        }
+      }
+    },
+    "P17": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 02 - 3BHK 3T Type 2 - Ground + Even Floors - East.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 15.32,
+          "entry": {
+            "left": 11.667,
+            "top": 33.426
+          }
+        },
+        "Living_Balcony": {
+          "left": 56.667,
+          "top": 19.499,
+          "entry": {
+            "left": 56.667,
+            "top": 34.819
+          }
+        }
+      }
+    },
+    "P18": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 02 - 3BHK 3T Type 2 - First + Odd Floors - East.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 87.5,
+          "top": 9.471,
+          "entry": {
+            "left": 87.5,
+            "top": 27.855
+          }
+        },
+        "Living_Balcony": {
+          "left": 56.667,
+          "top": 19.499,
+          "entry": {
+            "left": 56.667,
+            "top": 36.212
+          }
+        }
+      }
+    },
+    "P19": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 03 - 3BHK 3T Type 1 - Ground + Even Floors - East.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 18.182,
+          "entry": {
+            "left": 11.667,
+            "top": 34.375
+          }
+        },
+        "Living_Balcony": {
+          "left": 57.5,
+          "top": 18.75,
+          "entry": {
+            "left": 57.5,
+            "top": 35.795
+          }
+        }
+      }
+    },
+    "P20": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 03 - 3BHK 3T Type 1 - First + Odd Floors - East.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 87.5,
+          "top": 8.807,
+          "entry": {
+            "left": 87.5,
+            "top": 27.273
+          }
+        },
+        "Living_Balcony": {
+          "left": 57.5,
+          "top": 18.75,
+          "entry": {
+            "left": 57.5,
+            "top": 35.795
+          }
+        }
+      }
+    },
+    "P21": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 04 - 3BHK 3T Type 2a - Ground + Even Floors - West.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 15.922,
+          "entry": {
+            "left": 11.667,
+            "top": 33.24
+          }
+        },
+        "Living_Balcony": {
+          "left": 55.833,
+          "top": 19.274,
+          "entry": {
+            "left": 55.833,
+            "top": 36.034
+          }
+        }
+      }
+    },
+    "P22": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 04 - 3BHK 3T Type 2a - First + Odd Floors - West.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 87.5,
+          "top": 9.524,
+          "entry": {
+            "left": 87.5,
+            "top": 27.731
+          }
+        },
+        "Living_Balcony": {
+          "left": 57.5,
+          "top": 19.328,
+          "entry": {
+            "left": 57.5,
+            "top": 36.134
+          }
+        }
+      }
+    },
+    "P23": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 05 - 3.5BHK 3T Type 1 - Ground + Even Floors - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 91.283,
+          "entry": {
+            "left": 11.667,
+            "top": 76.755
+          }
+        },
+        "Living_Balcony": {
+          "left": 40,
+          "top": 74.818,
+          "entry": {
+            "left": 40,
+            "top": 62.228
+          }
+        }
+      }
+    },
+    "P24": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 05 - 3.5BHK 3T Type 1 - First + Odd Floors - North.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 89.167,
+          "top": 81.746,
+          "entry": {
+            "left": 89.167,
+            "top": 64.55
+          }
+        },
+        "Living_Balcony": {
+          "left": 40,
+          "top": 81.746,
+          "entry": {
+            "left": 40,
+            "top": 67.196
+          }
+        }
+      }
+    },
+    "P25": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 06 - 3BHK 3T Type 3 - Ground + Even Floors - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 12.5,
+          "top": 90.865,
+          "entry": {
+            "left": 12.5,
+            "top": 76.442
+          }
+        },
+        "Living_Balcony": {
+          "left": 41.667,
+          "top": 74.76,
+          "entry": {
+            "left": 41.667,
+            "top": 60.817
+          }
+        }
+      }
+    },
+    "P26": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower B - Flat 06 - 3BHK 3T Type 3 - First + Odd Floors - North.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 89.667,
+          "top": 52.062,
+          "entry": {
+            "left": 89.667,
+            "top": 35.825
+          }
+        },
+        "Living_Balcony": {
+          "left": 42.5,
+          "top": 80.155,
+          "entry": {
+            "left": 42.5,
+            "top": 66.237
+          }
+        }
+      }
+    },
+    "P27": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 01 - 2BHK 2T Type 1 - Ground Floor - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 19.582,
+          "top": 90.741,
+          "entry": {
+            "left": 19.582,
+            "top": 78.704
+          }
+        },
+        "Living_Balcony": {
+          "left": 79.468,
+          "top": 87.963,
+          "entry": {
+            "left": 79.468,
+            "top": 73.148
+          }
+        }
+      }
+    },
+    "P28": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 01 - 2BHK 2T Type 1 - First Floor - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 19.386,
+          "top": 89.815,
+          "entry": {
+            "left": 19.386,
+            "top": 77.778
+          }
+        },
+        "Living_Balcony": {
+          "left": 78.887,
+          "top": 87.037,
+          "entry": {
+            "left": 78.887,
+            "top": 74.074
+          }
+        }
+      }
+    },
+    "P29": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 01 - 3BHK 3T Type 4 - Second + Even Floors - North - Special.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 90.39,
+          "entry": {
+            "left": 11.667,
+            "top": 73.506
+          }
+        },
+        "Living_Balcony": {
+          "left": 40.833,
+          "top": 78.701,
+          "entry": {
+            "left": 40.833,
+            "top": 64.416
+          }
+        }
+      }
+    },
+    "P30": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 01 - 3BHK 3T Type 4 - Third + Odd Floors - North - Special.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 88.333,
+          "top": 81.383,
+          "entry": {
+            "left": 88.333,
+            "top": 65.16
+          }
+        },
+        "Living_Balcony": {
+          "left": 40,
+          "top": 81.915,
+          "entry": {
+            "left": 40,
+            "top": 66.489
+          }
+        }
+      }
+    },
+    "P31": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 02 - 3.5BHK 3T Type 2 - Ground + Even Floors - North.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 91.262,
+          "entry": {
+            "left": 11.667,
+            "top": 76.699
+          }
+        },
+        "Living_Balcony": {
+          "left": 40,
+          "top": 75.485,
+          "entry": {
+            "left": 40,
+            "top": 61.408
+          }
+        }
+      }
+    },
+    "P32": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 02 - 3.5BHK 3T Type 2 - First + Odd Floors - North.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 88.667,
+          "top": 81.6,
+          "entry": {
+            "left": 88.667,
+            "top": 66.133
+          }
+        },
+        "Living_Balcony": {
+          "left": 40,
+          "top": 82.133,
+          "entry": {
+            "left": 40,
+            "top": 66.933
+          }
+        }
+      }
+    },
+    "P33": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flats 03 & 04 - 3BHK 3T Type 1 - Ground + Even Floors - East.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 11.667,
+          "top": 18.182,
+          "entry": {
+            "left": 11.667,
+            "top": 34.943
+          }
+        },
+        "Living_Balcony": {
+          "left": 56.667,
+          "top": 18.75,
+          "entry": {
+            "left": 56.667,
+            "top": 35.795
+          }
+        }
+      }
+    },
+    "P34": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flats 03 & 04 - 3BHK 3T Type 1 - First + Odd Floors - East.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 87.5,
+          "top": 8.807,
+          "entry": {
+            "left": 87.5,
+            "top": 27.273
+          }
+        },
+        "Living_Balcony": {
+          "left": 57.5,
+          "top": 18.75,
+          "entry": {
+            "left": 57.5,
+            "top": 35.795
+          }
+        }
+      }
+    },
+    "P35": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 05 - 4BHK 4T Type 1a - Ground + Even Floors - West.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 57.576,
+          "top": 4.074,
+          "entry": {
+            "left": 57.576,
+            "top": 13.889
+          }
+        },
+        "Living_Balcony": {
+          "left": 83.333,
+          "top": 43.519,
+          "entry": {
+            "left": 63.258,
+            "top": 43.519
+          }
+        },
+        "MasterBedroom_Balcony": {
+          "left": 82.576,
+          "top": 91.111,
+          "entry": {
+            "left": 62.121,
+            "top": 90.741
+          }
+        }
+      }
+    },
+    "P36": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower C - Flat 05 - 4BHK 4T Type 1a - First + Odd Floors - West.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 24.206,
+          "top": 4.259,
+          "entry": {
+            "left": 24.206,
+            "top": 13.889
+          }
+        },
+        "Living_Balcony": {
+          "left": 85.714,
+          "top": 44.444,
+          "entry": {
+            "left": 65.873,
+            "top": 44.444
+          }
+        },
+        "MasterBedroom_Balcony": {
+          "left": 81.746,
+          "top": 90.741,
+          "entry": {
+            "left": 59.921,
+            "top": 88.889
+          }
+        }
+      }
+    },
+    "P37": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 01 - 3.5BHK 3T Type 1 - Ground + Even Floors - East.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 7.297,
+          "top": 87.963,
+          "entry": {
+            "left": 24.324,
+            "top": 87.963
+          }
+        },
+        "Living_Balcony": {
+          "left": 20.27,
+          "top": 53.704,
+          "entry": {
+            "left": 37.027,
+            "top": 53.704
+          }
+        }
+      }
+    },
+    "P38": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 01 - 3.5BHK 3T Type 1 - First + Odd Floors - East.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 16.814,
+          "top": 11.111,
+          "entry": {
+            "left": 35.398,
+            "top": 11.111
+          }
+        },
+        "Living_Balcony": {
+          "left": 16.224,
+          "top": 60.185,
+          "entry": {
+            "left": 33.923,
+            "top": 60.185
+          }
+        }
+      }
+    },
+    "P39": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 02 - 3BHK 3T Type 1 - Ground + Even Floors - West.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 81.873,
+          "top": 87.037,
+          "entry": {
+            "left": 62.236,
+            "top": 87.037
+          }
+        },
+        "Living_Balcony": {
+          "left": 81.873,
+          "top": 36.111,
+          "entry": {
+            "left": 62.236,
+            "top": 36.111
+          }
+        }
+      }
+    },
+    "P40": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 02 - 3BHK 3T Type 1 - First + Odd Floors - West.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 91.185,
+          "top": 11.111,
+          "entry": {
+            "left": 72.036,
+            "top": 11.111
+          }
+        },
+        "Living_Balcony": {
+          "left": 86.626,
+          "top": 44.444,
+          "entry": {
+            "left": 66.869,
+            "top": 44.444
+          }
+        }
+      }
+    },
+    "P41": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 03 - 3BHK 3T Type 1 - Ground + Even Floors - West.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 82.53,
+          "top": 87.037,
+          "entry": {
+            "left": 62.048,
+            "top": 87.037
+          }
+        },
+        "Living_Balcony": {
+          "left": 83.133,
+          "top": 37.037,
+          "entry": {
+            "left": 63.554,
+            "top": 37.037
+          }
+        }
+      }
+    },
+    "P42": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 03 - 3BHK 3T Type 1 - First + Odd Floors - West.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 91.566,
+          "top": 11.111,
+          "entry": {
+            "left": 71.084,
+            "top": 11.111
+          }
+        },
+        "Living_Balcony": {
+          "left": 91.566,
+          "top": 44.444,
+          "entry": {
+            "left": 70.482,
+            "top": 44.444
+          }
+        }
+      }
+    },
+    "P43": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 04 - 4BHK 4T Type 1 - Ground + Even Floors - North.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 95.833,
+          "top": 22.867,
+          "entry": {
+            "left": 85.833,
+            "top": 22.867
+          }
+        },
+        "Living_Balcony": {
+          "left": 54.167,
+          "top": 83.618,
+          "entry": {
+            "left": 54.167,
+            "top": 63.823
+          }
+        },
+        "MasterBedroom_Balcony": {
+          "left": 8.833,
+          "top": 81.911,
+          "entry": {
+            "left": 8.833,
+            "top": 62.457
+          }
+        }
+      }
+    },
+    "P44": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 04 - 4BHK 4T Type 1 - First + Odd Floors - North.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 95.833,
+          "top": 57.194,
+          "entry": {
+            "left": 85.833,
+            "top": 57.194
+          }
+        },
+        "Living_Balcony": {
+          "left": 54.167,
+          "top": 83.453,
+          "entry": {
+            "left": 54.167,
+            "top": 62.59
+          }
+        },
+        "MasterBedroom_Balcony": {
+          "left": 8.333,
+          "top": 80.576,
+          "entry": {
+            "left": 12.833,
+            "top": 59.712
+          }
+        }
+      }
+    },
+    "P45": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 05 - 2BHK 2T Type 1 - Ground Floor - East.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 7.748,
+          "top": 79.63,
+          "entry": {
+            "left": 21.261,
+            "top": 79.63
+          }
+        },
+        "Living_Balcony": {
+          "left": 11.351,
+          "top": 18.148,
+          "entry": {
+            "left": 26.667,
+            "top": 18.148
+          }
+        }
+      }
+    },
+    "P46": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 05 - 2BHK 2T Type 1 - First Floor - East.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 7.748,
+          "top": 78.704,
+          "entry": {
+            "left": 22.162,
+            "top": 78.704
+          }
+        },
+        "Living_Balcony": {
+          "left": 11.351,
+          "top": 18.148,
+          "entry": {
+            "left": 25.766,
+            "top": 18.148
+          }
+        }
+      }
+    },
+    "P47": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 05 - 3BHK 3T Type 4 - Second + Even Floors - East - Special.avif",
+      "points": {
+        "MasterBedroom_Balcony": {
+          "left": 8.211,
+          "top": 87.963,
+          "entry": {
+            "left": 26.686,
+            "top": 87.963
+          }
+        },
+        "Living_Balcony": {
+          "left": 16.422,
+          "top": 53.704,
+          "entry": {
+            "left": 34.604,
+            "top": 53.704
+          }
+        }
+      }
+    },
+    "P48": {
+      "imageR2Key": "TULA/Images/unit-plans/v3-corrected/Tower D - Flat 05 - 3BHK 3T Type 4 - Third + Odd Floors - East - Special.avif",
+      "points": {
+        "Bedroom_Balcony": {
+          "left": 17.262,
+          "top": 11.111,
+          "entry": {
+            "left": 36.607,
+            "top": 11.111
+          }
+        },
+        "Living_Balcony": {
+          "left": 17.857,
+          "top": 61.111,
+          "entry": {
+            "left": 35.714,
+            "top": 61.111
+          }
+        }
+      }
+    }
+  }
+}

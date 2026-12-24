@@ -1,0 +1,79 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/.next-stale-*/
+/out/
+
+# production
+/build
+
+# Local panorama sources and generated verification/build artifacts
+/raw-panos/
+/output/
+
+# AIRA panorama upload copies; runtime delivery uses Cloudflare R2
+/public/exterior-panos-v1/
+/public/exterior-panos-v2/
+/public/clubhouse-panos-v1/
+
+# Offline video/model sources, not used by the active website
+/public/AIRA_360_4K_30fps.mp4
+/public/AIRA_360_4K_30fps_scrub_gop3_45mbps.mp4
+/public/models/aira-masterplan/
+/public/models/*.max
+
+# Local full-resolution bare-shell sources and generated CDN-ready panorama tiles
+/public/Upscaled_Panos_Bareshells/
+/public/interior-bareshell-48-plans-v1/
+/public/interior-bareshell-48-plans-v2/
+/public/interior-balcony-units-v1/
+/TULA_3bhk_4bhk/
+/public/interior-furnished-3-5bhk-v1/
+/public/interior-furnished-4bhk-v1/
+/PANO_RENDERS_NEW_8k/
+/Exterior_pano_12k_v3/
+/public/exterior-pano-v3/
+
+# Full-resolution corrected PNG sources; the optimized AVIF derivatives are used by the app.
+/public/Whispers of Trees - Corrected Transparent Unit Plans/
+/public/Aira - 8K PNG/
+/output/aira-floor-plans/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# environment variables
+.env
+tmp

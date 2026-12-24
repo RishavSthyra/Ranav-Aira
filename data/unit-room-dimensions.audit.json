@@ -1,0 +1,2893 @@
+{
+  "sources": [
+    {
+      "id": "tower",
+      "filename": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "sha256": "b9c7e655a0deae6afb70bd26f033d76f5150cfcf96c9c417646af34c6d9ce803",
+      "format": "AC1032",
+      "reader": "@mlightcad/libredwg-web@0.9.3",
+      "unknownEntityCount": 0
+    },
+    {
+      "id": "d",
+      "filename": "D_TowerFLoorPlans.dwg",
+      "sha256": "09d4e8ad8ef7bfe2c09deec7a6c214ff2c0290865b6e58ff302ff57bf04b7f26",
+      "format": "AC1032",
+      "reader": "@mlightcad/libredwg-web@0.9.3",
+      "unknownEntityCount": 0
+    }
+  ],
+  "units": "metres",
+  "displayUnits": "feet-and-inches",
+  "displayRounding": "nearest inch",
+  "method": "Read original DWG room text entities and preserve native metric precision in this audit only; convert displayed dimensions to feet and inches; group balcony section width labels by connected physical balcony.",
+  "annotationConflicts": [
+    "Render images and CAD annotations are different revisions. CAD metric annotation values are used, as requested; no image label is silently treated as a CAD measurement.",
+    "AETwtwer (B flat 06) has conflicting imperial and metric toilet annotations. The metric values, with entity handles, are retained rather than pairing unrelated imperial labels."
+  ],
+  "roomLayouts": {
+    "a4": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "4bhk +text",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "4.875",
+            "3.650"
+          ],
+          "cadHandle": "A6DE1",
+          "sourceLabel": "MASTER BEDROOM\n4.875 X 3.650"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.65",
+            "3.35"
+          ],
+          "cadHandle": "A6DE4",
+          "sourceLabel": "BEDROOM\n3.65 X 3.35"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.975",
+            "3.35"
+          ],
+          "cadHandle": "A6DE5",
+          "sourceLabel": "BEDROOM\n3.975 X 3.35"
+        },
+        {
+          "name": "Bedroom 3",
+          "metres": [
+            "3.95",
+            "3.35"
+          ],
+          "cadHandle": "A6DEB",
+          "sourceLabel": "BEDROOM\n3.95 X 3.35"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "4.875",
+            "7.00"
+          ],
+          "cadHandle": "A6DEC",
+          "sourceLabel": "LIVING/DINING\n4.875 X 7.00"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "2.75",
+            "3.80"
+          ],
+          "cadHandle": "A6DDF",
+          "sourceLabel": "KITCHEN\n2.75 X 3.80"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "2.75",
+            "1.525"
+          ],
+          "cadHandle": "A6DE0",
+          "sourceLabel": "UTILITY\n2.75 X 1.525"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "2.55",
+            "1.70"
+          ],
+          "cadHandle": "A6DE8",
+          "sourceLabel": "FOYER\n2.55 X 1.70"
+        },
+        {
+          "name": "Study/Home Office/Puja",
+          "metres": [
+            "2.75",
+            "3.050"
+          ],
+          "cadHandle": "A6DE7",
+          "sourceLabel": "HOME OFFICE/ LOUNGE/PUJA/\nSTUDY/\n2.75 X 3.050"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "2.75",
+            "1.625"
+          ],
+          "cadHandle": "A6DE2",
+          "sourceLabel": "W.I.W\n2.75 X 1.625"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.75",
+            "1.825"
+          ],
+          "cadHandle": "A6DE3",
+          "sourceLabel": "TOILET\n2.75 X 1.825"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "A6DE6",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "A6DE9",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 4",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "A6DEA",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        }
+      ]
+    },
+    "a3": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "AWET",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.65",
+            "4.575"
+          ],
+          "cadHandle": "67086",
+          "sourceLabel": "MASTER BEDROOM\n3.65 X 4.575"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.35",
+            "3.35"
+          ],
+          "cadHandle": "67087",
+          "sourceLabel": "BEDROOM\n3.35 X 3.35"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.60",
+            "3.975"
+          ],
+          "cadHandle": "6708E",
+          "sourceLabel": "BEDROOM\n3.60 X 3.975"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "6.39",
+            "4.575"
+          ],
+          "cadHandle": "67099",
+          "sourceLabel": "LIVING/DINING\n6.39 X 4.575"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "3.35",
+            "2.75"
+          ],
+          "cadHandle": "6708A",
+          "sourceLabel": "KITCHEN\n3.35 X 2.75"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.375",
+            "2.65"
+          ],
+          "cadHandle": "6708B",
+          "sourceLabel": "UTILITY\n1.375x2.65"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.525",
+            "2.75"
+          ],
+          "cadHandle": "67089",
+          "sourceLabel": "FOYER\n1.525 X 2.75"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "1.625",
+            "2.75"
+          ],
+          "cadHandle": "6708D",
+          "sourceLabel": "W.I.W\n1.625 X 2.75"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "67085",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "67088",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "1.825",
+            "2.75"
+          ],
+          "cadHandle": "6708C",
+          "sourceLabel": "TOILET\n1.825 X 2.75"
+        }
+      ]
+    },
+    "a3a": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3bhk-ty1a-full",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.65",
+            "4.575"
+          ],
+          "cadHandle": "A8189",
+          "sourceLabel": "MASTER BEDROOM\n3.65 X 4.575"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.60",
+            "3.975"
+          ],
+          "cadHandle": "A8195",
+          "sourceLabel": "BEDROOM\n3.60 X 3.975"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.35",
+            "3.35"
+          ],
+          "cadHandle": "A8196",
+          "sourceLabel": "BEDROOM\n3.35 X 3.35"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "6.390",
+            "4.575"
+          ],
+          "cadHandle": "A8194",
+          "sourceLabel": "LIVING/DINING\n6.390 X 4.575"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "3.35",
+            "2.75"
+          ],
+          "cadHandle": "A8197",
+          "sourceLabel": "KITCHEN\n3.35 X 2.75"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.375",
+            "2.65"
+          ],
+          "cadHandle": "A8198",
+          "sourceLabel": "UTILITY\n1.375 X 2.65"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.525",
+            "2.750"
+          ],
+          "cadHandle": "A8199",
+          "sourceLabel": "FOYER\n1.525X 2.750"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "1.625",
+            "2.750"
+          ],
+          "cadHandle": "A819D",
+          "sourceLabel": "W.I.W\n1.625 X 2.750"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "1.825",
+            "2.75"
+          ],
+          "cadHandle": "A819A",
+          "sourceLabel": "TOILET\n1.825 X 2.75"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "A819B",
+          "sourceLabel": "TOILET\n2.45X 1.525"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "A819C",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        }
+      ]
+    },
+    "study3": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3.5bhk-ty1-full",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.50",
+            "4.875"
+          ],
+          "cadHandle": "B008D",
+          "sourceLabel": "MASTER BEDROOM\n3.50 X 4.875"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.35",
+            "3.65"
+          ],
+          "cadHandle": "B008F",
+          "sourceLabel": "BEDROOM\n3.35 X 3.65"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.375",
+            "4.875"
+          ],
+          "cadHandle": "B0091",
+          "sourceLabel": "BEDROOM\n3.375 X 4.875"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "6.70",
+            "4.875"
+          ],
+          "cadHandle": "B0093",
+          "sourceLabel": "LIVING/DINING\n6.70 X 4.875"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "3.650",
+            "2.75"
+          ],
+          "cadHandle": "B0088",
+          "sourceLabel": "KITCHEN\n3.650 X 2.75"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.375",
+            "2.75"
+          ],
+          "cadHandle": "B008A",
+          "sourceLabel": "UTILITY\n1.375 X 2.75"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.575",
+            "2.75"
+          ],
+          "cadHandle": "B0086",
+          "sourceLabel": "FOYER\n1.575X 2.75"
+        },
+        {
+          "name": "Study/Home Office/Puja",
+          "metres": [
+            "2.45",
+            "2.75"
+          ],
+          "cadHandle": "B0099",
+          "sourceLabel": "STUDY/ HOME\nOFFICE/ PUJA\n2.45X2.75"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "1.65",
+            "2.75"
+          ],
+          "cadHandle": "B0095",
+          "sourceLabel": "W.I.W\n1.65 X 2.75"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.75",
+            "1.825"
+          ],
+          "cadHandle": "B008B",
+          "sourceLabel": "TOILET\n2.75 X 1.825"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "B0096",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "1.525",
+            "2.75"
+          ],
+          "cadHandle": "B009A",
+          "sourceLabel": "TOILET\n1.525 X 2.75"
+        }
+      ]
+    },
+    "two": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "2bhk+text-ta-c-d",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.50",
+            "3.715"
+          ],
+          "cadHandle": "A7A3E",
+          "sourceLabel": "MASTER BEDROOM\n3.50 X 3.715"
+        },
+        {
+          "name": "Bedroom",
+          "metres": [
+            "3.10",
+            "3.715"
+          ],
+          "cadHandle": "A7A4A",
+          "sourceLabel": "BEDROOM\n3.10 X 3.715"
+        },
+        {
+          "name": "Living",
+          "metres": [
+            "3.20",
+            "6.10"
+          ],
+          "cadHandle": "A7A53",
+          "sourceLabel": "LIVING\n3.20 X 6.10"
+        },
+        {
+          "name": "Kitchen/Dining",
+          "metres": [
+            "3.35",
+            "3.39"
+          ],
+          "cadHandle": "A7A4C",
+          "sourceLabel": "KITCHEN / DINING\n3.35 X 3.39"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.37",
+            "1.565"
+          ],
+          "cadHandle": "A7A4E",
+          "sourceLabel": "UTILITY\n1.37X1.565"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.58",
+            "1.825"
+          ],
+          "cadHandle": "A7A3D",
+          "sourceLabel": "FOYER\n1.58 X 1.825"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "1.525",
+            "2.985"
+          ],
+          "cadHandle": "A7A4F",
+          "sourceLabel": "TOILET\n1.525 X 2.985"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.595",
+            "1.525"
+          ],
+          "cadHandle": "A7A51",
+          "sourceLabel": "TOILET\n2.595 X 1.525"
+        }
+      ]
+    },
+    "b2": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "2BHK TB",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.50",
+            "4.225"
+          ],
+          "cadHandle": "81C68",
+          "sourceLabel": "MASTER BEDROOM\n3.50 X 4.225"
+        },
+        {
+          "name": "Bedroom",
+          "metres": [
+            "3.40",
+            "4.225"
+          ],
+          "cadHandle": "81C66",
+          "sourceLabel": "BEDROOM\n3.40 X 4.225"
+        },
+        {
+          "name": "Living",
+          "metres": [
+            "3.20",
+            "6.10"
+          ],
+          "cadHandle": "81C64",
+          "sourceLabel": "LIVING\n3.20 X 6.10"
+        },
+        {
+          "name": "Kitchen/Dining",
+          "metres": [
+            "3.65",
+            "3.65"
+          ],
+          "cadHandle": "81C6E",
+          "sourceLabel": "KITCHEN / DINING\n3.65 X 3.65"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.37",
+            "1.825"
+          ],
+          "cadHandle": "81C78",
+          "sourceLabel": "UTILITY\n1.37 X 1.825"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.725",
+            "2.125"
+          ],
+          "cadHandle": "81C32",
+          "sourceLabel": "FOYER\n1.725 X 2.125"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "81C6A",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "1.525",
+            "2.75"
+          ],
+          "cadHandle": "81C6C",
+          "sourceLabel": "TOILET\n1.525 X 2.75"
+        }
+      ]
+    },
+    "b3": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "asrwRR",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.50",
+            "4.575"
+          ],
+          "cadHandle": "73A18",
+          "sourceLabel": "MASTER BEDROOM\n3.50 X 4.575"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.05",
+            "3.35"
+          ],
+          "cadHandle": "73A19",
+          "sourceLabel": "BEDROOM\n3.05 X 3.35"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.60",
+            "3.65"
+          ],
+          "cadHandle": "73A20",
+          "sourceLabel": "BEDROOM\n3.60 X 3.65"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "6.10",
+            "4.275"
+          ],
+          "cadHandle": "73A2B",
+          "sourceLabel": "LIVING / DINING\n6.10 X 4.275"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "3.05",
+            "2.75"
+          ],
+          "cadHandle": "73A1C",
+          "sourceLabel": "KITCHEN\n3.05 X 2.75"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.375",
+            "2.65"
+          ],
+          "cadHandle": "73A1D",
+          "sourceLabel": "UTILITY\n1.375x2.65"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "1.52",
+            "1.625"
+          ],
+          "cadHandle": "73A1F",
+          "sourceLabel": "W.I.W\n1.52 X 1.625"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "73A17",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "73A1A",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "73A1E",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        }
+      ]
+    },
+    "b6": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "AETwtwer",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.50",
+            "4.275"
+          ],
+          "cadHandle": "77594",
+          "sourceLabel": "MASTER BEDROOM\n3.50 X 4.275"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.05",
+            "3.35"
+          ],
+          "cadHandle": "77596",
+          "sourceLabel": "BEDROOM\n3.05 X 3.35"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.35",
+            "3.975"
+          ],
+          "cadHandle": "77603",
+          "sourceLabel": "BEDROOM\n3.35 X 3.975"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "6.10",
+            "4.275"
+          ],
+          "cadHandle": "77598",
+          "sourceLabel": "LIVING/DINING\n6.10 X 4.275"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "3.05",
+            "2.75"
+          ],
+          "cadHandle": "7758E",
+          "sourceLabel": "KITCHEN\n3.05 X 2.75"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.375",
+            "2.75"
+          ],
+          "cadHandle": "77590",
+          "sourceLabel": "UTILITY\n1.375 X 2.75"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.525",
+            "2.75"
+          ],
+          "cadHandle": "7758C",
+          "sourceLabel": "FOYER\n1.525 X 2.75"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "77592",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "77605",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "1.525",
+            "2.75"
+          ],
+          "cadHandle": "7762A",
+          "sourceLabel": "TOILET\n1.525 X 2.75"
+        }
+      ]
+    },
+    "cStudy3": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "TC-Flat no 3",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.50",
+            "4.875"
+          ],
+          "cadHandle": "8BEBD",
+          "sourceLabel": "MASTER BEDROOM\n3.50 X 4.875"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.35",
+            "3.65"
+          ],
+          "cadHandle": "8BEBF",
+          "sourceLabel": "BEDROOM\n3.35 X 3.65"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.375",
+            "4.875"
+          ],
+          "cadHandle": "8BEC1",
+          "sourceLabel": "BEDROOM\n3.375 X 4.875"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "6.70",
+            "4.875"
+          ],
+          "cadHandle": "8BEC3",
+          "sourceLabel": "LIVING/DINING\n6.70 X 4.875"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "3.650",
+            "2.75"
+          ],
+          "cadHandle": "8BEB8",
+          "sourceLabel": "KITCHEN\n3.650 X 2.75"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.375",
+            "2.75"
+          ],
+          "cadHandle": "8BEBA",
+          "sourceLabel": "UTILITY\n1.375 X 2.75"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.575",
+            "2.75"
+          ],
+          "cadHandle": "8BEB6",
+          "sourceLabel": "FOYER\n1.575X 2.75"
+        },
+        {
+          "name": "Study/Home Office/Puja",
+          "metres": [
+            "2.45",
+            "2.75"
+          ],
+          "cadHandle": "8BEC9",
+          "sourceLabel": "STUDY/ HOME\nOFFICE/ PUJA\n2.45X2.75"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "1.625",
+            "2.75"
+          ],
+          "cadHandle": "8BEC5",
+          "sourceLabel": "W.I.W\n1.625 X 2.75"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.75",
+            "1.825"
+          ],
+          "cadHandle": "8BEBB",
+          "sourceLabel": "TOILET\n2.75 X 1.825"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "8BEC6",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "8BF15",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        }
+      ]
+    },
+    "c4": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "4bhk TC",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "4.875",
+            "3.650"
+          ],
+          "cadHandle": "85802",
+          "sourceLabel": "MASTER BEDROOM\n4.875 X 3.650"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.65",
+            "3.35"
+          ],
+          "cadHandle": "85805",
+          "sourceLabel": "BEDROOM\n3.65 X 3.35"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.975",
+            "3.35"
+          ],
+          "cadHandle": "85806",
+          "sourceLabel": "BEDROOM\n3.975 X 3.35"
+        },
+        {
+          "name": "Bedroom 3",
+          "metres": [
+            "3.95",
+            "3.35"
+          ],
+          "cadHandle": "8580C",
+          "sourceLabel": "BEDROOM\n3.95 X 3.35"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "4.875",
+            "7.00"
+          ],
+          "cadHandle": "8580D",
+          "sourceLabel": "LIVING/DINING\n4.875 X 7.00"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "2.75",
+            "3.80"
+          ],
+          "cadHandle": "85800",
+          "sourceLabel": "KITCHEN\n2.75 X 3.80"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "2.75",
+            "1.525"
+          ],
+          "cadHandle": "85801",
+          "sourceLabel": "UTILITY\n2.75 X 1.525"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "2.75",
+            "1.575"
+          ],
+          "cadHandle": "85809",
+          "sourceLabel": "FOYER\n2.75 X 1.575"
+        },
+        {
+          "name": "Study/Home Office/Puja",
+          "metres": [
+            "2.75",
+            "3.050"
+          ],
+          "cadHandle": "85808",
+          "sourceLabel": "HOME OFFICE/ LOUNGE/PUJA/\nSTUDY/\n2.75 X 3.050"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "2.75",
+            "1.625"
+          ],
+          "cadHandle": "85803",
+          "sourceLabel": "W.I.W\n2.75 X 1.625"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.75",
+            "1.825"
+          ],
+          "cadHandle": "85804",
+          "sourceLabel": "TOILET\n2.75 X 1.825"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "85807",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "8580A",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 4",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "8580B",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        }
+      ]
+    },
+    "upper3": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3bhk-ty4-full-tabc",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.50",
+            "4.875"
+          ],
+          "cadHandle": "B17D3",
+          "sourceLabel": "MASTER BEDROOM\n3.50 X 4.875"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.35",
+            "3.35"
+          ],
+          "cadHandle": "B17D5",
+          "sourceLabel": "BEDROOM\n3.35 X 3.35"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.375",
+            "4.575"
+          ],
+          "cadHandle": "B17D7",
+          "sourceLabel": "BEDROOM\n3.375 X 4.575"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "6.40",
+            "4.575"
+          ],
+          "cadHandle": "B17D9",
+          "sourceLabel": "LIVING/DINING\n6.40 X 4.575"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "3.350",
+            "2.75"
+          ],
+          "cadHandle": "B17CE",
+          "sourceLabel": "KITCHEN\n3.350 X 2.75"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.37",
+            "2.75"
+          ],
+          "cadHandle": "B17D0",
+          "sourceLabel": "UTILITY\n1.37 X 2.75"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.58",
+            "2.75"
+          ],
+          "cadHandle": "B17CC",
+          "sourceLabel": "FOYER\n1.58X 2.75"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "1.625",
+            "2.75"
+          ],
+          "cadHandle": "B17EA",
+          "sourceLabel": "W.I.W\n1.625 X 2.75"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.75",
+            "1.825"
+          ],
+          "cadHandle": "B17D1",
+          "sourceLabel": "TOILET\n2.75 X 1.825"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "B17DB",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "2.45",
+            "1.525"
+          ],
+          "cadHandle": "B17E6",
+          "sourceLabel": "TOILET\n2.45 X 1.525"
+        }
+      ]
+    },
+    "dStudy3": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "td-3.5bhk-full",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "4.875",
+            "3.50"
+          ],
+          "cadHandle": "B41",
+          "sourceLabel": "MASTER BEDROOM\n4.875 X 3.50"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.65",
+            "3.35"
+          ],
+          "cadHandle": "B43",
+          "sourceLabel": "BEDROOM\n3.65 X 3.35"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "4.875",
+            "3.375"
+          ],
+          "cadHandle": "B45",
+          "sourceLabel": "BEDROOM\n4.875 X 3.375"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "4.875",
+            "6.70"
+          ],
+          "cadHandle": "B47",
+          "sourceLabel": "LIVING/DINING\n4.875 X 6.70"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "2.75",
+            "3.650"
+          ],
+          "cadHandle": "B3C",
+          "sourceLabel": "KITCHEN\n2.75 X 3.650"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "2.75",
+            "1.375"
+          ],
+          "cadHandle": "B3E",
+          "sourceLabel": "UTILITY\n2.75 X 1.375"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "2.75",
+            "1.575"
+          ],
+          "cadHandle": "B3A",
+          "sourceLabel": "FOYER\n2.75 X 1.575"
+        },
+        {
+          "name": "Study/Home Office/Puja",
+          "metres": [
+            "2.45",
+            "2.75"
+          ],
+          "cadHandle": "B4D",
+          "sourceLabel": "STUDY/ HOME\nOFFICE/ PUJA\n2.45X2.75"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "2.75",
+            "1.65"
+          ],
+          "cadHandle": "B49",
+          "sourceLabel": "W.I.W\n2.75 X 1.65"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "1.825",
+            "2.75"
+          ],
+          "cadHandle": "B3F",
+          "sourceLabel": "TOILET\n1.825 X 2.75"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "1.525",
+            "2.45"
+          ],
+          "cadHandle": "B4A",
+          "sourceLabel": "TOILET\n1.525 X 2.45"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "2.75",
+            "1.525"
+          ],
+          "cadHandle": "B4E",
+          "sourceLabel": "TOILET\n2.75 X 1.525"
+        }
+      ]
+    },
+    "d3": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "3bhk-ty1-td",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "4.575",
+            "3.65"
+          ],
+          "cadHandle": "AA6",
+          "sourceLabel": "MASTER BEDROOM\n4.575 X 3.65"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.975",
+            "3.60"
+          ],
+          "cadHandle": "AB2",
+          "sourceLabel": "BEDROOM\n3.975 X 3.60"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.35",
+            "3.35"
+          ],
+          "cadHandle": "AB3",
+          "sourceLabel": "BEDROOM\n3.35 X 3.35"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "4.575",
+            "6.390"
+          ],
+          "cadHandle": "AB1",
+          "sourceLabel": "LIVING/DINING\n4.575 X 6.390"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "2.75",
+            "3.35"
+          ],
+          "cadHandle": "AB4",
+          "sourceLabel": "KITCHEN\n2.75 X 3.35"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "2.65",
+            "1.375"
+          ],
+          "cadHandle": "AB5",
+          "sourceLabel": "UTILITY\n2.65 X 1.375"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "2.750",
+            "1.525"
+          ],
+          "cadHandle": "AB6",
+          "sourceLabel": "FOYER\n2.750 X 1.525"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "2.750",
+            "1.625"
+          ],
+          "cadHandle": "ABA",
+          "sourceLabel": "W.I.W\n2.750 X 1.625"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.75",
+            "1.825"
+          ],
+          "cadHandle": "AB7",
+          "sourceLabel": "TOILET\n2.75 X 1.825"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "1.525",
+            "2.45"
+          ],
+          "cadHandle": "AB8",
+          "sourceLabel": "TOILET\n1.525 X 2.45"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "1.525",
+            "2.45"
+          ],
+          "cadHandle": "AB9",
+          "sourceLabel": "TOILET\n1.525 X 2.45"
+        }
+      ]
+    },
+    "d4": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "4bhk-td-text",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.650",
+            "4.875"
+          ],
+          "cadHandle": "A3B",
+          "sourceLabel": "MASTER BEDROOM\n3.650 X 4.875"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.35",
+            "3.65"
+          ],
+          "cadHandle": "A3E",
+          "sourceLabel": "BEDROOM\n3.35 X 3.65"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "3.35",
+            "3.975"
+          ],
+          "cadHandle": "A3F",
+          "sourceLabel": "BEDROOM\n3.35 X 3.975"
+        },
+        {
+          "name": "Bedroom 3",
+          "metres": [
+            "3.35",
+            "3.95"
+          ],
+          "cadHandle": "A45",
+          "sourceLabel": "BEDROOM\n3.35 X 3.95"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "7.00",
+            "4.875"
+          ],
+          "cadHandle": "A46",
+          "sourceLabel": "LIVING/DINING\n7.00 X 4.875"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "3.80",
+            "2.75"
+          ],
+          "cadHandle": "A39",
+          "sourceLabel": "KITCHEN\n3.80 X 2.75"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.525",
+            "2.75"
+          ],
+          "cadHandle": "A3A",
+          "sourceLabel": "UTILITY\n1.525 X 2.75"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.70",
+            "2.55"
+          ],
+          "cadHandle": "A42",
+          "sourceLabel": "FOYER\n1.70 X 2.55"
+        },
+        {
+          "name": "Study/Home Office/Puja",
+          "metres": [
+            "3.050",
+            "2.75"
+          ],
+          "cadHandle": "A41",
+          "sourceLabel": "HOME OFFICE/ LOUNGE/PUJA/\nSTUDY/\n3.050 X 2.75"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "1.625",
+            "2.75"
+          ],
+          "cadHandle": "A3C",
+          "sourceLabel": "W.I.W\n1.625 X 2.75"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "1.825",
+            "2.75"
+          ],
+          "cadHandle": "A3D",
+          "sourceLabel": "TOILET\n1.825 X 2.75"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "1.525",
+            "2.45"
+          ],
+          "cadHandle": "A40",
+          "sourceLabel": "TOILET\n1.525 X 2.45"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "1.525",
+            "2.45"
+          ],
+          "cadHandle": "A43",
+          "sourceLabel": "TOILET\n1.525 X 2.45"
+        },
+        {
+          "name": "Toilet 4",
+          "metres": [
+            "1.525",
+            "2.45"
+          ],
+          "cadHandle": "A44",
+          "sourceLabel": "TOILET\n1.525 X 2.45"
+        }
+      ]
+    },
+    "d2": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "2BHK-TD",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "3.715",
+            "3.50"
+          ],
+          "cadHandle": "A7C",
+          "sourceLabel": "MASTER BEDROOM\n3.715 X 3.50"
+        },
+        {
+          "name": "Bedroom",
+          "metres": [
+            "3.715",
+            "3.10"
+          ],
+          "cadHandle": "A82",
+          "sourceLabel": "BEDROOM\n3.715 X 3.10"
+        },
+        {
+          "name": "Living",
+          "metres": [
+            "6.10",
+            "3.20"
+          ],
+          "cadHandle": "A8B",
+          "sourceLabel": "LIVING\n6.10 X 3.20"
+        },
+        {
+          "name": "Kitchen/Dining",
+          "metres": [
+            "3.39",
+            "3.35"
+          ],
+          "cadHandle": "A84",
+          "sourceLabel": "KITCHEN / DINING\n3.39 X 3.35"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "1.565",
+            "1.37"
+          ],
+          "cadHandle": "A86",
+          "sourceLabel": "UTILITY\n1.565 X 1.37"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "1.825",
+            "1.58"
+          ],
+          "cadHandle": "A7B",
+          "sourceLabel": "FOYER\n1.825 X 1.58"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "2.985",
+            "1.525"
+          ],
+          "cadHandle": "A87",
+          "sourceLabel": "TOILET\n2.985 X 1.525"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "1.525",
+            "2.595"
+          ],
+          "cadHandle": "A89",
+          "sourceLabel": "TOILET\n1.525 X 2.595"
+        }
+      ]
+    },
+    "dUpper3": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "3BHK-TY4-TD",
+      "rooms": [
+        {
+          "name": "Master Bedroom",
+          "metres": [
+            "4.875",
+            "3.50"
+          ],
+          "cadHandle": "4A3F",
+          "sourceLabel": "MASTER BEDROOM\n4.875 X 3.50"
+        },
+        {
+          "name": "Bedroom 1",
+          "metres": [
+            "3.35",
+            "3.35"
+          ],
+          "cadHandle": "4A41",
+          "sourceLabel": "BEDROOM\n3.35 X 3.35"
+        },
+        {
+          "name": "Bedroom 2",
+          "metres": [
+            "4.575",
+            "3.375"
+          ],
+          "cadHandle": "4A43",
+          "sourceLabel": "BEDROOM\n4.575 X 3.375"
+        },
+        {
+          "name": "Living/Dining",
+          "metres": [
+            "4.575",
+            "6.40"
+          ],
+          "cadHandle": "4A45",
+          "sourceLabel": "LIVING/DINING\n4.575 X 6.40"
+        },
+        {
+          "name": "Kitchen",
+          "metres": [
+            "2.75",
+            "3.350"
+          ],
+          "cadHandle": "4A3A",
+          "sourceLabel": "KITCHEN\n2.75 X 3.350"
+        },
+        {
+          "name": "Utility",
+          "metres": [
+            "2.75",
+            "1.37"
+          ],
+          "cadHandle": "4A3C",
+          "sourceLabel": "UTILITY\n2.75 X 1.37"
+        },
+        {
+          "name": "Foyer",
+          "metres": [
+            "2.75",
+            "1.58"
+          ],
+          "cadHandle": "4A38",
+          "sourceLabel": "FOYER\n2.75 X 1.58"
+        },
+        {
+          "name": "Walk-in Wardrobe",
+          "metres": [
+            "2.75",
+            "1.625"
+          ],
+          "cadHandle": "4A56",
+          "sourceLabel": "W.I.W\n2.75 X 1.625"
+        },
+        {
+          "name": "Toilet 1",
+          "metres": [
+            "1.825",
+            "2.75"
+          ],
+          "cadHandle": "4A3D",
+          "sourceLabel": "TOILET\n1.825 X 2.75"
+        },
+        {
+          "name": "Toilet 2",
+          "metres": [
+            "1.525",
+            "2.45"
+          ],
+          "cadHandle": "4A47",
+          "sourceLabel": "TOILET\n1.525 X 2.45"
+        },
+        {
+          "name": "Toilet 3",
+          "metres": [
+            "1.525",
+            "2.45"
+          ],
+          "cadHandle": "4A52",
+          "sourceLabel": "TOILET\n1.525 X 2.45"
+        }
+      ]
+    }
+  },
+  "balconyLayouts": {
+    "a4Even": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "text + bal even 4bhk",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "A6E84",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "A6E86",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "A6E88",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 3",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "A6E8A",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "a4Odd": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "text+bal-odd-4bhk",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "A6F45",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "A6F47",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "A6F49",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 3",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "A6F53",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "threeEven": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3bhkty-1-bal-full-even",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "AFC9C",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            },
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "AFC9F",
+              "sourceLabel": "BALCONY\n1.225M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "AFC9B",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "threeOdd": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3bhk-ty1-odd-bal-full",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "AFD51",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            },
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "AFD53",
+              "sourceLabel": "BALCONY\n1.225M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.425",
+              "cadHandle": "AFD55",
+              "sourceLabel": "BALCONY\n1.425M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "studyEven": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3.5njk-full-bal-even",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.375",
+              "cadHandle": "B04B3",
+              "sourceLabel": "BALCONY\n1.375 M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "B04B5",
+              "sourceLabel": "BALCONY\n2.45 M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "B04AD",
+              "sourceLabel": "BALCONY\n1.525 M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "studyOdd": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3.5bhk-bal-full-tabc",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "B03F0",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            },
+            {
+              "widthMetres": "1.375",
+              "cadHandle": "B03F1",
+              "sourceLabel": "BALCONY\n1.375M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "B03F2",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "two": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "2bhk+text-ta-c-d",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.85",
+              "cadHandle": "A7A42",
+              "sourceLabel": "BALCONY\n1.85 M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "A7A44",
+              "sourceLabel": "BALCONY\n1.525 M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "b2": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "2BHK TB",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.85",
+              "cadHandle": "837E6",
+              "sourceLabel": "BALCONY\n1.85 M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "837ED",
+              "sourceLabel": "BALCONY\n1.525 M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "b3Even": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "wty",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "66C45",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            },
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "66C47",
+              "sourceLabel": "BALCONY\n1.225M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "66C5A",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "b3Odd": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3bhkty2-bal-odd",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "970FD",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            },
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "970FF",
+              "sourceLabel": "BALCONY\n1.225M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.425",
+              "cadHandle": "97101",
+              "sourceLabel": "BALCONY\n1.425M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "b6Even": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3bhkty3-bal-even",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "E71AB",
+              "sourceLabel": "BALCONY\n1.225 M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "E71AD",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "984E3",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "b6Odd": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "wt",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "E71F4",
+              "sourceLabel": "BALCONY\n1.225 M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "E71F6",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "67231",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "c4Even": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "dzg",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "67683",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            },
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "865D1",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "67685",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 3",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "67686",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "c4Odd": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "4bhkty2-odd-bal",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "99646",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "99648",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "9964B",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 3",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "99679",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "upperEven": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3bhk-ty4-bal-tabc-even",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "B1883",
+              "sourceLabel": "BALCONY\n1.225 M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "B1885",
+              "sourceLabel": "BALCONY\n2.45 M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "B187E",
+              "sourceLabel": "BALCONY\n1.525 M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "upperOdd": {
+      "sourceFile": "3.SITE & TOWER TENDER 04-05-26 - Copy.dwg",
+      "cadBlock": "3bhk-ty4-bal-odd-tabc",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "B1920",
+              "sourceLabel": "BALCONY\n1.225 M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "B1921",
+              "sourceLabel": "BALCONY\n2.45 M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "B191D",
+              "sourceLabel": "BALCONY\n1.525 M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "dStudyEven": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "3.5bhk-bal-even-td",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.375",
+              "cadHandle": "BA4",
+              "sourceLabel": "BALCONY\n1.375 M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "BA6",
+              "sourceLabel": "BALCONY\n2.45 M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "BA2",
+              "sourceLabel": "BALCONY\n1.525 M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "dStudyOdd": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "3.5bhk-bal-td-odd",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "264F",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            },
+            {
+              "widthMetres": "1.375",
+              "cadHandle": "2650",
+              "sourceLabel": "BALCONY\n1.375M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "2651",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "d3Even": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "td-3bhk-ty1-bal",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "B1D",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            },
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "B20",
+              "sourceLabel": "BALCONY\n1.225M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "B1C",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "d3Odd": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "3bhk-bal-odd-td",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "263F",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            },
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "2641",
+              "sourceLabel": "BALCONY\n1.225M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.425",
+              "cadHandle": "2643",
+              "sourceLabel": "BALCONY\n1.425M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "d4Even": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "4bhk-bal-even+text",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "9F9",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "9FB",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "9F5",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 3",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "9FD",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "d4Odd": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "4bhk-td-bal-odd",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "2627",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "2629",
+              "sourceLabel": "BALCONY\n2.45M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "262B",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 3",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "2631",
+              "sourceLabel": "BALCONY\n1.525M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "d2": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "2BHK-TD",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.85",
+              "cadHandle": "A7E",
+              "sourceLabel": "BALCONY\n1.85 M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "A7F",
+              "sourceLabel": "BALCONY\n1.525 M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "dUpperEven": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "3bhk-ty4-bal-td-even",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "4A92",
+              "sourceLabel": "BALCONY\n1.225 M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "4A94",
+              "sourceLabel": "BALCONY\n2.45 M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "4A90",
+              "sourceLabel": "BALCONY\n1.525 M WIDE"
+            }
+          ]
+        }
+      ]
+    },
+    "dUpperOdd": {
+      "sourceFile": "D_TowerFLoorPlans.dwg",
+      "cadBlock": "3bhk-td-odd-bal",
+      "balconies": [
+        {
+          "name": "Balcony 1",
+          "sections": [
+            {
+              "widthMetres": "1.225",
+              "cadHandle": "4AA2",
+              "sourceLabel": "BALCONY\n1.225 M WIDE"
+            },
+            {
+              "widthMetres": "2.45",
+              "cadHandle": "4AA3",
+              "sourceLabel": "BALCONY\n2.45 M WIDE"
+            }
+          ]
+        },
+        {
+          "name": "Balcony 2",
+          "sections": [
+            {
+              "widthMetres": "1.525",
+              "cadHandle": "4AA0",
+              "sourceLabel": "BALCONY\n1.525 M WIDE"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "unitVariants": [
+    {
+      "tower": "A",
+      "flat": "01",
+      "floorRange": "Ground+Even",
+      "roomLayout": "a4",
+      "balconyLayout": "a4Even"
+    },
+    {
+      "tower": "A",
+      "flat": "01",
+      "floorRange": "First+Odd",
+      "roomLayout": "a4",
+      "balconyLayout": "a4Odd"
+    },
+    {
+      "tower": "A",
+      "flat": "02",
+      "floorRange": "Ground+Even",
+      "roomLayout": "a3",
+      "balconyLayout": "threeEven"
+    },
+    {
+      "tower": "A",
+      "flat": "02",
+      "floorRange": "First+Odd",
+      "roomLayout": "a3",
+      "balconyLayout": "threeOdd"
+    },
+    {
+      "tower": "A",
+      "flat": "03",
+      "floorRange": "Ground+Even",
+      "roomLayout": "a3a",
+      "balconyLayout": "threeEven"
+    },
+    {
+      "tower": "A",
+      "flat": "03",
+      "floorRange": "First+Odd",
+      "roomLayout": "a3a",
+      "balconyLayout": "threeOdd"
+    },
+    {
+      "tower": "A",
+      "flat": "04",
+      "floorRange": "Ground+Even",
+      "roomLayout": "study3",
+      "balconyLayout": "studyEven"
+    },
+    {
+      "tower": "A",
+      "flat": "04",
+      "floorRange": "First+Odd",
+      "roomLayout": "study3",
+      "balconyLayout": "studyOdd"
+    },
+    {
+      "tower": "A",
+      "flat": "05",
+      "floorRange": "Ground",
+      "roomLayout": "two",
+      "balconyLayout": "two"
+    },
+    {
+      "tower": "A",
+      "flat": "05",
+      "floorRange": "First",
+      "roomLayout": "two",
+      "balconyLayout": "two"
+    },
+    {
+      "tower": "A",
+      "flat": "05",
+      "floorRange": "Second+Even",
+      "roomLayout": "upper3",
+      "balconyLayout": "upperEven"
+    },
+    {
+      "tower": "A",
+      "flat": "05",
+      "floorRange": "Third+Odd",
+      "roomLayout": "upper3",
+      "balconyLayout": "upperOdd"
+    },
+    {
+      "tower": "B",
+      "flat": "01",
+      "floorRange": "Ground",
+      "roomLayout": "b2",
+      "balconyLayout": "b2"
+    },
+    {
+      "tower": "B",
+      "flat": "01",
+      "floorRange": "First",
+      "roomLayout": "b2",
+      "balconyLayout": "b2"
+    },
+    {
+      "tower": "B",
+      "flat": "01",
+      "floorRange": "Second+Even",
+      "roomLayout": "cStudy3",
+      "balconyLayout": "studyEven"
+    },
+    {
+      "tower": "B",
+      "flat": "01",
+      "floorRange": "Third+Odd",
+      "roomLayout": "cStudy3",
+      "balconyLayout": "studyOdd"
+    },
+    {
+      "tower": "B",
+      "flat": "02",
+      "floorRange": "Ground+Even",
+      "roomLayout": "b3",
+      "balconyLayout": "b3Even"
+    },
+    {
+      "tower": "B",
+      "flat": "02",
+      "floorRange": "First+Odd",
+      "roomLayout": "b3",
+      "balconyLayout": "b3Odd"
+    },
+    {
+      "tower": "B",
+      "flat": "03",
+      "floorRange": "Ground+Even",
+      "roomLayout": "a3",
+      "balconyLayout": "threeEven"
+    },
+    {
+      "tower": "B",
+      "flat": "03",
+      "floorRange": "First+Odd",
+      "roomLayout": "a3",
+      "balconyLayout": "threeOdd"
+    },
+    {
+      "tower": "B",
+      "flat": "04",
+      "floorRange": "Ground+Even",
+      "roomLayout": "b3",
+      "balconyLayout": "b3Even"
+    },
+    {
+      "tower": "B",
+      "flat": "04",
+      "floorRange": "First+Odd",
+      "roomLayout": "b3",
+      "balconyLayout": "b3Odd"
+    },
+    {
+      "tower": "B",
+      "flat": "05",
+      "floorRange": "Ground+Even",
+      "roomLayout": "study3",
+      "balconyLayout": "studyEven"
+    },
+    {
+      "tower": "B",
+      "flat": "05",
+      "floorRange": "First+Odd",
+      "roomLayout": "study3",
+      "balconyLayout": "studyOdd"
+    },
+    {
+      "tower": "B",
+      "flat": "06",
+      "floorRange": "Ground+Even",
+      "roomLayout": "b6",
+      "balconyLayout": "b6Even"
+    },
+    {
+      "tower": "B",
+      "flat": "06",
+      "floorRange": "First+Odd",
+      "roomLayout": "b6",
+      "balconyLayout": "b6Odd"
+    },
+    {
+      "tower": "C",
+      "flat": "01",
+      "floorRange": "Ground",
+      "roomLayout": "two",
+      "balconyLayout": "two"
+    },
+    {
+      "tower": "C",
+      "flat": "01",
+      "floorRange": "First",
+      "roomLayout": "two",
+      "balconyLayout": "two"
+    },
+    {
+      "tower": "C",
+      "flat": "01",
+      "floorRange": "Second+Even",
+      "roomLayout": "upper3",
+      "balconyLayout": "upperEven"
+    },
+    {
+      "tower": "C",
+      "flat": "01",
+      "floorRange": "Third+Odd",
+      "roomLayout": "upper3",
+      "balconyLayout": "upperOdd"
+    },
+    {
+      "tower": "C",
+      "flat": "02",
+      "floorRange": "Ground+Even",
+      "roomLayout": "cStudy3",
+      "balconyLayout": "studyEven"
+    },
+    {
+      "tower": "C",
+      "flat": "02",
+      "floorRange": "First+Odd",
+      "roomLayout": "cStudy3",
+      "balconyLayout": "studyOdd"
+    },
+    {
+      "tower": "C",
+      "flat": "03",
+      "floorRange": "Ground+Even",
+      "roomLayout": "a3",
+      "balconyLayout": "threeEven"
+    },
+    {
+      "tower": "C",
+      "flat": "03",
+      "floorRange": "First+Odd",
+      "roomLayout": "a3",
+      "balconyLayout": "threeOdd"
+    },
+    {
+      "tower": "C",
+      "flat": "04",
+      "floorRange": "Ground+Even",
+      "roomLayout": "a3",
+      "balconyLayout": "threeEven"
+    },
+    {
+      "tower": "C",
+      "flat": "04",
+      "floorRange": "First+Odd",
+      "roomLayout": "a3",
+      "balconyLayout": "threeOdd"
+    },
+    {
+      "tower": "C",
+      "flat": "05",
+      "floorRange": "Ground+Even",
+      "roomLayout": "c4",
+      "balconyLayout": "c4Even"
+    },
+    {
+      "tower": "C",
+      "flat": "05",
+      "floorRange": "First+Odd",
+      "roomLayout": "c4",
+      "balconyLayout": "c4Odd"
+    },
+    {
+      "tower": "D",
+      "flat": "01",
+      "floorRange": "Ground+Even",
+      "roomLayout": "dStudy3",
+      "balconyLayout": "dStudyEven"
+    },
+    {
+      "tower": "D",
+      "flat": "01",
+      "floorRange": "First+Odd",
+      "roomLayout": "dStudy3",
+      "balconyLayout": "dStudyOdd"
+    },
+    {
+      "tower": "D",
+      "flat": "02",
+      "floorRange": "Ground+Even",
+      "roomLayout": "d3",
+      "balconyLayout": "d3Even"
+    },
+    {
+      "tower": "D",
+      "flat": "02",
+      "floorRange": "First+Odd",
+      "roomLayout": "d3",
+      "balconyLayout": "d3Odd"
+    },
+    {
+      "tower": "D",
+      "flat": "03",
+      "floorRange": "Ground+Even",
+      "roomLayout": "d3",
+      "balconyLayout": "d3Even"
+    },
+    {
+      "tower": "D",
+      "flat": "03",
+      "floorRange": "First+Odd",
+      "roomLayout": "d3",
+      "balconyLayout": "d3Odd"
+    },
+    {
+      "tower": "D",
+      "flat": "04",
+      "floorRange": "Ground+Even",
+      "roomLayout": "d4",
+      "balconyLayout": "d4Even"
+    },
+    {
+      "tower": "D",
+      "flat": "04",
+      "floorRange": "First+Odd",
+      "roomLayout": "d4",
+      "balconyLayout": "d4Odd"
+    },
+    {
+      "tower": "D",
+      "flat": "05",
+      "floorRange": "Ground",
+      "roomLayout": "d2",
+      "balconyLayout": "d2"
+    },
+    {
+      "tower": "D",
+      "flat": "05",
+      "floorRange": "First",
+      "roomLayout": "d2",
+      "balconyLayout": "d2"
+    },
+    {
+      "tower": "D",
+      "flat": "05",
+      "floorRange": "Second+Even",
+      "roomLayout": "dUpper3",
+      "balconyLayout": "dUpperEven"
+    },
+    {
+      "tower": "D",
+      "flat": "05",
+      "floorRange": "Third+Odd",
+      "roomLayout": "dUpper3",
+      "balconyLayout": "dUpperOdd"
+    }
+  ]
+}

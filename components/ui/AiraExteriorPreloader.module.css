@@ -1,0 +1,80 @@
+.screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: linear-gradient(180deg, #f8f1e8 0%, #f4eadd 38%, #f4eadd 68%, #eee3d6 100%);
+  color: #9b6544;
+}
+
+.flowers {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.flowers span {
+  position: absolute;
+  width: min(38vw, 55vh, 560px);
+  aspect-ratio: 1;
+  background-repeat: no-repeat;
+  opacity: 0.3;
+}
+
+.flowers .topRight {
+  width: min(19vw, 27.5vh, 280px);
+  top: -3%; right: -3%;
+  aspect-ratio: 0.82;
+  background-image: url("/flowerUI.png");
+  background-size: 200% 164%;
+  background-position: right top;
+  mix-blend-mode: multiply;
+  opacity: 0.65;
+}
+.bottomLeft {
+  bottom: -9%; left: -7%;
+  transform: rotate(90deg);
+  background-image: url("/illustrations/aira-magnolia-sketch.webp");
+  background-position: center;
+  background-size: contain;
+}
+
+.center {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(310px, calc(100% - 64px));
+  text-align: center;
+}
+
+.logo {
+  position: relative;
+  width: clamp(8.5rem, 14vw, 11rem);
+  aspect-ratio: 24 / 11;
+  overflow: hidden;
+  max-width: 100%;
+  user-select: none;
+}
+
+.logo video, .logo img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.logo img { opacity: 0; }
+.logo[data-reveal-finished="true"] video { opacity: 0; }
+.logo[data-reveal-finished="true"] img { opacity: 1; }
+
+@media (max-width: 600px) {
+  .flowers span { width: min(64vw, 31vh); }
+  .flowers .topRight { width: min(32vw, 15.5vh); top: -2%; right: -6%; }
+  .bottomLeft { bottom: -3%; left: -20%; }
+}

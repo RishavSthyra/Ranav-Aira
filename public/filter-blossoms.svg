@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" fill="none">
+  <defs>
+    <linearGradient id="petal" x1="0" y1="-54" x2="0" y2="10" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffaf0" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#f5e2c5" stop-opacity=".08"/>
+    </linearGradient>
+    <g id="blossom" stroke="#fff3df" stroke-width="1.2" stroke-linecap="round">
+      <path id="petal-shape" d="M0 5C-31-8-30-43-8-54C6-62 26-40 21-22C18-9 8 0 0 5Z" fill="url(#petal)"/>
+      <use href="#petal-shape" transform="rotate(72)"/>
+      <use href="#petal-shape" transform="rotate(144)"/>
+      <use href="#petal-shape" transform="rotate(216)"/>
+      <use href="#petal-shape" transform="rotate(288)"/>
+      <path d="M0 0L-8-19M0 0L9-20M0 0L20-2M0 0L12 17M0 0L-13 15M0 0L-21-3"/>
+      <g fill="#fff8e9" stroke="none">
+        <circle cx="-8" cy="-19" r="2.3"/><circle cx="9" cy="-20" r="2.3"/>
+        <circle cx="20" cy="-2" r="2.3"/><circle cx="12" cy="17" r="2.3"/>
+        <circle cx="-13" cy="15" r="2.3"/><circle cx="-21" cy="-3" r="2.3"/>
+      </g>
+      <circle r="7" fill="#fff1d9" fill-opacity=".6"/>
+    </g>
+  </defs>
+  <g stroke="#fff3df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 418C93 350 147 309 181 240C209 183 203 122 249 49M132 318C125 272 98 241 93 206M193 206C231 201 250 171 269 151"/>
+    <path d="M104 352C62 339 48 307 49 281C86 288 110 315 104 352ZM160 278C199 282 229 257 239 233C201 230 174 249 160 278ZM210 128C176 113 173 85 179 67C204 77 217 102 210 128Z" fill="#f9ead4" fill-opacity=".2"/>
+    <path d="M104 352L56 292M160 278L230 239M210 128L182 76" stroke-opacity=".65"/>
+  </g>
+  <use href="#blossom" transform="translate(182 232) rotate(12) scale(1.08)"/>
+  <use href="#blossom" transform="translate(93 205) rotate(-22) scale(.72)"/>
+  <use href="#blossom" transform="translate(249 71) rotate(32) scale(.78)"/>
+  <g transform="translate(269 151) rotate(24)" stroke="#fff3df" stroke-width="1.2" fill="#fff0d9" fill-opacity=".25">
+    <path d="M0 8C-23-2-24-26-12-35C-2-29 7-12 0 8Z"/>
+    <path d="M0 8C21-1 23-24 12-34C1-28-6-10 0 8Z"/>
+  </g>
+</svg>

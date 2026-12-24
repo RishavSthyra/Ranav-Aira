@@ -1,0 +1,60 @@
+{
+  "source": "TULA_48_4K_Continuous_Window_Surrounds_8k",
+  "matchedPlans": 47,
+  "changedPlans": [
+    {
+      "planId": "P07",
+      "matchesV1": false,
+      "oldCount": 20,
+      "newCount": 20,
+      "changedNodes": [
+        {
+          "id": "A_G04_Walk_Path_Eye_1600mm_F0003",
+          "changedFields": [
+            "yaw"
+          ]
+        },
+        {
+          "id": "A_G04_Walk_Path_Eye_1600mm_F0006",
+          "changedFields": [
+            "yaw"
+          ]
+        },
+        {
+          "id": "A_G04_Walk_Path_Eye_1600mm_F0007",
+          "changedFields": [
+            "yaw"
+          ]
+        },
+        {
+          "id": "A_G04_Walk_Path_Eye_1600mm_F0008",
+          "changedFields": [
+            "y"
+          ]
+        },
+        {
+          "id": "A_G04_Walk_Path_Eye_1600mm_F0009",
+          "changedFields": [
+            "x",
+            "y",
+            "yaw"
+          ]
+        },
+        {
+          "id": "A_G04_Walk_Path_Eye_1600mm_F0015",
+          "changedFields": [
+            "x",
+            "yaw"
+          ]
+        },
+        {
+          "id": "A_G04_Walk_Path_Eye_1600mm_F0019",
+          "changedFields": [
+            "y"
+          ]
+        }
+      ]
+    }
+  ],
+  "authoritativeCoordinates": "New per-plan source JSON, copied byte-for-byte for all 48 layouts."
+}

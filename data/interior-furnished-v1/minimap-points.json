@@ -1,0 +1,54 @@
+{
+  "3-5bhk": {
+    "planKey": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 04 - 3.5BHK 3T Type 1 - First + Odd Floors - North.avif",
+    "points": {
+      "Pano_spline_01_F0000": { "left": 46, "top": 18, "label": "Entrance foyer" },
+      "Pano_spline_01_F0001": { "left": 46, "top": 35, "label": "Foyer / living junction" },
+      "Pano_spline_01_F0002": { "left": 62, "top": 37, "label": "Bedroom corridor" },
+      "Pano_spline_01_F0003": { "left": 76, "top": 37, "label": "Bedroom corridor — far end" },
+      "Pano_spline_01_F0004": { "left": 86, "top": 39, "label": "Right bedroom entrance" },
+      "Pano_spline_01_F0005": { "left": 92, "top": 23, "label": "Right bedroom walk-in wardrobe" },
+      "Pano_spline_02_F0007": { "left": 37, "top": 34, "label": "Kitchen entrance" },
+      "Pano_spline_02_F0008": { "left": 35, "top": 26, "label": "Kitchen aisle" },
+      "Pano_spline_02_F0009": { "left": 35, "top": 17, "label": "Kitchen — inner aisle" },
+      "Pano_spline_03_F0010": { "left": 28, "top": 40, "label": "Dining approach" },
+      "Pano_spline_03_F0011": { "left": 26, "top": 50, "label": "Dining / master bedroom junction" },
+      "Pano_spline_03_F0012": { "left": 22, "top": 56, "label": "Master bedroom doorway" },
+      "Pano_spline_03_F0013": { "left": 18, "top": 65, "label": "Master bedroom" },
+      "Pano_spline_04_F0014": { "left": 56, "top": 34, "label": "Puja room approach" },
+      "Pano_spline_04_F0015": { "left": 56, "top": 26, "label": "Puja room doorway" },
+      "Pano_spline_04_F0016": { "left": 56, "top": 17, "label": "Puja room" },
+      "Pano_spline_05_F0017": { "left": 63, "top": 45, "label": "Middle bedroom doorway" },
+      "Pano_spline_05_F0018": { "left": 63, "top": 54, "label": "Middle bedroom entrance aisle" },
+      "Pano_spline_05_F0019": { "left": 63, "top": 64, "label": "Middle bedroom" }
+    }
+  },
+  "4bhk": {
+    "planKey": "TULA/Images/unit-plans/v3-corrected/Tower A - Flat 01 - 4BHK 4T Type 1 - First + Odd Floors - East.avif",
+    "points": {
+      "Pano_Spline_01_F0000": { "left": 79.48, "top": 33.35, "label": "Entrance foyer" },
+      "Pano_Spline_01_F0001": { "left": 61.25, "top": 39.4, "label": "Living / puja junction" },
+      "Pano_Spline_01_F0002": { "left": 61.25, "top": 53.86, "label": "Dining / kitchen junction" },
+      "Pano_Spline_01_F0003": { "left": 61.25, "top": 68.32, "label": "Rear bedroom corridor" },
+      "Pano_Spline_01_F0004": { "left": 61.25, "top": 82.77, "label": "Master bedroom" },
+      "Pano_Spline_01_F0005": { "left": 77.48, "top": 89.75, "label": "Master bedroom walk-in wardrobe" },
+      "Pano_Spline_02_F0007": { "left": 70.1, "top": 39.36, "label": "Puja room doorway" },
+      "Pano_Spline_02_F0008": { "left": 78.88, "top": 39.36, "label": "Puja room entrance" },
+      "Pano_Spline_02_F0009": { "left": 87.66, "top": 39.36, "label": "Puja room" },
+      "Pano_Spline_03_F0010": { "left": 79.41, "top": 54.91, "label": "Kitchen" },
+      "Pano_Spline_03_F0011": { "left": 79.41, "top": 61, "label": "Kitchen — utility approach" },
+      "Pano_Spline_03_F0012": { "left": 79.41, "top": 67.5, "label": "Utility doorway" },
+      "Pano_Spline_04_F0013": { "left": 57, "top": 66.5, "label": "Rear bedroom doorway" },
+      "Pano_Spline_04_F0014": { "left": 49, "top": 67.36, "label": "Rear bedroom entrance" },
+      "Pano_Spline_04_F0015": { "left": 48, "top": 72, "label": "Rear bedroom" },
+      "Pano_Spline_05_F0016": { "left": 62.95, "top": 28.3, "label": "Front bedroom corridor" },
+      "Pano_Spline_05_F0017": { "left": 62.95, "top": 23.22, "label": "Front bedroom junction" },
+      "Pano_Spline_05_F0018": { "left": 62.95, "top": 18.14, "label": "Front right bedroom doorway" },
+      "Pano_Spline_05_F0019": { "left": 65, "top": 13, "label": "Front right bedroom" },
+      "Pano_Spline_06_F0020": { "left": 52.92, "top": 26.53, "label": "Front left bedroom approach" },
+      "Pano_Spline_06_F0021": { "left": 51.02, "top": 22.76, "label": "Front left bedroom doorway" },
+      "Pano_Spline_06_F0022": { "left": 51.02, "top": 18.12, "label": "Front left bedroom entrance" },
+      "Pano_Spline_06_F0023": { "left": 51.02, "top": 12.8, "label": "Front left bedroom" }
+    }
+  }
+}

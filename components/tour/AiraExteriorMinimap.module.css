@@ -1,0 +1,36 @@
+.compact { position: absolute; z-index: 30; right: 12px; bottom: 12px; width: 168px; height: 168px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: white; cursor: pointer; }
+.compactImage { display: block; position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 50%; border: 1px solid #ead9b5e6; background: #101612; box-shadow: 0 18px 44px #0007, inset 0 1px 0 #fffaeb47; }
+.heading { display: block; position: absolute; left: 50%; top: 50%; width: 225%; aspect-ratio: 8192 / 4034; transform: translate(-50%, -50%) rotate(var(--exterior-minimap-rotation, 0deg)); will-change: transform; }
+.follow { display: block; width: 100%; height: 100%; transform-origin: center; }
+.compact img, .map img { display: block; width: 100%; height: auto; }
+.compact img { filter: brightness(.78) contrast(1.08) saturate(.78); }
+.rim { pointer-events: none; position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at center, transparent 48%, #0005 82%, #000a 100%); box-shadow: inset 0 0 0 5px #ead9b57a; }
+.centerDot { position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; border-radius: 50%; background: #86f3a9; transform: translate(-50%, -50%); box-shadow: 0 0 0 4px #86f3a92b; }
+.expandIcon { display: grid; place-items: center; position: absolute; right: -4px; top: -4px; width: 32px; height: 32px; border-radius: 50%; border: 1px solid #ffffff40; background: #28312fe8; }
+.player { position: absolute; pointer-events: none; width: 10px; height: 10px; border: 2px solid white; border-radius: 50%; background: #19b8ed; box-shadow: 0 0 0 4px #19b8ed35, 0 1px 5px #000; transform: translate(-50%, -50%); z-index: 2; }
+.dialog { max-width: none; max-height: none; width: min(1280px, calc(100vw - 32px), calc((100dvh - 48px) * 2.03074)); padding: 0; margin: auto; color: white; border: 0; background: transparent; overflow: visible; }
+.dialog::backdrop { background: #06100eaa; }
+.map { position: relative; overflow: hidden; border-radius: 16px; }
+.close { position: absolute; right: 8px; top: 8px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: white; filter: drop-shadow(0 1px 3px #000); z-index: 5; cursor: pointer; }
+.marker { position: absolute; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; transform: translate(-50%, -50%); cursor: pointer; z-index: 3; }
+.marker span { display: grid; place-items: center; width: 29px; height: 29px; border-radius: 50%; background: #324c4d; border: 2px solid #ecffff; color: white; font-size: 13px; font-weight: 600; box-shadow: 0 2px 6px #0006; }
+.error { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); margin: 0; padding: 8px 12px; border-radius: 8px; background: #1b2421e6; color: #ffd2bc; font-size: 12px; }
+.compact:focus-visible, .close:focus-visible, .marker:focus-visible { outline: 2px solid #aafaff; outline-offset: 2px; }
+.marker:focus-visible, .marker:hover { z-index: 4; }
+.marker:focus-visible span, .marker:hover span { background: #497c80; }
+.marker:disabled { opacity: .55; cursor: wait; }
+@media (min-width: 1536px) { .compact { width: 176px; height: 176px; } }
+@media (min-width: 641px) and (max-width: 1023px) { .compact { width: 144px; height: 144px; } }
+@media (max-width: 640px) {
+  .compact { right: 12px; bottom: 12px; width: 112px; height: 112px; }
+  .dialog { width: min(calc(100vw - 16px), calc((100dvh - 32px) * 2.03074)); }
+  .map { border-radius: 12px; }
+  .close { right: 0; top: 0; }
+  .marker { width: 24px; height: 24px; }
+  .marker span { width: 20px; height: 20px; font-size: 10px; border-width: 1.5px; }
+}
+
+/* In landscape, leave the right-hand movement rail completely unobstructed. */
+@media (max-width:1023px) and (max-height:500px) {
+  .compact { right:80px; bottom:12px; width:96px; height:96px; }
+}

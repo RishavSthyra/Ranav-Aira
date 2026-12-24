@@ -1,0 +1,1342 @@
+{
+  "radiusMeters": 10000,
+  "origin": {
+    "name": "AIRA",
+    "lat": 12.9676728,
+    "lng": 77.7424932,
+    "source": "https://maps.app.goo.gl/QCtfVxoi4HDF2G6t6?g_st=iw",
+    "checkedOn": "2026-12-22"
+  },
+  "fetchedAt": "2026-12-22T09:06:57.448Z",
+  "osmTimestamp": "2026-12-21T21:22:51Z",
+  "rawFeatures": 12741,
+  "candidatePlaces": 8084,
+  "importedPlaces": 79,
+  "curatedPlaces": 20,
+  "total": 99,
+  "counts": {
+    "school": 14,
+    "hospital": 12,
+    "mall": 12,
+    "bus_stop": 9,
+    "IT Company": 7,
+    "park": 7,
+    "landmark": 5,
+    "sports": 6,
+    "worship": 5,
+    "dining": 9,
+    "services": 8,
+    "hotel": 5
+  },
+  "aliases": [
+    {
+      "source": "https://www.openstreetmap.org/node/981991347",
+      "mergedInto": 9819913421
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/1472791595",
+      "mergedInto": 8254521391
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/1585793501",
+      "mergedInto": 15857933661
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/1752602639",
+      "mergedInto": 17525701001
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/2417865362",
+      "mergedInto": 24178653601
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/2705355920",
+      "mergedInto": 27053061201
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/2991981783",
+      "mergedInto": 15413427001
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/3255140843",
+      "mergedInto": 32551408421
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/3327855633",
+      "mergedInto": 23199108101
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/3477797825",
+      "mergedInto": 34777970641
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/4239061289",
+      "mergedInto": 42390610891
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/4310174753",
+      "mergedInto": 38540002421
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/4489830104",
+      "mergedInto": 44897823071
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/4599826789",
+      "mergedInto": 34516634351
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/4635147127",
+      "mergedInto": 44173250911
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/4635147129",
+      "mergedInto": 44173251631
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5357243618",
+      "mergedInto": 20997148111
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5503164678",
+      "mergedInto": 55031646771
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5558684072",
+      "mergedInto": 24071046181
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5631135853",
+      "mergedInto": 18399423261
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5631196666",
+      "mergedInto": 15739750411
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5760197745",
+      "curatedId": 315
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5760197754",
+      "curatedId": 313
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5760197755",
+      "curatedId": 314
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5760197766",
+      "mergedInto": 45486945961
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/5776699920",
+      "mergedInto": 20996916261
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/6645712419",
+      "mergedInto": 24734997001
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/6886594760",
+      "curatedId": 308
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/6991725953",
+      "mergedInto": 69442395951
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7133498142",
+      "mergedInto": 26236406541
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7133498143",
+      "mergedInto": 24012809031
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7133498144",
+      "mergedInto": 37784608531
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7133498145",
+      "mergedInto": 2510995601
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7133498147",
+      "mergedInto": 53389442221
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7133498148",
+      "mergedInto": 32989162561
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7139674999",
+      "mergedInto": 18372974361
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7139675000",
+      "mergedInto": 19896291281
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7139675001",
+      "mergedInto": 4424380471
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7139675002",
+      "mergedInto": 24732637231
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7139675005",
+      "mergedInto": 71396750041
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7139675006",
+      "mergedInto": 69921853171
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7139675007",
+      "mergedInto": 24732622901
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7139675008",
+      "mergedInto": 22724510511
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7156942415",
+      "mergedInto": 71569424141
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7156942416",
+      "mergedInto": 23964292591
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7193521013",
+      "mergedInto": 71473517141
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/7488396058",
+      "mergedInto": 3433245771
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/8187963512",
+      "mergedInto": 71473517131
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/9318037105",
+      "mergedInto": 53099350221
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/9332469951",
+      "mergedInto": 93324699501
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/9854961738",
+      "mergedInto": 93417000631
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/9970369575",
+      "mergedInto": 59932817961
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/9970369576",
+      "mergedInto": 24823046631
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/9982048417",
+      "mergedInto": 24735132301
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/10761647016",
+      "mergedInto": 45486946311
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/10761647019",
+      "curatedId": 315
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/10761647020",
+      "curatedId": 315
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/10761647029",
+      "curatedId": 314
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/10761647030",
+      "curatedId": 314
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/10992680247",
+      "mergedInto": 55034643851
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11100902652",
+      "mergedInto": 8254532611
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11100902653",
+      "mergedInto": 24754742631
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11100902654",
+      "mergedInto": 24823046671
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11100902655",
+      "mergedInto": 24823046671
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11100902656",
+      "mergedInto": 24823948141
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11100902657",
+      "mergedInto": 26193318001
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11229780737",
+      "mergedInto": 24752759411
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11248381603",
+      "mergedInto": 45486945961
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11506269875",
+      "mergedInto": 4140362111
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/11598159736",
+      "mergedInto": 24776545871
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12032654132",
+      "mergedInto": 24732908961
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12032654136",
+      "mergedInto": 120326541351
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12032654138",
+      "mergedInto": 120326541371
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12032666183",
+      "mergedInto": 24774320491
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328467533",
+      "mergedInto": 123284675321
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328467535",
+      "mergedInto": 123284675341
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328467536",
+      "mergedInto": 15690897181
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328467537",
+      "mergedInto": 24776284241
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328467538",
+      "mergedInto": 24776262531
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328467542",
+      "mergedInto": 123284675411
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328467543",
+      "mergedInto": 24776111411
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328467544",
+      "mergedInto": 2555580641
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328481705",
+      "mergedInto": 123284817041
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328483220",
+      "mergedInto": 123284832191
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328483221",
+      "mergedInto": 55819174721
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328483223",
+      "mergedInto": 123284832221
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12328483225",
+      "mergedInto": 123284832241
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12534184753",
+      "mergedInto": 125341451321
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12534184755",
+      "mergedInto": 125341451281
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12534184756",
+      "mergedInto": 125341451331
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12534184757",
+      "mergedInto": 125341451301
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12534184758",
+      "mergedInto": 125341451311
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12580943043",
+      "mergedInto": 123542068081
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12918683669",
+      "mergedInto": 34516641021
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989025955",
+      "mergedInto": 129890259541
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989025993",
+      "mergedInto": 129890259921
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989026906",
+      "mergedInto": 129890269051
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989026908",
+      "mergedInto": 129890269071
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989026909",
+      "mergedInto": 54230282221
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989026911",
+      "mergedInto": 129890269101
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989026913",
+      "mergedInto": 129890269121
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989026914",
+      "mergedInto": 112287672221
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989026923",
+      "mergedInto": 129890269221
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989027162",
+      "mergedInto": 129890271611
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989027163",
+      "mergedInto": 73587017791
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989027165",
+      "mergedInto": 129890271641
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989027172",
+      "mergedInto": 129890271711
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989027174",
+      "mergedInto": 129890271731
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989027175",
+      "mergedInto": 61680124171
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989027176",
+      "mergedInto": 11042505331
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989027194",
+      "mergedInto": 107238778291
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12989027196",
+      "mergedInto": 129890271951
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12995177287",
+      "mergedInto": 102393700701
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12997705404",
+      "mergedInto": 24851265101
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12997705845",
+      "mergedInto": 129977058441
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/12997705846",
+      "mergedInto": 3079378801
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13002065226",
+      "mergedInto": 129977057491
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13016547163",
+      "mergedInto": 130165471621
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13016547169",
+      "mergedInto": 101819789111
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13016547170",
+      "mergedInto": 4140333251
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13019311943",
+      "mergedInto": 24752864241
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13020309805",
+      "mergedInto": 130203098041
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13022417954",
+      "mergedInto": 130224179301
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13061996464",
+      "mergedInto": 20997148111
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13062011329",
+      "mergedInto": 57765960841
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13062011331",
+      "mergedInto": 60178337961
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13062011332",
+      "mergedInto": 59932818001
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13062011334",
+      "mergedInto": 130620113331
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13086731139",
+      "mergedInto": 13688290311
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13086731140",
+      "mergedInto": 13688289891
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13086731141",
+      "mergedInto": 13688290371
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13328385859",
+      "mergedInto": 61547916131
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13342713062",
+      "mergedInto": 61547916131
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13342713087",
+      "mergedInto": 59932817941
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13368767046",
+      "mergedInto": 133267139561
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13368767047",
+      "mergedInto": 133267139561
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13436163588",
+      "mergedInto": 134361635861
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13459782401",
+      "mergedInto": 134597758011
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13528650111",
+      "mergedInto": 135286501101
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13667221393",
+      "mergedInto": 98205893801
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13734016161",
+      "mergedInto": 129250490791
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13819930339",
+      "mergedInto": 138199183201
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/13934910344",
+      "mergedInto": 134401057061
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/14079662701",
+      "mergedInto": 14837135281
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/14162045796",
+      "mergedInto": 102848585961
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/14162097203",
+      "mergedInto": 105694439931
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/14162097426",
+      "mergedInto": 24754742641
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/14177259271",
+      "mergedInto": 24812418531
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/14177265441",
+      "mergedInto": 31704523681
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/14259280718",
+      "mergedInto": 142592807171
+    },
+    {
+      "source": "https://www.openstreetmap.org/node/14290891001",
+      "mergedInto": 142908752011
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/26399624",
+      "curatedId": 316
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/33301072",
+      "curatedId": 311
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/99178891",
+      "curatedId": 309
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/122691466",
+      "curatedId": 303
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/124394941",
+      "curatedId": 312
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/124782791",
+      "curatedId": 308
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/130126844",
+      "mergedInto": 1240131662
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/130127247",
+      "mergedInto": 1301272462
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/181695465",
+      "mergedInto": 1816954522
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/181695493",
+      "mergedInto": 1816954522
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/256686534",
+      "mergedInto": 2093643952
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/310345243",
+      "mergedInto": 13380916411
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/323217251",
+      "mergedInto": 42040103531
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/360342802",
+      "curatedId": 317
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/376041268",
+      "curatedId": 318
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/450550411",
+      "mergedInto": 3436217942
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/494678981",
+      "curatedId": 307
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/531500547",
+      "mergedInto": 5315005442
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/613470756",
+      "mergedInto": 70744514731
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/613474108",
+      "mergedInto": 57975624221
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/704936395",
+      "mergedInto": 128603999331
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1088209015",
+      "mergedInto": 14372133831
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1199395256",
+      "mergedInto": 111246464071
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1242815457",
+      "mergedInto": 121438929291
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1301141848",
+      "curatedId": 320
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1301283912",
+      "mergedInto": 12415453752
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1302227093",
+      "curatedId": 301
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1389761625",
+      "mergedInto": 1599809472
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1410852309",
+      "mergedInto": 141620972041
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1410852310",
+      "mergedInto": 141620972041
+    },
+    {
+      "source": "https://www.openstreetmap.org/way/1454051715",
+      "curatedId": 302
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/9636042",
+      "mergedInto": 1470273282
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/9836737",
+      "mergedInto": 24734997001
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10591796",
+      "mergedInto": 24773368401
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10591800",
+      "mergedInto": 2510995601
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10591802",
+      "mergedInto": 53389442221
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10591803",
+      "mergedInto": 32989162561
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10599804",
+      "mergedInto": 71396749981
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10599805",
+      "mergedInto": 18372974361
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10599806",
+      "mergedInto": 19896291281
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10599807",
+      "mergedInto": 4424380471
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10599808",
+      "mergedInto": 24732637231
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10599809",
+      "mergedInto": 71396750041
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10599810",
+      "mergedInto": 69921853171
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10599811",
+      "mergedInto": 24732622901
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10599812",
+      "mergedInto": 22724510511
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10623873",
+      "mergedInto": 71569424141
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/10623874",
+      "mergedInto": 23964292591
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/14486869",
+      "mergedInto": 59932817961
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/14486870",
+      "mergedInto": 24823046631
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15397251",
+      "mergedInto": 3470173362
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15643897",
+      "curatedId": 315
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15643898",
+      "mergedInto": 119411868701
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15643899",
+      "mergedInto": 57601977491
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15643900",
+      "mergedInto": 57601977511
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15643901",
+      "curatedId": 313
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15643902",
+      "curatedId": 314
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15643903",
+      "mergedInto": 57601977571
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15643904",
+      "mergedInto": 57601977611
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/15643905",
+      "mergedInto": 57601977621
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/16177614",
+      "mergedInto": 8254532611
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/16177616",
+      "mergedInto": 8254521391
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/16177617",
+      "mergedInto": 24823046671
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/16177618",
+      "mergedInto": 24823948141
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/16177619",
+      "mergedInto": 24735132301
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/16177620",
+      "mergedInto": 26193318001
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/17010226",
+      "mergedInto": 4140362111
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/17172875",
+      "mergedInto": 24776545871
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/17802192",
+      "mergedInto": 24732908961
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/17802195",
+      "mergedInto": 120326541351
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/17802196",
+      "mergedInto": 120326541371
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/17802197",
+      "mergedInto": 24774320491
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271135",
+      "mergedInto": 123284675321
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271136",
+      "mergedInto": 123284675341
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271137",
+      "mergedInto": 15690897181
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271138",
+      "mergedInto": 24776284241
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271139",
+      "mergedInto": 24776262531
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271140",
+      "mergedInto": 123284675401
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271141",
+      "mergedInto": 123284675411
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271142",
+      "mergedInto": 24776111411
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271143",
+      "mergedInto": 2555580641
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271191",
+      "mergedInto": 123284817041
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271215",
+      "mergedInto": 123284832191
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271216",
+      "mergedInto": 55819174721
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271217",
+      "mergedInto": 123284832221
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18271218",
+      "mergedInto": 123284832241
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/18606375",
+      "curatedId": 311
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336775",
+      "mergedInto": 129890259541
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336776",
+      "mergedInto": 129890259911
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336777",
+      "mergedInto": 129890259921
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336778",
+      "mergedInto": 129890269051
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336779",
+      "mergedInto": 129890269071
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336780",
+      "mergedInto": 54230282221
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336781",
+      "mergedInto": 129890269101
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336782",
+      "mergedInto": 129890269121
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336783",
+      "mergedInto": 112287672221
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336784",
+      "mergedInto": 129890269221
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336785",
+      "mergedInto": 73967389311
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336786",
+      "mergedInto": 129890271611
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336787",
+      "mergedInto": 73587017791
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336788",
+      "mergedInto": 129890271641
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336789",
+      "mergedInto": 129890271711
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336790",
+      "mergedInto": 129890271731
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336791",
+      "mergedInto": 61680124171
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336792",
+      "mergedInto": 11042505331
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336793",
+      "mergedInto": 107238778291
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19336794",
+      "mergedInto": 129890271951
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19349296",
+      "mergedInto": 24851265101
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19349297",
+      "mergedInto": 129977058441
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19349298",
+      "mergedInto": 3079378801
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19377063",
+      "mergedInto": 3433245771
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19377064",
+      "mergedInto": 130165471621
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19377067",
+      "mergedInto": 101819789111
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19377068",
+      "mergedInto": 24071046181
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19377069",
+      "mergedInto": 4140333251
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19382066",
+      "mergedInto": 24752864241
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19382068",
+      "mergedInto": 24752759401
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19383466",
+      "mergedInto": 130203098041
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19446542",
+      "mergedInto": 57765960841
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19446543",
+      "mergedInto": 20996916261
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19446544",
+      "mergedInto": 60178337961
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19446545",
+      "mergedInto": 59932818001
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19446547",
+      "mergedInto": 130620113331
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19446644",
+      "mergedInto": 60178337941
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19446645",
+      "mergedInto": 20997148111
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19506538",
+      "mergedInto": 13688290311
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19506540",
+      "mergedInto": 13688289891
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19506541",
+      "mergedInto": 13688290371
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/19901627",
+      "mergedInto": 59932817941
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/20358467",
+      "mergedInto": 98205893801
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/21367466",
+      "mergedInto": 102848585961
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/21367467",
+      "mergedInto": 105694439931
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/21367468",
+      "mergedInto": 141620972041
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/21367469",
+      "mergedInto": 24754742641
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/21386955",
+      "mergedInto": 31704523681
+    },
+    {
+      "source": "https://www.openstreetmap.org/relation/21386959",
+      "mergedInto": 24812418531
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "photographedPlaces": 68,
+  "missingPhotos": [
+    {
+      "id": 6736583892,
+      "name": "Narayana School",
+      "category": "school"
+    },
+    {
+      "id": 6736583842,
+      "name": "Top in Town Hypermarket",
+      "category": "mall"
+    },
+    {
+      "id": 59032981061,
+      "name": "Muscle Factory Gym",
+      "category": "sports"
+    },
+    {
+      "id": 98740590551,
+      "name": "Udupi Veg",
+      "category": "dining"
+    },
+    {
+      "id": 14708336471,
+      "name": "Shri Ramakrishna Temple",
+      "category": "worship"
+    },
+    {
+      "id": 14319018221,
+      "name": "Whitefield Post Office",
+      "category": "services"
+    },
+    {
+      "id": 24866177581,
+      "name": "Brooke Bond",
+      "category": "bus_stop"
+    },
+    {
+      "id": 14382631941,
+      "name": "Bank of Baroda",
+      "category": "services"
+    },
+    {
+      "id": 26233245311,
+      "name": "Apoorva Dental Clinic",
+      "category": "hospital"
+    },
+    {
+      "id": 9897709851,
+      "name": "Jamma Masjid",
+      "category": "worship"
+    },
+    {
+      "id": 1307303612,
+      "name": "Krishna Raja Wodeyar Playground",
+      "category": "sports"
+    },
+    {
+      "id": 107167728901,
+      "name": "DTDC",
+      "category": "services"
+    },
+    {
+      "id": 102394076491,
+      "name": "Whitefield Granthalaya",
+      "category": "services"
+    },
+    {
+      "id": 16942317611,
+      "name": "Whitefield",
+      "category": "bus_stop"
+    },
+    {
+      "id": 90027073521,
+      "name": "HDFC Bank",
+      "category": "services"
+    },
+    {
+      "id": 11553691962,
+      "name": "Akshar Power Yoga Academy",
+      "category": "sports"
+    },
+    {
+      "id": 129874287101,
+      "name": "Franke Faber",
+      "category": "mall"
+    },
+    {
+      "id": 1305102762,
+      "name": "Reliance Fresh",
+      "category": "mall"
+    },
+    {
+      "id": 129874287021,
+      "name": "New Priyanka Stationery",
+      "category": "mall"
+    },
+    {
+      "id": 26960723611,
+      "name": "State Bank of India",
+      "category": "services"
+    },
+    {
+      "id": 10726747292,
+      "name": "HP",
+      "category": "services"
+    },
+    {
+      "id": 26232511811,
+      "name": "ICICI Bank",
+      "category": "services"
+    },
+    {
+      "id": 24823046631,
+      "name": "Saibaba General Hospital",
+      "category": "bus_stop"
+    },
+    {
+      "id": 17093791701,
+      "name": "Jesus on the Cross",
+      "category": "landmark"
+    },
+    {
+      "id": 4946789772,
+      "name": "Huawei",
+      "category": "IT Company"
+    },
+    {
+      "id": 1814616042,
+      "name": "Accenture",
+      "category": "IT Company"
+    },
+    {
+      "id": 2493536572,
+      "name": "DMart",
+      "category": "mall"
+    },
+    {
+      "id": 15648141171,
+      "name": "SAP Labs India",
+      "category": "IT Company"
+    },
+    {
+      "id": 190730623,
+      "name": "Thubarahalli Lake Park",
+      "category": "park"
+    },
+    {
+      "id": 4992562972,
+      "name": "Maithri Layout Park",
+      "category": "park"
+    },
+    {
+      "id": 1226864522,
+      "name": "AECS Layout Park",
+      "category": "park"
+    }
+  ],
+  "coverage": "99 curated nearby POIs, selected from mapped features within 10 km. Includes screenshot examples; not an exhaustive directory. Images only where sourced; missing photos are explicitly indicated."
+}

@@ -1,0 +1,1379 @@
+[
+    {
+        "id": "Exterior_PANO_Spline_F0000",
+        "x": 10295.482,
+        "y": -10133.756,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -107.0561,
+        "roll": 0.0,
+        "frame": 0,
+        "image_filename": "LS_Exterior_PANO_Spline_F0000.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.293,
+            "y": -0.956,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.956,
+            "y": -0.293,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.956,
+            "y": 0.293,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0001",
+        "x": 10166.546,
+        "y": -10554.008,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -107.0566,
+        "roll": 0.0,
+        "frame": 1,
+        "image_filename": "LS_Exterior_PANO_Spline_F0001.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.293,
+            "y": -0.956,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.956,
+            "y": -0.293,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.956,
+            "y": 0.293,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0002",
+        "x": 10037.609,
+        "y": -10974.259,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -107.0569,
+        "roll": 0.0,
+        "frame": 2,
+        "image_filename": "LS_Exterior_PANO_Spline_F0002.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.293,
+            "y": -0.956,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.956,
+            "y": -0.293,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.956,
+            "y": 0.293,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0003",
+        "x": 9902.214,
+        "y": -11391.959,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -114.9923,
+        "roll": 0.0,
+        "frame": 3,
+        "image_filename": "LS_Exterior_PANO_Spline_F0003.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.422,
+            "y": -0.906,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.906,
+            "y": -0.422,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.906,
+            "y": 0.422,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0004",
+        "x": 9641.265,
+        "y": -11742.689,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -135.0074,
+        "roll": 0.0,
+        "frame": 4,
+        "image_filename": "LS_Exterior_PANO_Spline_F0004.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -0.707,
+            "y": -0.707,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.707,
+            "y": -0.707,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.707,
+            "y": 0.707,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0005",
+        "x": 9261.927,
+        "y": -11949.784,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -172.0542,
+        "roll": 0.0,
+        "frame": 5,
+        "image_filename": "LS_Exterior_PANO_Spline_F0005.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -0.990,
+            "y": -0.138,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.138,
+            "y": -0.990,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.138,
+            "y": 0.990,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0006",
+        "x": 8877.414,
+        "y": -11795.825,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 124.4565,
+        "roll": 0.0,
+        "frame": 6,
+        "image_filename": "LS_Exterior_PANO_Spline_F0006.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": -0.566,
+            "y": 0.825,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.825,
+            "y": -0.566,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.825,
+            "y": 0.566,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0007",
+        "x": 8808.852,
+        "y": -11370.242,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 90.0000,
+        "roll": 0.0,
+        "frame": 7,
+        "image_filename": "LS_Exterior_PANO_Spline_F0007.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0008",
+        "x": 8808.852,
+        "y": -10930.657,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 90.0000,
+        "roll": 0.0,
+        "frame": 8,
+        "image_filename": "LS_Exterior_PANO_Spline_F0008.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0009",
+        "x": 8808.852,
+        "y": -10491.069,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 90.0000,
+        "roll": 0.0,
+        "frame": 9,
+        "image_filename": "LS_Exterior_PANO_Spline_F0009.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0010",
+        "x": 8625.932,
+        "y": -10196.355,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -175.3579,
+        "roll": 0.0,
+        "frame": 10,
+        "image_filename": "LS_Exterior_PANO_Spline_F0010.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -0.997,
+            "y": -0.081,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.081,
+            "y": -0.997,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.081,
+            "y": 0.997,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0011",
+        "x": 8264.388,
+        "y": -10406.667,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -112.3893,
+        "roll": 0.0,
+        "frame": 11,
+        "image_filename": "LS_Exterior_PANO_Spline_F0011.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.381,
+            "y": -0.925,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.925,
+            "y": -0.381,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.925,
+            "y": 0.381,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0012",
+        "x": 8243.655,
+        "y": -10843.590,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -90.0000,
+        "roll": 0.0,
+        "frame": 12,
+        "image_filename": "LS_Exterior_PANO_Spline_F0012.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0013",
+        "x": 8243.655,
+        "y": -11283.177,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -90.0000,
+        "roll": 0.0,
+        "frame": 13,
+        "image_filename": "LS_Exterior_PANO_Spline_F0013.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0014",
+        "x": 8461.168,
+        "y": -11637.175,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -39.2993,
+        "roll": 0.0,
+        "frame": 14,
+        "image_filename": "LS_Exterior_PANO_Spline_F0014.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 0.774,
+            "y": -0.633,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.633,
+            "y": 0.774,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.633,
+            "y": -0.774,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0015",
+        "x": 8763.983,
+        "y": -11951.908,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -61.3915,
+        "roll": 0.0,
+        "frame": 15,
+        "image_filename": "LS_Exterior_PANO_Spline_F0015.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.479,
+            "y": -0.878,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.878,
+            "y": 0.479,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.878,
+            "y": -0.479,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0016",
+        "x": 8757.854,
+        "y": -12372.646,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -113.5982,
+        "roll": 0.0,
+        "frame": 16,
+        "image_filename": "LS_Exterior_PANO_Spline_F0016.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.400,
+            "y": -0.916,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.916,
+            "y": -0.400,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.916,
+            "y": 0.400,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0017",
+        "x": 8663.334,
+        "y": -12794.758,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -90.0008,
+        "roll": 0.0,
+        "frame": 17,
+        "image_filename": "LS_Exterior_PANO_Spline_F0017.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": -0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0018",
+        "x": 8663.317,
+        "y": -13234.344,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -90.0040,
+        "roll": 0.0,
+        "frame": 18,
+        "image_filename": "LS_Exterior_PANO_Spline_F0018.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": -0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0019",
+        "x": 8663.283,
+        "y": -13673.928,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -90.0057,
+        "roll": 0.0,
+        "frame": 19,
+        "image_filename": "LS_Exterior_PANO_Spline_F0019.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": -0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0020",
+        "x": 8663.242,
+        "y": -14113.516,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -90.0048,
+        "roll": 0.0,
+        "frame": 20,
+        "image_filename": "LS_Exterior_PANO_Spline_F0020.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": -0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0021",
+        "x": 8663.210,
+        "y": -14553.102,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -90.0032,
+        "roll": 0.0,
+        "frame": 21,
+        "image_filename": "LS_Exterior_PANO_Spline_F0021.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": -0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0022",
+        "x": 8663.196,
+        "y": -14992.687,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -90.0008,
+        "roll": 0.0,
+        "frame": 22,
+        "image_filename": "LS_Exterior_PANO_Spline_F0022.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": -0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0023",
+        "x": 8559.016,
+        "y": -15412.039,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -118.9218,
+        "roll": 0.0,
+        "frame": 23,
+        "image_filename": "LS_Exterior_PANO_Spline_F0023.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.484,
+            "y": -0.875,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.875,
+            "y": -0.484,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.875,
+            "y": 0.484,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0024",
+        "x": 8374.389,
+        "y": -15808.979,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -102.5071,
+        "roll": 0.0,
+        "frame": 24,
+        "image_filename": "LS_Exterior_PANO_Spline_F0024.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": -0.217,
+            "y": -0.976,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.976,
+            "y": -0.217,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.976,
+            "y": 0.217,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0025",
+        "x": 8436.362,
+        "y": -16235.320,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -67.0804,
+        "roll": 0.0,
+        "frame": 25,
+        "image_filename": "LS_Exterior_PANO_Spline_F0025.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.389,
+            "y": -0.921,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.921,
+            "y": 0.389,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.921,
+            "y": -0.389,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0026",
+        "x": 8656.007,
+        "y": -16614.703,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -52.0980,
+        "roll": 0.0,
+        "frame": 26,
+        "image_filename": "LS_Exterior_PANO_Spline_F0026.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.614,
+            "y": -0.789,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.789,
+            "y": 0.614,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.789,
+            "y": -0.614,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0027",
+        "x": 8996.557,
+        "y": -16879.361,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -16.5215,
+        "roll": 0.0,
+        "frame": 27,
+        "image_filename": "LS_Exterior_PANO_Spline_F0027.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 0.959,
+            "y": -0.284,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.284,
+            "y": 0.959,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.284,
+            "y": -0.959,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0028",
+        "x": 9431.046,
+        "y": -16939.051,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -2.5728,
+        "roll": 0.0,
+        "frame": 28,
+        "image_filename": "LS_Exterior_PANO_Spline_F0028.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 0.999,
+            "y": -0.045,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.045,
+            "y": 0.999,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.045,
+            "y": -0.999,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0029",
+        "x": 9870.552,
+        "y": -16945.611,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -1.2368,
+        "roll": 0.0,
+        "frame": 29,
+        "image_filename": "LS_Exterior_PANO_Spline_F0029.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": -0.022,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.022,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.022,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0030",
+        "x": 10310.109,
+        "y": -16948.115,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -0.2215,
+        "roll": 0.0,
+        "frame": 30,
+        "image_filename": "LS_Exterior_PANO_Spline_F0030.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": -0.004,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.004,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.004,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0031",
+        "x": 10749.693,
+        "y": -16949.439,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": -0.0517,
+        "roll": 0.0,
+        "frame": 31,
+        "image_filename": "LS_Exterior_PANO_Spline_F0031.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": -0.001,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.001,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.001,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0032",
+        "x": 11159.866,
+        "y": -16825.791,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 42.4649,
+        "roll": 0.0,
+        "frame": 32,
+        "image_filename": "LS_Exterior_PANO_Spline_F0032.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 0.738,
+            "y": 0.675,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.675,
+            "y": 0.738,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.675,
+            "y": -0.738,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0033",
+        "x": 11332.454,
+        "y": -16431.479,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 82.7984,
+        "roll": 0.0,
+        "frame": 33,
+        "image_filename": "LS_Exterior_PANO_Spline_F0033.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.125,
+            "y": 0.992,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.992,
+            "y": 0.125,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.992,
+            "y": -0.125,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0034",
+        "x": 11385.100,
+        "y": -15995.130,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 82.6456,
+        "roll": 0.0,
+        "frame": 34,
+        "image_filename": "LS_Exterior_PANO_Spline_F0034.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.128,
+            "y": 0.992,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.992,
+            "y": 0.128,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.992,
+            "y": -0.128,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0035",
+        "x": 11441.445,
+        "y": -15559.170,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 82.6259,
+        "roll": 0.0,
+        "frame": 35,
+        "image_filename": "LS_Exterior_PANO_Spline_F0035.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.128,
+            "y": 0.992,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.992,
+            "y": 0.128,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.992,
+            "y": -0.128,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0036",
+        "x": 11497.922,
+        "y": -15123.225,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 82.6115,
+        "roll": 0.0,
+        "frame": 36,
+        "image_filename": "LS_Exterior_PANO_Spline_F0036.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.129,
+            "y": 0.992,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.992,
+            "y": 0.129,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.992,
+            "y": -0.129,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0037",
+        "x": 11554.477,
+        "y": -14687.292,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 82.6065,
+        "roll": 0.0,
+        "frame": 37,
+        "image_filename": "LS_Exterior_PANO_Spline_F0037.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.129,
+            "y": 0.992,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.992,
+            "y": 0.129,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.992,
+            "y": -0.129,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0038",
+        "x": 11611.059,
+        "y": -14251.363,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 82.6049,
+        "roll": 0.0,
+        "frame": 38,
+        "image_filename": "LS_Exterior_PANO_Spline_F0038.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.129,
+            "y": 0.992,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.992,
+            "y": 0.129,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.992,
+            "y": -0.129,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0039",
+        "x": 11667.611,
+        "y": -13815.431,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 82.6129,
+        "roll": 0.0,
+        "frame": 39,
+        "image_filename": "LS_Exterior_PANO_Spline_F0039.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.129,
+            "y": 0.992,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.992,
+            "y": 0.129,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.992,
+            "y": -0.129,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0040",
+        "x": 11724.086,
+        "y": -13379.486,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 82.6259,
+        "roll": 0.0,
+        "frame": 40,
+        "image_filename": "LS_Exterior_PANO_Spline_F0040.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.128,
+            "y": 0.992,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.992,
+            "y": 0.128,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.992,
+            "y": -0.128,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0041",
+        "x": 11780.426,
+        "y": -12943.526,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 82.6472,
+        "roll": 0.0,
+        "frame": 41,
+        "image_filename": "LS_Exterior_PANO_Spline_F0041.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.128,
+            "y": 0.992,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.992,
+            "y": 0.128,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.992,
+            "y": -0.128,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0042",
+        "x": 11831.990,
+        "y": -12507.199,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 90.5805,
+        "roll": 0.0,
+        "frame": 42,
+        "image_filename": "LS_Exterior_PANO_Spline_F0042.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": -0.010,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -1.000,
+            "y": -0.010,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 1.000,
+            "y": 0.010,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0043",
+        "x": 11608.784,
+        "y": -12158.090,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 156.3504,
+        "roll": 0.0,
+        "frame": 43,
+        "image_filename": "LS_Exterior_PANO_Spline_F0043.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -0.916,
+            "y": 0.401,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.401,
+            "y": -0.916,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.401,
+            "y": 0.916,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0044",
+        "x": 11196.907,
+        "y": -12004.524,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 159.4769,
+        "roll": 0.0,
+        "frame": 44,
+        "image_filename": "LS_Exterior_PANO_Spline_F0044.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -0.937,
+            "y": 0.351,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.351,
+            "y": -0.937,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.351,
+            "y": 0.937,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0045",
+        "x": 10785.251,
+        "y": -11850.333,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 159.5111,
+        "roll": 0.0,
+        "frame": 45,
+        "image_filename": "LS_Exterior_PANO_Spline_F0045.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -0.937,
+            "y": 0.350,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.350,
+            "y": -0.937,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.350,
+            "y": 0.937,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0046",
+        "x": 10377.928,
+        "y": -11686.582,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 150.4723,
+        "roll": 0.0,
+        "frame": 46,
+        "image_filename": "LS_Exterior_PANO_Spline_F0046.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -0.870,
+            "y": 0.493,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.493,
+            "y": -0.870,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.493,
+            "y": 0.870,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0047",
+        "x": 10053.469,
+        "y": -11396.541,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 121.6338,
+        "roll": 0.0,
+        "frame": 47,
+        "image_filename": "LS_Exterior_PANO_Spline_F0047.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": -0.524,
+            "y": 0.851,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.851,
+            "y": -0.524,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.851,
+            "y": 0.524,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0048",
+        "x": 10047.125,
+        "y": -10976.988,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 72.7820,
+        "roll": 0.0,
+        "frame": 48,
+        "image_filename": "LS_Exterior_PANO_Spline_F0048.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.296,
+            "y": 0.955,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.955,
+            "y": 0.296,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.955,
+            "y": -0.296,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0049",
+        "x": 10178.002,
+        "y": -10557.335,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 72.6509,
+        "roll": 0.0,
+        "frame": 49,
+        "image_filename": "LS_Exterior_PANO_Spline_F0049.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.298,
+            "y": 0.955,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.955,
+            "y": 0.298,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.955,
+            "y": -0.298,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Exterior_PANO_Spline_F0050",
+        "x": 10307.500,
+        "y": -10137.280,
+        "z": 165.000,
+        "pitch": 0.0,
+        "yaw": 74.5189,
+        "roll": 0.0,
+        "frame": 50,
+        "image_filename": "LS_Exterior_PANO_Spline_F0050.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.267,
+            "y": 0.964,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -0.964,
+            "y": 0.267,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.964,
+            "y": -0.267,
+            "z": 0.0
+        }
+    }
+]

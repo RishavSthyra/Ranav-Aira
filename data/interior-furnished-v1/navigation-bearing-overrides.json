@@ -1,0 +1,25 @@
+{
+  "description": "View-relative degrees for explicit hallway/room links whose rendered camera movement differs from the exported XY positions. Reviewed against the 4 BHK cloud previews and spherical feature matches. Each direction is explicit; original exports and minimap anchors remain unchanged. Corridor links are routed through the rendered doorway junctions, never through walls.",
+  "4bhk": [
+    ["Pano_Spline_01_F0002", "Pano_Spline_03_F0010", 0],
+    ["Pano_Spline_03_F0010", "Pano_Spline_01_F0002", -90],
+    ["Pano_Spline_03_F0010", "Pano_Spline_03_F0011", 0],
+    ["Pano_Spline_03_F0011", "Pano_Spline_03_F0010", 90],
+    ["Pano_Spline_03_F0010", "Pano_Spline_04_F0013", 90],
+    ["Pano_Spline_04_F0013", "Pano_Spline_03_F0010", 90],
+    ["Pano_Spline_01_F0003", "Pano_Spline_04_F0013", 180],
+    ["Pano_Spline_04_F0013", "Pano_Spline_01_F0003", -90],
+    ["Pano_Spline_01_F0000", "Pano_Spline_05_F0016", 0],
+    ["Pano_Spline_05_F0016", "Pano_Spline_01_F0000", 90],
+    ["Pano_Spline_05_F0016", "Pano_Spline_01_F0001", 180],
+    ["Pano_Spline_01_F0001", "Pano_Spline_05_F0016", 180],
+    ["Pano_Spline_05_F0017", "Pano_Spline_06_F0020", 0],
+    ["Pano_Spline_06_F0020", "Pano_Spline_05_F0017", -90],
+    ["Pano_Spline_06_F0020", "Pano_Spline_05_F0018", 90],
+    ["Pano_Spline_05_F0018", "Pano_Spline_06_F0020", 180],
+    ["Pano_Spline_06_F0020", "Pano_Spline_06_F0021", 0],
+    ["Pano_Spline_06_F0021", "Pano_Spline_06_F0020", 180],
+    ["Pano_Spline_06_F0021", "Pano_Spline_06_F0022", 77],
+    ["Pano_Spline_06_F0022", "Pano_Spline_06_F0021", 167]
+  ]
+}
