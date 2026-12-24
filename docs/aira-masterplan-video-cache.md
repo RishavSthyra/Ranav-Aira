@@ -7,6 +7,11 @@ It is 3840 x 2160, 30 fps, 360 frames and 12 seconds. The complete file is
 `lib/aira-masterplan-media.ts` owns its byte count, frame rate and content
 revision (`ae23fa3d9aab`). Update these together when replacing the file.
 The public URL includes that revision query; it bypasses private asset signing.
+It also includes the stable delivery revision `&cors=20261224-1` to avoid the
+old Cloudflare cache entry without production CORS headers. This does not change
+the MP4, camera calibration or byte hash. Home warmup, native playback and
+CacheStorage all share this exact revised URL. Redeploy to publish this change;
+the running production deployment keeps its previous URL until then.
 The home masterplan warmup shares the same URL. There is no local MP4 fallback.
 The supplied `public/first-frame.avif` is the local loading preview, independent
 of the MP4 upload. The initial route loading screen and the active player both
@@ -76,6 +81,8 @@ The existing video exposes `data-full-video-cache` (`loading`, `ready`,
 ```powershell
 node node_modules/tsx/dist/cli.mjs --test lib/masterplan-video-cache.test.ts lib/masterplan-cached-video.test.ts
 node node_modules/tsx/dist/cli.mjs scripts/verify-aira-masterplan-cache.ts
+# Verify production CORS against the updated local route before deploying:
+node node_modules/tsx/dist/cli.mjs scripts/verify-aira-masterplan-cache.ts http://localhost:3000 https://ranav-aira.vercel.app
 ```
 
 The second command requires the local Next server on port 3000 (or pass an

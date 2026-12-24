@@ -7,6 +7,8 @@ import { MASTERPLAN_CHUNK_BYTES, MasterplanVideoCache } from "../lib/masterplan-
 
 async function main() {
   const origin = process.argv[2] ?? "http://localhost:3000";
+  // Check production CORS even before the local fix has been deployed.
+  const corsOrigin = new URL(process.argv[3] ?? origin).origin;
   const url = new URL(AIRA_MASTERPLAN_VIDEO_PATH, origin).href;
   let entry: Response | undefined;
   let assembled: Blob | undefined;
@@ -24,11 +26,11 @@ async function main() {
       requests++;
       assert(new Headers(init?.headers).has("range"));
       const headers = new Headers(init?.headers);
-      headers.set("Origin", origin);
+      headers.set("Origin", corsOrigin);
       const response = await fetch(input, { ...init, headers });
       assert.equal(response.status, 206);
-      if (new URL(url).origin !== new URL(origin).origin) {
-        assert([origin, "*"].includes(response.headers.get("access-control-allow-origin") ?? ""), "Cross-origin video permits browser CORS requests");
+      if (new URL(url).origin !== corsOrigin) {
+        assert([corsOrigin, "*"].includes(response.headers.get("access-control-allow-origin") ?? ""), `Cross-origin video permits browser CORS requests from ${corsOrigin}`);
       }
       return response;
     },
@@ -65,7 +67,13 @@ async function main() {
   const page = await fetch(new URL("/master-plan", origin), { signal: AbortSignal.timeout(45_000) });
   assert(page.ok);
   const html = await page.text();
-  assert(html.includes(AIRA_MASTERPLAN_VIDEO_KEY), "The route uses the configured video asset key");
+  // React escapes query-string ampersands in the streamed server payload.
+  const serializedVideoKeys = [
+    AIRA_MASTERPLAN_VIDEO_KEY,
+    AIRA_MASTERPLAN_VIDEO_KEY.replaceAll("&", "\\u0026"),
+    AIRA_MASTERPLAN_VIDEO_KEY.replaceAll("&", "&amp;"),
+  ];
+  assert(serializedVideoKeys.some(key => html.includes(key)), "The route uses the configured video asset key");
   const previewPath = toLocalPublicAssetPath(AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY);
   assert(html.includes(previewPath), "The route preloads the matching replacement preview");
   const preview = await fetch(new URL(previewPath, origin));
@@ -75,6 +83,7 @@ async function main() {
   console.log(JSON.stringify({
     bytes: actual.length, rangeRequests: requests, sha256: digest(actual),
     storageRestoreWithoutFetch: true, pageStatus: page.status, previewStatus: preview.status, localCopyCompared,
+    corsOrigin,
     note: "Real HTTP ranges and byte integrity verified; storage API semantics tested with an in-memory Cache-compatible store.",
   }, null, 2));
 }
