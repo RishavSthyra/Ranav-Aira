@@ -1,0 +1,69 @@
+.reader {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  min-height: 280px;
+  overflow: hidden;
+  padding: 88px 84px 24px 112px;
+  isolation: isolate;
+  background: #222823;
+  color: #66513c;
+}
+
+.background { z-index: 0; object-fit: cover; object-position: center; pointer-events: none; }
+.glass {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(125deg, #151c195c, #11181566 55%, #0b120f7a);
+  -webkit-backdrop-filter: blur(6.4px) saturate(.78);
+  backdrop-filter: blur(6.4px) saturate(.78);
+}
+.viewport { position: relative; z-index: 2; display: grid; width: 100%; height: 100%; min-height: 0; place-items: center; }
+.frame { position: relative; flex: none; transition: width 400ms ease; }
+.bookPosition { position: absolute; top: 0; left: 50%; transform: translateX(-50%); }
+.bookOffset { transition: transform 400ms ease; }
+.book { filter: drop-shadow(0 12px 20px #281f1926); }
+
+.arrow {
+  position: absolute;
+  z-index: 20;
+  top: 50%;
+  display: grid;
+  width: 48px;
+  height: 56px;
+  padding: 0;
+  place-items: center;
+  transform: translateY(-50%);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #efe4d0;
+  box-shadow: none;
+  cursor: pointer;
+  transition: opacity 160ms;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.arrow svg { filter: drop-shadow(0 1px 3px #0009); transition: transform 160ms ease; }
+.previous:hover:not(:disabled) svg { transform: translateX(-2px); }
+.next:hover:not(:disabled) svg { transform: translateX(2px); }
+.arrow:focus-visible { outline: 2px solid #d8c39e; outline-offset: 4px; }
+.arrow:disabled { opacity: .24; cursor: default; }
+.previous { right: calc(100% + 14px); }
+.next { left: calc(100% + 14px); }
+.initialCover { width: min(100%, 42dvh); }
+
+@media (max-width: 1023px) { .reader { padding: 76px 64px 20px; } }
+@media (max-width: 639px) {
+  .reader { padding: max(76px, calc(env(safe-area-inset-top) + 64px)) 48px max(20px, env(safe-area-inset-bottom)); }
+  .arrow { width: 42px; height: 52px; }
+  .glass { -webkit-backdrop-filter: blur(4px) saturate(.78); backdrop-filter: blur(4px) saturate(.78); }
+  .previous { right: calc(100% + 3px); }
+  .next { left: calc(100% + 3px); }
+}
+@media (prefers-reduced-motion: reduce) { .frame, .bookOffset, .arrow, .arrow svg { transition: none; } }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .background { filter: blur(4.8px); }
+}

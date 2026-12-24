@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
-import { AIRA_MASTERPLAN_VIDEO_BYTES, AIRA_MASTERPLAN_VIDEO_PATH } from "../lib/aira-masterplan-media";
+import { AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY, AIRA_MASTERPLAN_VIDEO_BYTES, AIRA_MASTERPLAN_VIDEO_KEY, AIRA_MASTERPLAN_VIDEO_PATH, AIRA_MASTERPLAN_VIDEO_SHA256 } from "../lib/aira-masterplan-media";
+import { toLocalPublicAssetPath } from "../lib/master-plan-asset-keys";
 import { MASTERPLAN_CHUNK_BYTES, MasterplanVideoCache } from "../lib/masterplan-video-cache";
 
 async function main() {
@@ -26,7 +27,9 @@ async function main() {
       headers.set("Origin", origin);
       const response = await fetch(input, { ...init, headers });
       assert.equal(response.status, 206);
-      assert([origin, "*"].includes(response.headers.get("access-control-allow-origin") ?? ""), "CDN permits browser CORS requests");
+      if (new URL(url).origin !== new URL(origin).origin) {
+        assert([origin, "*"].includes(response.headers.get("access-control-allow-origin") ?? ""), "Cross-origin video permits browser CORS requests");
+      }
       return response;
     },
   });
@@ -36,12 +39,20 @@ async function main() {
   assert.equal(requests, Math.ceil(AIRA_MASTERPLAN_VIDEO_BYTES / MASTERPLAN_CHUNK_BYTES));
   assert.equal(writes, 1);
   assert(assembled);
-  const original = await readFile(new URL(`../public/${new URL(url).pathname.split("/").pop()}`, import.meta.url));
   const actual = Buffer.from(await assembled.arrayBuffer());
-  assert.equal(actual.length, original.length);
+  assert.equal(actual.length, AIRA_MASTERPLAN_VIDEO_BYTES);
   const digest = (bytes: Uint8Array) => createHash("sha256").update(bytes).digest("hex");
-  assert.equal(digest(actual), digest(original), "All encoded bytes/keyframes survived range assembly");
-  assert(digest(original).startsWith(new URL(url).searchParams.get("v")!));
+  assert.equal(digest(actual), AIRA_MASTERPLAN_VIDEO_SHA256, "The full cloud MP4 matches the verified encoded file, including its keyframes");
+  assert(digest(actual).startsWith(new URL(url).searchParams.get("v")!));
+  let localCopyCompared = false;
+  try {
+    const original = await readFile(new URL(`../public/${new URL(url).pathname.split("/").pop()}`, import.meta.url));
+    assert.equal(digest(original), digest(actual));
+    localCopyCompared = true;
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    // CDN deployment must not require an ignored local upload copy.
+  }
   const restored = new MasterplanVideoCache({
     url, bytes: AIRA_MASTERPLAN_VIDEO_BYTES, storage: async () => store,
     objectURL: () => "blob:verified-storage",
@@ -54,11 +65,16 @@ async function main() {
   const page = await fetch(new URL("/master-plan", origin), { signal: AbortSignal.timeout(45_000) });
   assert(page.ok);
   const html = await page.text();
-  assert(html.includes(AIRA_MASTERPLAN_VIDEO_PATH), "The route uses the CDN source");
+  assert(html.includes(AIRA_MASTERPLAN_VIDEO_KEY), "The route uses the configured video asset key");
+  const previewPath = toLocalPublicAssetPath(AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY);
+  assert(html.includes(previewPath), "The route preloads the matching replacement preview");
+  const preview = await fetch(new URL(previewPath, origin));
+  assert(preview.ok);
+  assert(preview.headers.get("content-type")?.includes("image/avif"));
   assert(!/<link[^>]+as="video"/.test(html), "No preload bypasses the storage-first player");
   console.log(JSON.stringify({
     bytes: actual.length, rangeRequests: requests, sha256: digest(actual),
-    storageRestoreWithoutFetch: true, pageStatus: page.status,
+    storageRestoreWithoutFetch: true, pageStatus: page.status, previewStatus: preview.status, localCopyCompared,
     note: "Real HTTP ranges and byte integrity verified; storage API semantics tested with an in-memory Cache-compatible store.",
   }, null, 2));
 }

@@ -1,0 +1,407 @@
+[
+    {
+        "id": "Line2132561359_F0000",
+        "x": -60.943,
+        "y": -1444.643,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": -180.0000,
+        "roll": 0.0,
+        "frame": 0,
+        "image_filename": "LS_Line2132561359_F0000.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0001",
+        "x": -386.350,
+        "y": -1370.820,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": 90.9897,
+        "roll": 0.0,
+        "frame": 1,
+        "image_filename": "LS_Line2132561359_F0001.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": -0.017,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -1.000,
+            "y": -0.017,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 1.000,
+            "y": 0.017,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0002",
+        "x": -272.664,
+        "y": -1091.255,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 2,
+        "image_filename": "LS_Line2132561359_F0002.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0003",
+        "x": -264.203,
+        "y": -1063.319,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": -180.0000,
+        "roll": 0.0,
+        "frame": 3,
+        "image_filename": "LS_Line2132561359_F0003.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0004",
+        "x": -528.492,
+        "y": -1068.202,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": 90.0000,
+        "roll": 0.0,
+        "frame": 4,
+        "image_filename": "LS_Line2132561359_F0004.jpeg",
+        "facing_axis": "+Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0005",
+        "x": -494.124,
+        "y": -901.841,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 5,
+        "image_filename": "LS_Line2132561359_F0005.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0006",
+        "x": -572.416,
+        "y": -1018.632,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": -90.0000,
+        "roll": 0.0,
+        "frame": 6,
+        "image_filename": "LS_Line2132561359_F0006.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0007",
+        "x": -788.272,
+        "y": -1401.550,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": -90.0000,
+        "roll": 0.0,
+        "frame": 7,
+        "image_filename": "LS_Line2132561359_F0007.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0008",
+        "x": -788.272,
+        "y": -1598.864,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": -90.0000,
+        "roll": 0.0,
+        "frame": 8,
+        "image_filename": "LS_Line2132561359_F0008.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0009",
+        "x": -744.572,
+        "y": -1755.894,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 9,
+        "image_filename": "LS_Line2132561359_F0009.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0010",
+        "x": -631.148,
+        "y": -1665.170,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 10,
+        "image_filename": "LS_Line2132561359_F0010.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0011",
+        "x": -433.694,
+        "y": -1487.387,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": -67.9352,
+        "roll": 0.0,
+        "frame": 11,
+        "image_filename": "LS_Line2132561359_F0011.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.376,
+            "y": -0.927,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.927,
+            "y": 0.376,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -0.927,
+            "y": -0.376,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0012",
+        "x": -433.188,
+        "y": -1684.639,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": -90.0000,
+        "roll": 0.0,
+        "frame": 12,
+        "image_filename": "LS_Line2132561359_F0012.jpeg",
+        "facing_axis": "-Y",
+        "forward_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0013",
+        "x": -285.589,
+        "y": -1584.802,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": 0.0000,
+        "roll": 0.0,
+        "frame": 13,
+        "image_filename": "LS_Line2132561359_F0013.jpeg",
+        "facing_axis": "+X",
+        "forward_vector": {
+            "x": 1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        }
+    },
+    {
+        "id": "Line2132561359_F0014",
+        "x": -60.943,
+        "y": -1444.643,
+        "z": 160.000,
+        "pitch": 0.0,
+        "yaw": -180.0000,
+        "roll": 0.0,
+        "frame": 14,
+        "image_filename": "LS_Line2132561359_F0014.jpeg",
+        "facing_axis": "-X",
+        "forward_vector": {
+            "x": -1.000,
+            "y": 0.000,
+            "z": 0.0
+        },
+        "right_vector": {
+            "x": 0.000,
+            "y": -1.000,
+            "z": 0.0
+        },
+        "left_vector": {
+            "x": 0.000,
+            "y": 1.000,
+            "z": 0.0
+        }
+    }
+]

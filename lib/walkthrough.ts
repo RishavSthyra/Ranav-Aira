@@ -1,5 +1,6 @@
 import type { InventoryApartment, TowerType } from "@/types/inventory";
 import { resolveUnitInteriorTour } from "@/lib/unit-interior-tours";
+import { getAiraInteriorHref } from "@/lib/aira-interior-catalog";
 
 type SearchParamsLike = {
   get: (name: string) => string | null;
@@ -19,9 +20,12 @@ export function buildWalkthroughHref(options?: {
   apartment?: Pick<
     InventoryApartment,
     "id" | "flatNumber" | "tower" | "floorLabel" | "bhk"
-  >;
+  > & Pick<Partial<InventoryApartment>, "projectId">;
   mode?: WalkthroughMode;
 }) {
+  if (options?.apartment?.projectId === "aira" || options?.apartment?.id.startsWith("aira-")) {
+    return getAiraInteriorHref(options.apartment.flatNumber);
+  }
   const params = new URLSearchParams();
 
   const tour = options?.apartment ? resolveUnitInteriorTour({
@@ -49,6 +53,8 @@ export function getWalkthroughMode(searchParams: SearchParamsLike): WalkthroughM
 }
 
 export function getWalkthroughTour(searchParams: SearchParamsLike) {
+  // AIRA has an isolated resolver; never resolve it through TULA's Tower A IDs.
+  if (searchParams.get("project") === "aira" || searchParams.get("apartmentId")?.startsWith("aira-")) return null;
   const context = getWalkthroughContext(searchParams);
   const hasUnitContext = ["apartmentId", "flatNumber", "tower", "floorLabel"]
     .some((key) => searchParams.get(key) !== null);

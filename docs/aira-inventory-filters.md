@@ -41,9 +41,19 @@ assumed default for future imports or legacy units; the workbook extraction's
 original null availability values remain intact. Prices remain null rather
 than zero/estimated. No UDS value is published because the source tables
 conflict. No toilet count is inferred from bedroom count; only explicit 2T
-tags populate it. Missing room dimensions and floor plans are clearly labeled.
+tags populate it. Room dimensions now come from the separately saved AIRA CAD
+audit, mapped explicitly through the nine `cadAuditVariant` cross-references in
+`data/aira-room-dimensions.json`. The original workbook's null fields stay intact.
+The display converts labelled metres to feet/inches, rounded to the nearest inch.
+First-floor and typical-floor balconies are distinct; no dimensions are invented
+for the unmeasured P1 corner garden or P5 handwash. These annotation rectangles
+are never used to recalculate the client's carpet/saleable areas or toilet counts.
+Missing room dimensions and floor plans are clearly labeled.
 Legacy plan refresh never attaches TULA artwork to an AIRA record, and a
-unit-specific walkthrough action is disabled until its AIRA mapping is supplied.
+interior walkthroughs use the separate AIRA route resolver. Stacks 01-04 now
+open the four user-approved representative pano folders across floors 1-12,
+with the selected unit's own first/typical plan. Stack 05 stays disabled while
+its render set is pending. No AIRA unit can resolve to a TULA tour.
 
 Comparison links carry AIRA record IDs (`aira-101`, etc.); the general compare
 button also sends `project=aira`. The comparison uses the same dataset, displays

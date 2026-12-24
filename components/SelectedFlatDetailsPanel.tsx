@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, Columns2, Expand, ScanLine, X } from "lucide-react";
 import type { InventoryApartment } from "@/types/inventory";
 import { buildWalkthroughHref } from "@/lib/walkthrough";
+import { hasAiraInteriorTour } from "@/lib/aira-interior-catalog";
 import UnitFloorPlanImage from "./UnitFloorPlanImage";
 import styles from "./SelectedFlatDetailsPanel.module.css";
 
@@ -128,22 +129,21 @@ const SelectedFlatDetailsPanel = forwardRef<HTMLDivElement, SelectedFlatDetailsP
           <section id={`${tabsId}-spaces-panel`} role="tabpanel"
             aria-labelledby={`${tabsId}-spaces-tab`} hidden={tab !== "spaces"}
             className={styles.rooms}>
-            <p className={styles.dimensionLabel}>Dimensions in feet &amp; inches</p>
-            <ol className={styles.roomList} tabIndex={0} aria-label="Scroll room dimensions">
+            <p className={styles.dimensionLabel}>Dimensions in feet &amp; inches{apartment.projectId === "aira" ? " · CAD reference" : ""}</p>
+            {rooms.length > 0 ? <ol className={styles.roomList} tabIndex={0} aria-label="Scroll room dimensions">
               {rooms.map((room, index) => (
                 <li key={`${room.label}-${index}`}>
                   <span className={styles.roomNumber}>{String(index + 1).padStart(2, "0")}</span>
                   <div><span>{room.label}</span><strong>{room.value}</strong></div>
                 </li>
               ))}
-            </ol>
-            {rooms.length === 0 && <p className={styles.empty}>Room dimensions not provided.</p>}
+            </ol> : <p className={styles.empty} role="status">Room dimensions not provided.</p>}
           </section>
         </div>
 
         <footer className={styles.actions}>
-          {apartment.projectId === "aira" ? <button type="button" disabled className={styles.walkthrough}
-            title="A unit-specific AIRA walkthrough has not been mapped.">Walkthrough not mapped</button> : <Link href={buildWalkthroughHref({ apartment })} className={styles.walkthrough}>
+          {apartment.projectId === "aira" && !hasAiraInteriorTour(apartment.flatNumber) ? <button type="button" disabled className={styles.walkthrough}
+            title="The 05-stack interior panoramas are still being rendered.">Walkthrough coming soon</button> : <Link href={buildWalkthroughHref({ apartment })} className={styles.walkthrough}>
             Open walkthrough<ArrowUpRight size={18} />
           </Link>}
           <Link href={compareHref} className={styles.compare}>

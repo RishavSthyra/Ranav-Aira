@@ -3,6 +3,7 @@ import { withUnitBalconies } from "@/lib/unit-balcony-panos";
 import { ORIGINAL_FURNISHED_ENTRANCE_NODE_ID } from "@/lib/furnished-interior-panos";
 import { notFound } from "next/navigation";
 import InteriorPanoWalkthrough from "@/components/tour/InteriorPanoWalkthrough";
+import AiraInteriorWalkthroughPage from "./AiraInteriorWalkthroughPage";
 import { getWalkthroughTour } from "@/lib/walkthrough";
 import { loadUnitInteriorPanos } from "@/lib/server/unit-interior-panos";
 import { getAssetWorkerDomain } from "@/lib/server/r2-signed-assets";
@@ -20,6 +21,12 @@ export default async function UnitInteriorWalkthroughPage({ searchParams }: Walk
   for (const [key, value] of Object.entries(values)) {
     if (typeof value === "string") params.set(key, value);
     else if (value) notFound();
+  }
+  if (params.has("project") && params.get("project") !== "aira") notFound();
+  if (params.get("project") === "aira" || params.get("apartmentId")?.startsWith("aira-")) {
+    const unitNumber = params.get("unit") ?? params.get("flatNumber") ?? params.get("apartmentId")?.slice(5) ?? "";
+    if (params.get("apartmentId") && params.get("apartmentId") !== `aira-${unitNumber}`) notFound();
+    return <AiraInteriorWalkthroughPage unitNumber={unitNumber} />;
   }
   const tour = getWalkthroughTour(params);
   if (!tour) notFound();

@@ -4,27 +4,25 @@ import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import sharp from "sharp";
-import brochure from "../data/brochure-pages.json";
-import { BROCHURE_PAGES, BROCHURE_FLOOR_PLAN_START_PAGE, BROCHURE_LAST_PAGE_SRC, getBrochurePageWindow } from "./brochure-pages";
+import brochure from "../public/brochures/aira-midnight-v1-lounge/manifest.json";
+import { BROCHURE_PAGES, BROCHURE_PAGE_ASPECT_RATIO, BROCHURE_FLOOR_PLAN_START_PAGE, BROCHURE_LAST_PAGE_SRC, getBrochurePageWindow, getBrochurePageSize, getBrochureSpread } from "./brochure-pages";
 
-test("all 82 new AVIFs appear once in exact numbered order, with no old artwork", () => {
+test("all 40 AIRA AVIFs appear once in exact numbered order, without legacy TULA artwork", () => {
   const supplied = fs.readdirSync(path.join("public", brochure.folder)).filter(file => file.endsWith(".avif")).sort();
-  assert.equal(BROCHURE_PAGES.length, 82);
-  assert.equal(brochure.folder, "Whispers of Trees - Web Pages 3000x2000 AVIF");
+  assert.equal(BROCHURE_PAGES.length, 40);
+  assert.equal(brochure.folder, "brochures/aira-midnight-v1-lounge");
   assert.deepEqual(brochure.pages.map(page => page.file), supplied);
-  assert.equal(new Set(BROCHURE_PAGES.map(page => page.src)).size, 82);
+  assert.equal(new Set(BROCHURE_PAGES.map(page => page.src)).size, 40);
   for (const [index, page] of BROCHURE_PAGES.entries()) {
     const url = new URL(page.src, "http://localhost");
     assert.equal(path.basename(decodeURIComponent(url.pathname)), supplied[index]);
-    assert.equal(Number(supplied[index].slice(0, 3)), index + 1);
-    assert.equal(page.imageFit, "cover", "Every page must fill its frame without letterboxing");
-    assert(!page.src.startsWith("/brochure/"));
+    assert.equal(supplied[index], `page-${String(index + 1).padStart(3, "0")}.avif`);
+    assert.equal(page.imageFit, "contain", "Never crop or stretch the supplied brochure pages");
+    assert(page.alt.includes("AIRA by Ranav"));
   }
-  assert.equal(BROCHURE_FLOOR_PLAN_START_PAGE, 31);
-  assert.match(BROCHURE_PAGES[30].alt, /Tower A Flat 01/);
-  assert.match(BROCHURE_PAGES[77].alt, /Tower D Flat 05/);
-  assert.equal(BROCHURE_LAST_PAGE_SRC, BROCHURE_PAGES[81].src);
-  assert.equal(BROCHURE_PAGES[81].isClosingPage, true);
+  assert.equal(BROCHURE_FLOOR_PLAN_START_PAGE, 28);
+  assert.equal(BROCHURE_LAST_PAGE_SRC, BROCHURE_PAGES[39].src);
+  assert.equal(BROCHURE_PAGES[39].isClosingPage, true);
 });
 
 test("every supplied AVIF retains its dimensions and has a correct cache revision", async () => {
@@ -34,24 +32,69 @@ test("every supplied AVIF retains its dimensions and has a correct cache revisio
     assert.equal(meta.compression, "av1");
     assert.equal(meta.width, page.width);
     assert.equal(meta.height, page.height);
-    const correctedFacts = page.file === "006 - Project Facts - Right.avif";
-    assert.equal(meta.width, correctedFacts ? 1800 : 3000);
-    assert.equal(meta.height, correctedFacts ? 1207 : 2000);
+    assert.equal(meta.width, 2122);
+    assert.equal(meta.height, 3000);
     assert.equal(bytes.length, page.bytes);
-    assert.equal(createHash("sha256").update(bytes).digest("hex").slice(0, 16), page.revision);
+    assert.equal(createHash("sha256").update(bytes).digest("hex"), page.sha256);
+    assert(BROCHURE_PAGES[page.page - 1].src.endsWith(`?v=${page.sha256.slice(0, 16)}`));
   }
 });
 
-test("Project Facts uses the supplied 293-unit correction in page 6 with a fresh cache URL", () => {
-  assert.equal(brochure.pages[5].file, "006 - Project Facts - Right.avif");
-  assert.equal(brochure.pages[5].revision, "c16acc00a8293033");
-  assert.equal(brochure.pages[5].bytes, 127373);
-  assert.match(BROCHURE_PAGES[5].src, /\?v=c16acc00a8293033$/);
-  assert(getBrochurePageWindow(4).includes(BROCHURE_PAGES[5].src));
+test("desktop spreads pair inside pages and leave both covers alone, without skips or duplicates", () => {
+  const starts = [0, ...Array.from({ length: 19 }, (_, index) => index * 2 + 1), 39];
+  const spreads = starts.map(index => getBrochureSpread(index));
+  assert.equal(spreads.length, 21);
+  assert.deepEqual(spreads[0], [0]);
+  assert.deepEqual(spreads[1], [1, 2]);
+  assert.deepEqual(spreads.at(-2), [37, 38]);
+  assert.deepEqual(spreads.at(-1), [39]);
+  assert.deepEqual(spreads.flat(), Array.from({ length: 40 }, (_, index) => index));
+  assert.deepEqual(getBrochureSpread(2), [1, 2]);
+  for (let index = 0; index < 40; index++) assert.deepEqual(getBrochureSpread(index, true), [index]);
 });
 
 test("nearby-page preloads include the new floor-plan boundaries and stop at the ends", () => {
   assert.deepEqual(getBrochurePageWindow(30, { behind: 1, ahead: 1 }), BROCHURE_PAGES.slice(29, 32).map(page => page.src));
   assert.deepEqual(getBrochurePageWindow(0, { behind: 2, ahead: 1 }), BROCHURE_PAGES.slice(0, 2).map(page => page.src));
-  assert.deepEqual(getBrochurePageWindow(81, { behind: 1, ahead: 5 }), BROCHURE_PAGES.slice(80).map(page => page.src));
+  assert.deepEqual(getBrochurePageWindow(39, { behind: 1, ahead: 5 }), BROCHURE_PAGES.slice(38).map(page => page.src));
+});
+
+test("brochure sizing fits wide, short-laptop and phone viewports without changing the PDF page ratio", () => {
+  for (const [width, height, single] of [[1720, 968, false], [1170, 536, false], [828, 360, false], [294, 660, true], [224, 400, true]] as const) {
+    const size = getBrochurePageSize(width, height, single);
+    assert(size.width * (single ? 1 : 2) <= width + 1e-8);
+    assert(size.height <= height + 1e-8);
+    assert(Math.abs(size.width / size.height - BROCHURE_PAGE_ASPECT_RATIO) < 1e-10);
+  }
+  const viewer = fs.readFileSync("components/deck/FlipBookDeck.tsx", "utf8");
+  assert.match(viewer, /showCover usePortrait=\{singlePage\}/);
+  assert.match(viewer, /Previous brochure pages/);
+  assert.match(viewer, /Next brochure pages/);
+  assert.doesNotMatch(viewer, /desktopBottomPagerAllowance|MobileDeckLanding|LeafOverlay/);
+  assert.match(viewer, /disableFlipByClick=\{false\}/);
+});
+
+test("the supplied background is preloaded site-wide, cached by its static fingerprint and separated from the sharp book", async () => {
+  const background = fs.readFileSync("lib/project-overview-background.ts", "utf8");
+  assert.match(background, /@\/public\/Edit _input_ _input is a measured picture of a real place_ s \(1\)\.avif/);
+  const image = await sharp("public/Edit _input_ _input is a measured picture of a real place_ s (1).avif").metadata();
+  assert.equal(image.compression, "av1");
+  const layout = fs.readFileSync("app/layout.tsx", "utf8");
+  assert.match(layout, /rel="preload" as="image" href=\{PROJECT_OVERVIEW_BACKGROUND_SRC\} fetchPriority="low"/);
+  const viewer = fs.readFileSync("components/deck/FlipBookDeck.tsx", "utf8");
+  assert.match(viewer, /src=\{PROJECT_OVERVIEW_BACKGROUND\}/);
+  assert(viewer.indexOf("className={styles.glass}") < viewer.indexOf("ref={hostRef}"));
+  const css = fs.readFileSync("components/deck/FlipBookDeck.module.css", "utf8");
+  const backdropImage = css.split(".background {")[1].split("}")[0];
+  assert.match(backdropImage, /object-fit: cover/);
+  assert.doesNotMatch(css, /scale\(/, "Fill the screen with only the minimum cover crop, without additional zoom");
+  const glass = css.split(".glass {")[1].split("}")[0];
+  assert.match(glass, /background: linear-gradient\(125deg, #151c195c, #11181566 55%, #0b120f7a\)/);
+  assert.match(css, /backdrop-filter: blur\(6\.4px\)/);
+  assert.match(css, /backdrop-filter: blur\(4px\)/);
+  assert.match(css, /\.viewport \{ position: relative; z-index: 2;/);
+  const arrow = css.split(".arrow {")[1].split("}")[0];
+  assert.match(arrow, /background: transparent/);
+  assert.match(arrow, /border: 0/);
+  assert.match(arrow, /box-shadow: none/);
 });

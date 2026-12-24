@@ -43,7 +43,7 @@ const pendingBrochureImageUrls = new Map<string, Promise<void>>();
 const cachedBrochureImageUrls = new Set<string>();
 const pendingCacheUrls = new Map<string, Promise<void>>();
 
-// Warm the HTTP disk cache without decoding all 82 high-resolution pages into
+// Warm the HTTP disk cache without decoding the entire brochure into
 // pixel buffers. The visible/nearby pages still use the image decoder below.
 function cacheBrochureImage(url: string): Promise<void> {
   if (cachedBrochureImageUrls.has(url) || warmedBrochureImageUrls.has(url)) return Promise.resolve();

@@ -5,6 +5,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import SignedImage from "../components/common/SignedImage";
 import { resolveLatestUnitPlan } from "../../lib/unit-plan-assets";
 import { getCachedSignedAssetUrl, getSignedAssetUrl, getSignedAssetUrls } from "./signed-assets";
+import { AIRA_INTERIOR_PANO_BASE_PATH } from "../../lib/aira-interior-assets";
 
 test("the flat-plan image renders a local AVIF immediately rather than a loading placeholder", () => {
   const src = "/unit-plans/v2/block-a/flat-01/ground-even.avif";
@@ -52,4 +53,29 @@ test("uploaded unit plans use the signed Cloudflare URL without a local image fa
   assert(html.includes(`src="${signed}"`));
   assert(!html.includes('src="/unit-plans/'));
   assert(!html.includes("data:image/gif"));
+});
+
+test("public AIRA interior availability/previews bypass signing while unrelated private keys still sign", async (context) => {
+  const base = `${AIRA_INTERIOR_PANO_BASE_PATH}/Ranav%20Aira%20unit%201%20%20Panos/render.00000`;
+  const publicAssets = ["meta.json", "preview.jpg", "tiles/tile_15_7.jpg"].map(file => `${base}/${file}`);
+  const privateKey = "TULA/Images/interior-cloud-regression-private.avif";
+  const signed = "https://assets.sthyra.com/private-regression?sig=test";
+  let requests = 0;
+  context.mock.method(globalThis, "fetch", async (_input: unknown, init: RequestInit) => {
+    requests++;
+    assert.deepEqual(JSON.parse(String(init.body)), { keys: [privateKey] });
+    return Response.json({ urls: { [privateKey]: signed } });
+  });
+  for (const url of publicAssets) {
+    assert.equal(getCachedSignedAssetUrl(url), url);
+    assert.equal(await getSignedAssetUrl(url), url);
+  }
+  assert.deepEqual(await getSignedAssetUrls(publicAssets), Object.fromEntries(publicAssets.map(url => [url, url])));
+  assert.equal(requests, 0);
+  const mixed = await getSignedAssetUrls([...publicAssets, privateKey]);
+  assert.equal(mixed[privateKey], signed);
+  assert(publicAssets.every(url => mixed[url] === url));
+  assert.equal(requests, 1);
+  assert.equal(getCachedSignedAssetUrl(`${AIRA_INTERIOR_PANO_BASE_PATH}-other/meta.json`), null,
+    "A similar-looking prefix must not bypass signing");
 });

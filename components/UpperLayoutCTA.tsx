@@ -7,7 +7,7 @@ import { gsap } from "gsap";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence, type Transition } from "framer-motion";
-import { FiPhone, FiDownload, FiHome } from "react-icons/fi";
+import { FiPhone, FiBookOpen, FiHome } from "react-icons/fi";
 import { Menu, X } from "lucide-react";
 import AnimatedNavIcon from "./AnimatedNavIcon";
 import { siteNavItems, isSiteNavItemActive, isAiraPanoWalkthroughPath } from "@/lib/site-navigation";
@@ -183,11 +183,11 @@ export default function UpperLayoutCTA({
     },
     {
       name: "Brochure",
-      link: "/TULA-Whispers-of-Trees-Brochure.pdf",
+      link: "/project-overview",
       action: "link",
       isHighlight: false,
       icon: (
-        <FiDownload className="h-[0.82rem] w-[0.82rem] xl:h-[0.9rem] xl:w-[0.9rem] 2xl:h-[0.98rem] 2xl:w-[0.98rem]" />
+        <FiBookOpen className="h-[0.82rem] w-[0.82rem] xl:h-[0.9rem] xl:w-[0.9rem] 2xl:h-[0.98rem] 2xl:w-[0.98rem]" />
       ),
     },
   ];

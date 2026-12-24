@@ -29,10 +29,15 @@
 /public/exterior-panos-v1/
 /public/exterior-panos-v2/
 /public/clubhouse-panos-v1/
+/Interior Panos 12k/
+/public/Interior Panos 12k/
 
 # Offline video/model sources, not used by the active website
 /public/AIRA_360_4K_30fps.mp4
 /public/AIRA_360_4K_30fps_scrub_gop3_45mbps.mp4
+/public/AIRA_360_4K_30fps_scrub_gop3_45mbps_v2.mp4
+/public/1.mp4
+/public/Aira Home Page.mp4
 /public/models/aira-masterplan/
 /public/models/*.max
 

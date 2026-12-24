@@ -1,11 +1,13 @@
 import { readJsonResponse } from "@/lib/utils";
+import { isPublicAiraInteriorAsset } from "@/lib/aira-interior-assets";
 
 const LEGACY_CDN_ORIGIN = "https://cdn.sthyra.com";
 const signedUrlCache = new Map<string, string>();
 const pendingSignedUrlCache = new Map<string, Promise<string>>();
 
-function isLocalPublicAsset(input: string) {
-  return /^\/(?!\/)/.test(input.trim());
+function isDirectPublicAsset(input: string) {
+  const value = input.trim();
+  return /^\/(?!\/)/.test(value) || isPublicAiraInteriorAsset(value);
 }
 
 function decodeClientKey(value: string) {
@@ -53,7 +55,7 @@ export function cdnUrlToR2Key(url: string) {
 }
 
 export function getCachedSignedAssetUrl(key: string) {
-  if (isLocalPublicAsset(key)) return key.trim();
+  if (isDirectPublicAsset(key)) return key.trim();
   const normalizedKey = normalizeClientR2Key(key);
   return signedUrlCache.get(normalizedKey) ?? null;
 }
@@ -90,7 +92,7 @@ export function primeSignedAssetUrls(urls: Record<string, string>) {
 }
 
 export async function getSignedAssetUrl(key: string): Promise<string> {
-  if (isLocalPublicAsset(key)) return key.trim();
+  if (isDirectPublicAsset(key)) return key.trim();
   const normalizedKey = normalizeClientR2Key(key);
   const cached = signedUrlCache.get(normalizedKey);
 
@@ -134,10 +136,10 @@ export async function getSignedAssetUrls(
     return {};
   }
 
-  const remoteKeys = keys.filter((key) => !isLocalPublicAsset(key));
+  const remoteKeys = keys.filter((key) => !isDirectPublicAsset(key));
   if (remoteKeys.length !== keys.length) {
     return {
-      ...Object.fromEntries(keys.filter(isLocalPublicAsset).map((key) => [key, key.trim()])),
+      ...Object.fromEntries(keys.filter(isDirectPublicAsset).map((key) => [key, key.trim()])),
       ...await getSignedAssetUrls(remoteKeys),
     };
   }

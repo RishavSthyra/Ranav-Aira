@@ -86,6 +86,28 @@ workaround remains available for legacy assets only. Explicit `Floor_*_Unit_*`
 names bypass it. The first two dummy origins are unchanged; the lower pair adds
 independent correspondences while the supplied camera poses are retained.
 
+## Highlight rendering
+
+AIRA's complete proxy model writes depth in the opaque pass without writing any
+colour. The translucent hover, selected and filter fills then use front faces
+and `EqualDepth` against that same unmodified geometry. There is no negative
+polygon offset or second transparent back-face pass to pull hidden walls/caps
+through the nearer surface. All model surfaces remain occluders, even when the
+unit is not allowed at the current view. Legacy routes retain their materials.
+
+The AIRA canvas requests MSAA and renders stopped highlights at at least native
+CSS resolution, capped at 1.5 DPR (1.25 on mobile/constrained devices; 1 on low
+tier). While scrubbing/settling, when highlights are hidden, DPR drops to
+0.5-0.75. This replaces the previous 0.28-0.46 mobile idle range and disabled
+anti-aliasing. Reload after changing the MSAA setting: the WebGL context must be
+created again. This smooths raster edges; it does not add curve detail absent
+from the supplied lightweight GLB or change the camera/video calibration.
+
+Live Chrome checks after a full reload covered selected fills for 301, 504, 503
+and 702 at scrub frames 1, 91, 181 and 271. The renderer is shared with hover
+and filter fills. Tests verify the depth/culling/material policies and the
+actual model's front-face winding from every camera stop.
+
 In development, `?orbitDebug=1` shows the model overlay. Existing `orbitFov`,
 `modelX`, `modelY`, `modelZ`, `modelScale`, and `modelYaw` diagnostic overrides
 still work. They do not change production calibration.
@@ -119,6 +141,7 @@ the prior projection exactly. No extra interface controls are added.
 
 ```powershell
 node scripts/test-aira-masterplan-mapping.mjs
+node node_modules/tsx/dist/cli.mjs --test lib/master-plan-highlight-rendering.test.ts lib/master-plan-highlight-transform.test.ts
 node node_modules/tsx/dist/cli.mjs --test lib/master-plan-camera-projection.test.ts
 node node_modules/tsx/dist/cli.mjs --test lib/master-plan-anchor-calibration.test.ts lib/master-plan-mesh-identity.test.ts lib/master-plan-hotspots.test.ts lib/master-plan-picking.test.ts
 ```

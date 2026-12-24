@@ -6,6 +6,7 @@ import { memo, useCallback, useEffect, useRef, useState } from "react";
 type AiraRevealPreloaderProps = {
   onComplete?: (reason: "played" | "already-seen") => void;
   readyToComplete?: boolean;
+  errorMessage?: string;
 };
 
 type RevealPhase = "playing" | "holding" | "fading" | "opening";
@@ -22,6 +23,7 @@ const CREAM_PANEL_STYLE = {
 export default memo(function AiraRevealPreloader({
   onComplete,
   readyToComplete = true,
+  errorMessage,
 }: AiraRevealPreloaderProps) {
   const reduceMotion = useReducedMotion();
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -35,6 +37,7 @@ export default memo(function AiraRevealPreloader({
   }, [onComplete]);
 
   useEffect(() => {
+    if (!readyToComplete) return;
     try {
       if (window.sessionStorage.getItem(SESSION_KEY) === "1") {
         completionStartedRef.current = true;
@@ -43,7 +46,7 @@ export default memo(function AiraRevealPreloader({
     } catch {
       // Session storage may be unavailable in restrictive browser modes.
     }
-  }, []);
+  }, [readyToComplete]);
 
   useEffect(() => {
     const previousOverflow = document.body.style.overflow;
@@ -141,6 +144,7 @@ export default memo(function AiraRevealPreloader({
 
   return (
     <div
+      data-home-preloader
       className="fixed inset-0 z-[10000] overflow-hidden"
       role="status"
       aria-live="polite"
@@ -204,6 +208,13 @@ export default memo(function AiraRevealPreloader({
               }`}
             />
           </div>
+          {errorMessage ? (
+            <div role="alert" className="mt-5 w-72 text-center text-sm text-[#66513c]">
+              <p>{errorMessage}</p>
+              <button type="button" onClick={() => window.location.reload()}
+                className="mt-3 rounded-full border border-[#66513c]/30 px-5 py-2">Retry</button>
+            </div>
+          ) : null}
         </div>
       </motion.div>
     </div>

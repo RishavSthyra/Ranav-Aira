@@ -6,7 +6,7 @@ import calibration from "@/data/aira-masterplan-calibration.json";
 import { readGlbNodeAnchors } from "@/lib/glb-node-anchors";
 import { AIRA_MASTER_PLAN_HOTSPOT_ALLOWLIST } from "@/lib/master-plan-hotspots";
 import { getOrbitPreviewMasterPlanConfig, type OrbitPreviewOptions } from "@/lib/master-plan-orbit-preview";
-import { AIRA_MASTERPLAN_VIDEO_KEY, AIRA_MASTERPLAN_VIDEO_FPS, AIRA_MASTERPLAN_VIDEO_FRAMES } from "@/lib/aira-masterplan-media";
+import { AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY, AIRA_MASTERPLAN_VIDEO_KEY, AIRA_MASTERPLAN_VIDEO_FPS, AIRA_MASTERPLAN_VIDEO_FRAMES } from "@/lib/aira-masterplan-media";
 import type { MasterPlanDeveloperConfig, Vector3Config } from "@/types/developer-config";
 
 // Keep the supplied source values in mm. The existing Max camera importer
@@ -45,7 +45,7 @@ export function getAiraMasterPlanConfig(options: DebugOptions = {}): MasterPlanD
     ...config,
     scrubVideoKey: AIRA_MASTERPLAN_VIDEO_KEY,
     interactionVideoKey: AIRA_MASTERPLAN_VIDEO_KEY,
-    fallbackImageKey: "local:360.00000.avif",
+    fallbackImageKey: AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY,
     fps: AIRA_MASTERPLAN_VIDEO_FPS,
     totalFrames: AIRA_MASTERPLAN_VIDEO_FRAMES,
     // Cameras are already ordered by the new video's exported frame indexes.

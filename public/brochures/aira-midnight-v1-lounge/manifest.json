@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "source": {
+    "file": "AIRA-Midnight-V1-Lounge-Individual-Pages.pdf",
+    "bytes": 472940913,
+    "sha256": "84607acfaacacb3b30d3c98d3340e30120412d27f9631b9ba76a3d2e3620a183"
+  },
+  "folder": "brochures/aira-midnight-v1-lounge",
+  "pageCount": 40,
+  "longEdge": 3000,
+  "encoding": {
+    "quality": 80,
+    "effort": 4,
+    "chromaSubsampling": "4:4:4",
+    "bitdepth": 8
+  },
+  "completePages": true,
+  "sourceModified": false,
+  "totalBytes": 52644909,
+  "pages": [
+    {
+      "page": 1,
+      "file": "page-001.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-001.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1396395,
+      "sha256": "d424e84d5492247efb7f2dc43fd89c026ef22915aa035169a07c32468f4619f8",
+      "psnrDb": 41.8
+    },
+    {
+      "page": 2,
+      "file": "page-002.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-002.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1038694,
+      "sha256": "9c78bd2cb197e393d593db4393574f35c256c2f4ce2c411c72c2a211f6f26b40",
+      "psnrDb": 41.43
+    },
+    {
+      "page": 3,
+      "file": "page-003.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-003.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1089259,
+      "sha256": "8943a6070328c7bf3b0c6118d14129fd634612f06cbfead9ab83aba0e3261b18",
+      "psnrDb": 41.54
+    },
+    {
+      "page": 4,
+      "file": "page-004.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-004.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1824698,
+      "sha256": "223629d7de169d549972d1b11b7ef4bc39de6f702656d2cf9fb5d14ef79dc4d0",
+      "psnrDb": 40.48
+    },
+    {
+      "page": 5,
+      "file": "page-005.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-005.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1802202,
+      "sha256": "c4ab98d8a2bbd699f5593f8e838b4662abca3e5748990c6e2c27b482ab34c9fd",
+      "psnrDb": 40.5
+    },
+    {
+      "page": 6,
+      "file": "page-006.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-006.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1887918,
+      "sha256": "8b56cb8b92fcd31625cfb7868d0f08d4613db2200b5271c2228262e54d6e8004",
+      "psnrDb": 40.12
+    },
+    {
+      "page": 7,
+      "file": "page-007.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-007.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1105241,
+      "sha256": "f0df058860f4e1e47185901934311a14e7cec03c4ad2da4a176b3e8b8a3206f6",
+      "psnrDb": 42.47
+    },
+    {
+      "page": 8,
+      "file": "page-008.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-008.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 995492,
+      "sha256": "4a8384d709a74a2f2a458e538f59c2c664865ef54ace56636ac1c43f4c854281",
+      "psnrDb": 41.56
+    },
+    {
+      "page": 9,
+      "file": "page-009.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-009.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1307903,
+      "sha256": "855157557106bd8ba26d3ec6f151b5bb20d106cefc6438ad897ee0ca1c407776",
+      "psnrDb": 41.14
+    },
+    {
+      "page": 10,
+      "file": "page-010.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-010.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1162498,
+      "sha256": "fa049ecea5f898ff95983c2a0fdf70d22df72b740588ecbbcf984bdc16ca045b",
+      "psnrDb": 41.95
+    },
+    {
+      "page": 11,
+      "file": "page-011.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-011.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1158433,
+      "sha256": "8d6d441e69a804891e9925bba2b43bf16474cf27b70d93d6f503386c48178bd5",
+      "psnrDb": 41.92
+    },
+    {
+      "page": 12,
+      "file": "page-012.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-012.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1219001,
+      "sha256": "6f625ba8a4d23495c7646927c856a0ca0f8f0e8b175423697881de827df9579b",
+      "psnrDb": 41.51
+    },
+    {
+      "page": 13,
+      "file": "page-013.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-013.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1247689,
+      "sha256": "4e09644d08eb21dc3b5dd518ac96b44b5c985f3cf92c4cf656e46effe36eb03b",
+      "psnrDb": 41.42
+    },
+    {
+      "page": 14,
+      "file": "page-014.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-014.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1041948,
+      "sha256": "b67cc899f2632cc3fbb5cce9bb915286cc9b6a1103db14fffbf7e66830020f22",
+      "psnrDb": 41.64
+    },
+    {
+      "page": 15,
+      "file": "page-015.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-015.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1479140,
+      "sha256": "c7d9f5d2cc3eded3d020fb81620d2561a1249b9c1063108030871af8fbdf019e",
+      "psnrDb": 41.16
+    },
+    {
+      "page": 16,
+      "file": "page-016.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-016.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1754400,
+      "sha256": "d3eed1f8f4e6876693e718abb0939066b8459fbd80b87eebb937fad6e9564d71",
+      "psnrDb": 40.64
+    },
+    {
+      "page": 17,
+      "file": "page-017.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-017.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1729173,
+      "sha256": "2f2024931abbdde32b9e9279d6bf879c17076cc2fcb8edfa6240a50d85d69b84",
+      "psnrDb": 40.53
+    },
+    {
+      "page": 18,
+      "file": "page-018.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-018.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1066120,
+      "sha256": "284534c61cf4330e29e60093f3dfc8db674a5d5fb4ab2463db495d0ccaaffa20",
+      "psnrDb": 42.47
+    },
+    {
+      "page": 19,
+      "file": "page-019.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-019.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1311675,
+      "sha256": "940ca91d1c5f557ad92937e6a30a487158d01310a337e329b249fb44cfdb4de0",
+      "psnrDb": 41.33
+    },
+    {
+      "page": 20,
+      "file": "page-020.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-020.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1104316,
+      "sha256": "d5a36580659de5ab46e7ffb1623aa5623b7b2006992fa6295b716878af2e876e",
+      "psnrDb": 42.19
+    },
+    {
+      "page": 21,
+      "file": "page-021.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-021.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1106078,
+      "sha256": "3c4e8f6610f46fd3cac793db8e45710c29325df4807ab479fcd607985dbd3383",
+      "psnrDb": 42.12
+    },
+    {
+      "page": 22,
+      "file": "page-022.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-022.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1560135,
+      "sha256": "1192bb5827412a09cbf783d89faeb04e477bf22c468539da53a2e43565ecbe90",
+      "psnrDb": 40.69
+    },
+    {
+      "page": 23,
+      "file": "page-023.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-023.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1566449,
+      "sha256": "a1bb32e5dad19af6df3528abd88aee3adbc3e979dc9e4c845a68f990211af36f",
+      "psnrDb": 40.63
+    },
+    {
+      "page": 24,
+      "file": "page-024.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-024.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1135267,
+      "sha256": "06253a02096c9f33e9c8ef3d46b9d36e6ffb0a0c97f951f6a2a8e526fde19b8d",
+      "psnrDb": 41.87
+    },
+    {
+      "page": 25,
+      "file": "page-025.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-025.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1234538,
+      "sha256": "3e4bf9aa48cd21fe1bade30e93015abe98f61467cdb6c872b09fc968dc55ee24",
+      "psnrDb": 41.69
+    },
+    {
+      "page": 26,
+      "file": "page-026.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-026.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1527339,
+      "sha256": "5fd4f22a3d814793733662f6b33222035d3dd1ac3823f92c0b5cbb4877780956",
+      "psnrDb": 41.02
+    },
+    {
+      "page": 27,
+      "file": "page-027.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-027.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1449959,
+      "sha256": "cf0ad919d0254f944449fe758502b49131f00297dce7aef75b9a479ab1275ada",
+      "psnrDb": 41.11
+    },
+    {
+      "page": 28,
+      "file": "page-028.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-028.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1280226,
+      "sha256": "8478bc9c358d91ab7edc9846021247655116f3aaed18b1d81ff0796ca5f0ee22",
+      "psnrDb": 41.9
+    },
+    {
+      "page": 29,
+      "file": "page-029.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-029.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1284312,
+      "sha256": "8a48301a5e2cbce1158aa97deb2cf2f71a702d6a918905def3efb35e5af48a4c",
+      "psnrDb": 41.88
+    },
+    {
+      "page": 30,
+      "file": "page-030.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-030.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1205443,
+      "sha256": "db8a87fb5be3fd10e851da373a0a720dae063726a5c65dd535175443a68c6d33",
+      "psnrDb": 42
+    },
+    {
+      "page": 31,
+      "file": "page-031.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-031.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1185768,
+      "sha256": "654b543581a9f99af3e2e63acaa02e2ac8b2d72580e6e04f4975bc10c9fddac9",
+      "psnrDb": 42.06
+    },
+    {
+      "page": 32,
+      "file": "page-032.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-032.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1208775,
+      "sha256": "72901299b28a1ee9028962c5e71ed9df49d4320f7e2e3b8b3c19ab9952a280c5",
+      "psnrDb": 42
+    },
+    {
+      "page": 33,
+      "file": "page-033.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-033.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1179363,
+      "sha256": "2def94058fd1b2292299b10a2ee2b455f52123b57ee98066503826fad8850208",
+      "psnrDb": 42.09
+    },
+    {
+      "page": 34,
+      "file": "page-034.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-034.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1016796,
+      "sha256": "8494fdfbb40294b31d9765f6014703330c482ace9f7525612f667712ea5da7d6",
+      "psnrDb": 42.67
+    },
+    {
+      "page": 35,
+      "file": "page-035.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-035.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1267030,
+      "sha256": "2e25c5f818d3b1091107eea8551054e84f7d92c1cc71ec22b693abd74f22df38",
+      "psnrDb": 41.73
+    },
+    {
+      "page": 36,
+      "file": "page-036.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-036.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1538467,
+      "sha256": "5d0624cd4907fe12862882a6bd18365b6f412a75ba0184afa65ae6e768495cdf",
+      "psnrDb": 41.04
+    },
+    {
+      "page": 37,
+      "file": "page-037.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-037.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1562539,
+      "sha256": "76d14f59c88c7c37c888e70326b28b170fe902d28fae792cae50750ecad37f80",
+      "psnrDb": 40.89
+    },
+    {
+      "page": 38,
+      "file": "page-038.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-038.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1083799,
+      "sha256": "15af4547660e11d4e822d1072360192ad721ef8aa86d3b469d4d01eff4aa863a",
+      "psnrDb": 41.98
+    },
+    {
+      "page": 39,
+      "file": "page-039.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-039.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1140874,
+      "sha256": "33ddbe7e02d7879f4d4d35b760e01c49abd82626652ee346ae77039d551d601e",
+      "psnrDb": 41.83
+    },
+    {
+      "page": 40,
+      "file": "page-040.avif",
+      "src": "/brochures/aira-midnight-v1-lounge/page-040.avif",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1389557,
+      "sha256": "403d9fff328ad0406cc015f10b0efa16ad6a1ce18e1217bc8e11836dd59a10f9",
+      "psnrDb": 41.82
+    }
+  ]
+}

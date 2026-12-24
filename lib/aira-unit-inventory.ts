@@ -1,6 +1,7 @@
 import source from "@/data/aira-unit-inventory.json";
 import availability from "@/data/aira-unit-availability.json";
 import { getAiraFloorPlan } from "@/lib/aira-floor-plans";
+import { getAiraRoomDimensions } from "@/lib/aira-room-dimensions";
 import type { InventoryApartment, InventoryFacing, InventoryStatus } from "@/types/inventory";
 
 function readConfirmedStatus(value: string): InventoryStatus {
@@ -12,7 +13,8 @@ const confirmedUnits = new Set(availability.unitNumbers);
 
 /** Client workbook records, not the unrelated live TULA inventory. No estimates,
  * availability defaults, inferred room counts or legacy plan-image assignments.
- * Supplied AIRA PNGs are mapped separately to the existing layout variants.
+ * Supplied AIRA PNGs and audited CAD room dimensions are mapped separately
+ * to the existing layout variants; original workbook evidence stays intact.
  * Availability is a separate, explicit user confirmation for these 60 units. */
 export function getAiraInventoryApartments(): InventoryApartment[] {
   return source.units.map((unit) => ({
@@ -39,7 +41,7 @@ export function getAiraInventoryApartments(): InventoryApartment[] {
     parkingSpaces: unit.parkingSpaces,
     plinthAreaSqft: unit.plinthAreaSqft,
     specificationGroup: unit.planVariantId,
-    roomDimensions: unit.roomDimensions ?? "",
+    roomDimensions: unit.roomDimensions ?? getAiraRoomDimensions(unit.planVariantId),
     floorPlanId: getAiraFloorPlan(unit.planVariantId)?.id ?? "",
     floorPlanImage: getAiraFloorPlan(unit.planVariantId)?.image ?? "",
     floorPlanPreviewImage: getAiraFloorPlan(unit.planVariantId)?.previewImage ?? "",

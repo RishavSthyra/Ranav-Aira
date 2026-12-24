@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import AppShell from "@/components/AppShell";
+import { PROJECT_OVERVIEW_BACKGROUND_SRC } from "@/lib/project-overview-background";
 import {
   DEFAULT_DESCRIPTION,
   SITE_ICON_URL,
@@ -40,6 +41,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full font-sans">
       <body className="custom-scrollbar w-full bg-zinc-50 text-zinc-900 antialiased dark:bg-black dark:text-white">
+        <link rel="preload" as="image" href={PROJECT_OVERVIEW_BACKGROUND_SRC} fetchPriority="low" />
         <AppShell>{children}</AppShell>
       </body>
     </html>

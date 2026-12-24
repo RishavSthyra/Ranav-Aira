@@ -1,10 +1,9 @@
-import brochure from "../data/brochure-pages.json";
+import brochure from "../public/brochures/aira-midnight-v1-lounge/manifest.json";
 
 export const BROCHURE_PAGE_WIDTH = brochure.pages[0].width;
 export const BROCHURE_PAGE_HEIGHT = brochure.pages[0].height;
 export const BROCHURE_PAGE_ASPECT_RATIO = BROCHURE_PAGE_WIDTH / BROCHURE_PAGE_HEIGHT;
-export const PROJECT_OVERVIEW_BACKGROUND_SRC = "/brochure 2 (1).avif";
-export const BROCHURE_FLOOR_PLAN_START_PAGE = 31;
+export const BROCHURE_FLOOR_PLAN_START_PAGE = 28;
 
 export type BrochurePage = {
   id: string;
@@ -17,21 +16,36 @@ export type BrochurePage = {
   isClosingPage?: boolean;
 };
 
-// Keep descriptive filenames; version the URL when the manifest is regenerated.
+// Preserve the complete AIRA portrait pages, including both standalone covers.
 export const BROCHURE_PAGES: BrochurePage[] = brochure.pages.map((page, index) => ({
   id: `brochure-page-${index + 1}`,
-  src: `/${encodeURIComponent(brochure.folder)}/${encodeURIComponent(page.file)}?v=${page.revision}`,
-  alt: page.file.replace(/^\d+ - /, "").replace(/\.avif$/i, ""),
+  src: `${page.src}?v=${page.sha256.slice(0, 16)}`,
+  alt: `AIRA by Ranav brochure - ${index === 0 ? "front cover" : index === brochure.pages.length - 1 ? "back cover" : `page ${index + 1}`}`,
   label: `Page ${index + 1}`,
   width: page.width,
   height: page.height,
-  imageFit: "cover",
+  imageFit: "contain",
   isClosingPage: index === brochure.pages.length - 1,
 }));
 
 export const BROCHURE_FIRST_PAGE_SRC = BROCHURE_PAGES[0]?.src ?? "";
 export const BROCHURE_LAST_PAGE_SRC = BROCHURE_PAGES.at(-1)?.src ?? "";
-export const BROCHURE_PRIORITY_PAGE_SRCS = BROCHURE_PAGES.slice(0, 2).map(page => page.src);
+export const BROCHURE_PRIORITY_PAGE_SRCS = BROCHURE_PAGES.slice(0, 3).map(page => page.src);
+
+/** Zero-based page indexes: [cover], [2, 3], ... [38, 39], [back cover]. */
+export function getBrochureSpread(currentIndex: number, singlePage = false) {
+  const last = BROCHURE_PAGES.length - 1;
+  const index = Math.max(0, Math.min(last, Math.trunc(currentIndex)));
+  if (singlePage || index === 0 || index === last) return [index];
+  const left = index % 2 === 1 ? index : index - 1;
+  return [left, left + 1];
+}
+
+export function getBrochurePageSize(availableWidth: number, availableHeight: number, singlePage = false) {
+  const columns = singlePage ? 1 : 2;
+  const height = Math.max(1, Math.min(availableHeight, availableWidth / columns / BROCHURE_PAGE_ASPECT_RATIO));
+  return { width: height * BROCHURE_PAGE_ASPECT_RATIO, height };
+}
 
 export function getBrochurePageWindow(
   currentIndex: number,

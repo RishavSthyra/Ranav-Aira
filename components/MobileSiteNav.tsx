@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
-import { ArrowUpRight, Download, Menu, Phone, Send, X } from "lucide-react";
+import { ArrowUpRight, BookOpen, Menu, Phone, Send, X } from "lucide-react";
 import { isSiteNavItemActive, siteNavItems } from "@/lib/site-navigation";
 import { COMPACT_LAYOUT_QUERY } from "@/lib/responsive-layout";
 import { TRIFECTA_LEAD_OPEN_EVENT } from "@/lib/trifecta-remote-control";
@@ -114,7 +114,7 @@ export default function MobileSiteNav() {
           </div>
           <div className={styles.utilities}>
             <a href="tel:+91-8088004411" data-menu-utility><Phone size={16} aria-hidden="true" />Call</a>
-            <a href="/TULA-Whispers-of-Trees-Brochure.pdf" data-menu-utility><Download size={16} aria-hidden="true" />Brochure</a>
+            <Link href="/project-overview" data-menu-utility onClick={() => setOpen(false)}><BookOpen size={16} aria-hidden="true" />Brochure</Link>
             <button type="button" data-menu-utility onClick={() => {
               afterCloseRef.current = () => window.dispatchEvent(new Event(TRIFECTA_LEAD_OPEN_EVENT));
               setOpen(false);

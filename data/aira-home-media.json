@@ -1,0 +1,28 @@
+{
+  "source": "Aira Home Page.mp4",
+  "sourceBytes": 68589095,
+  "sourceSha256": "cc0a6813de8ec9cca4a531219a715aed1f2670fc73a8632c8a9b867fb95fbb21",
+  "video": "/aira-home/hero-hevc.mp4",
+  "poster": "/aira-home/hero-preview.avif",
+  "videoBytes": 890278,
+  "posterBytes": 378771,
+  "encoder": "hevc_qsv",
+  "preset": "veryslow",
+  "icq": 34,
+  "profile": "Main 10",
+  "tag": "hvc1",
+  "width": 3840,
+  "height": 2160,
+  "frameRate": "60/1",
+  "frames": 240,
+  "duration": 4,
+  "audio": false,
+  "fastStart": true,
+  "preview": {
+    "encoder": "libsvtav1",
+    "preset": 4,
+    "crf": 14,
+    "frame": 0,
+    "pixelFormat": "yuv420p10le"
+  }
+}

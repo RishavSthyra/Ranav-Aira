@@ -7,7 +7,8 @@ import { getAiraMasterPlanConfig } from "./aira-masterplan-config";
 import { readGlbNodeAnchors } from "./glb-node-anchors";
 import { getOrbitPreviewMasterPlanConfig } from "./master-plan-orbit-preview";
 import { AIRA_MASTER_PLAN_HOTSPOT_ALLOWLIST, getNearestMasterPlanHotspot } from "./master-plan-hotspots";
-import { AIRA_MASTERPLAN_VIDEO_KEY } from "./aira-masterplan-media";
+import { AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY, AIRA_MASTERPLAN_VIDEO_KEY, AIRA_MASTERPLAN_VIDEO_PATH } from "./aira-masterplan-media";
+import { filterSignableAssetKeys } from "./master-plan-asset-keys";
 
 const modelBytes = readFileSync(`public/${calibration.modelAssetKey.replace(/^local:/, "")}`);
 const anchors = readGlbNodeAnchors(modelBytes, calibration.dummyAnchors.map(anchor => anchor.name));
@@ -61,11 +62,18 @@ test("360 interpolated cameras loop continuously with finite, normalized transfo
   });
 });
 
-test("AIRA model and cameras retain the CDN video/cache timeline without changing other routes", () => {
+test("AIRA model and cameras retain the cloud replacement/cache timeline without changing other routes", () => {
   assert.equal(config.towerAModelKey, calibration.modelAssetKey);
   assert.equal(config.towerAModelKey, "local:models/Aira-60-Units-and-Dummies4.glb");
   assert.equal(config.towerBModelKey, calibration.modelAssetKey);
   assert.equal(config.scrubVideoKey, AIRA_MASTERPLAN_VIDEO_KEY);
+  assert.equal(config.interactionVideoKey, AIRA_MASTERPLAN_VIDEO_KEY);
+  assert.equal(config.fallbackImageKey, AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY);
+  assert.equal(config.fallbackImageKey, "local:first-frame.avif");
+  assert.equal(config.scrubVideoKey, AIRA_MASTERPLAN_VIDEO_PATH);
+  assert.match(config.scrubVideoKey, /^https:\/\/cdn\.sthyra\.com\/RANAV\/AIRA\/Videos\/AIRA_360_4K_30fps_scrub_gop3_45mbps_v2\.mp4\?v=/);
+  assert.deepEqual(filterSignableAssetKeys([config.scrubVideoKey, config.fallbackImageKey]), [],
+    "The public CDN video and matching local preview must never be signed as private keys");
   assert.equal(config.fps, 30);
   assert.equal(config.totalFrames, 360);
   assert.equal(config.debugModel, false);

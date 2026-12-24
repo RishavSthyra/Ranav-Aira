@@ -29,7 +29,7 @@ const BrochureImagePage = forwardRef<HTMLDivElement, BrochureImagePageProps>(
       pageLabel,
       priority = false,
       mode = "flipbook",
-      imageFit = "cover",
+      imageFit = "contain",
       width = BROCHURE_PAGE_WIDTH,
       height = BROCHURE_PAGE_HEIGHT,
     },
@@ -69,7 +69,7 @@ const BrochureImagePage = forwardRef<HTMLDivElement, BrochureImagePageProps>(
               src={src}
               alt={alt}
               fill
-              priority={priority}
+              preload={priority}
               unoptimized
               sizes={
                 isStacked

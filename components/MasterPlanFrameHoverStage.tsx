@@ -68,6 +68,7 @@ import {
 import { correctMasterPlanMeshName, getAiraMasterPlanMeshIdentity } from "@/lib/master-plan-mesh-identity";
 import { applyMasterPlanCameraProjection } from "@/lib/master-plan-camera-projection";
 import { getExpandedMasterPlanHighlightMatrix } from "@/lib/master-plan-highlight-transform";
+import { createMasterPlanHighlightFillMaterial, createMasterPlanOcclusionMaterial, getAiraMasterPlanCanvasDpr } from "@/lib/master-plan-highlight-rendering";
 import { pickMasterPlanApartment, resolveAiraModelApartmentIds, type MasterPlanPickingMode } from "@/lib/master-plan-picking";
 import trackingData from "@/data/trifecta_unreal_tracking_data.json";
 import precomputedSceneData from "@/data/precomputedSceneData.json";
@@ -334,15 +335,8 @@ const HIGHLIGHT_EDGE_GEOMETRY_CACHE = new WeakMap<
   Mesh["geometry"],
   EdgesGeometry
 >();
-const INVISIBLE_PROXY_MATERIAL = new MeshBasicMaterial({
-  colorWrite: false,
-  depthTest: true,
-  depthWrite: true,
-  opacity: 0,
-  side: DoubleSide,
-  toneMapped: false,
-  transparent: true,
-});
+const INVISIBLE_PROXY_MATERIAL = createMasterPlanOcclusionMaterial();
+const AIRA_OCCLUSION_MATERIAL = createMasterPlanOcclusionMaterial(true);
 const DEBUG_PROXY_MATERIAL = new MeshBasicMaterial({
   color: "#ff39d4",
   colorWrite: true,
@@ -374,16 +368,17 @@ function getHighlightEdgesGeometry(geometry: Mesh["geometry"]) {
 function getProxyMaterials(
   material: Material | Material[],
   showDebugMaterial: boolean,
+  visibleSurfaceOnly = false,
 ) {
   const sharedMaterial = showDebugMaterial
     ? DEBUG_PROXY_MATERIAL
-    : INVISIBLE_PROXY_MATERIAL;
+    : visibleSurfaceOnly ? AIRA_OCCLUSION_MATERIAL : INVISIBLE_PROXY_MATERIAL;
 
   if (!Array.isArray(material)) {
     return sharedMaterial;
   }
 
-  const cacheKey = `${showDebugMaterial ? "debug" : "hidden"}:${material.length}`;
+  const cacheKey = `${showDebugMaterial ? "debug" : visibleSurfaceOnly ? "depth-only" : "hidden"}:${material.length}`;
   const cachedMaterials = PROXY_MATERIAL_ARRAY_CACHE.get(cacheKey);
 
   if (cachedMaterials) {
@@ -398,26 +393,15 @@ function getProxyMaterials(
   return nextMaterials;
 }
 
-function getHighlightFillMaterial(color: string, opacity: number) {
-  const key = `${color}:${opacity}`;
+function getHighlightFillMaterial(color: string, opacity: number, visibleSurfaceOnly = false) {
+  const key = `${color}:${opacity}:${visibleSurfaceOnly}`;
   const cachedMaterial = HIGHLIGHT_FILL_MATERIAL_CACHE.get(key);
 
   if (cachedMaterial) {
     return cachedMaterial;
   }
 
-  const material = new MeshBasicMaterial({
-    color,
-    depthTest: true,
-    depthWrite: false,
-    opacity,
-    polygonOffset: true,
-    polygonOffsetFactor: -1,
-    polygonOffsetUnits: -1,
-    side: DoubleSide,
-    toneMapped: false,
-    transparent: true,
-  });
+  const material = createMasterPlanHighlightFillMaterial(color, opacity, visibleSurfaceOnly);
 
   HIGHLIGHT_FILL_MATERIAL_CACHE.set(key, material);
   return material;
@@ -2040,6 +2024,7 @@ function prepareTowerScene(
   forcedTowerCode: TowerCode = "A",
   enableBoundsTree = true,
   rawSceneMode = false,
+  visibleSurfaceOnly = false,
 ) {
   const trackingScene = cloneSkeleton(sourceScene) as Group;
   const scene = cloneSkeleton(interactionSceneSource) as Group;
@@ -2078,6 +2063,7 @@ function prepareTowerScene(
     object.material = getProxyMaterials(
       object.material,
       shouldShowDebugMaterial,
+      visibleSurfaceOnly,
     );
 
     if (towerCode) {
@@ -2181,6 +2167,7 @@ function getPreparedTowerScene(
   forcedTowerCode: TowerCode = "A",
   enableBoundsTree = true,
   rawSceneMode = false,
+  visibleSurfaceOnly = false,
 ) {
   const cacheKey = [
     sourceScene.uuid,
@@ -2189,6 +2176,7 @@ function getPreparedTowerScene(
     showDebugModel ? "debug" : "standard",
     enableBoundsTree ? "bvh" : "fallback",
     rawSceneMode ? "raw" : "normalized",
+    visibleSurfaceOnly ? "visible-surface" : "legacy-highlight",
   ].join(":");
   const cachedPreparedTower = PREPARED_TOWER_CACHE.get(cacheKey);
 
@@ -2203,6 +2191,7 @@ function getPreparedTowerScene(
     forcedTowerCode,
     enableBoundsTree,
     rawSceneMode,
+    visibleSurfaceOnly,
   );
 
   PREPARED_TOWER_CACHE.set(cacheKey, preparedTower);
@@ -2261,6 +2250,7 @@ const HighlightOverlay = memo(function HighlightOverlay({
   selectedApartmentId,
   simplifyFilteredVisuals,
   touchHighlightProfile,
+  visibleSurfaceOnly = false,
 }: {
   filteredApartmentIds: Set<string>;
   getApartmentStatus: (
@@ -2272,6 +2262,7 @@ const HighlightOverlay = memo(function HighlightOverlay({
   selectedApartmentId: string | null;
   simplifyFilteredVisuals: boolean;
   touchHighlightProfile: TouchHighlightProfile;
+  visibleSurfaceOnly?: boolean;
 }) {
   const isTabletHighlightProfile = touchHighlightProfile === "tablet";
   const isMobileHighlightProfile = touchHighlightProfile === "mobile";
@@ -2422,6 +2413,7 @@ const HighlightOverlay = memo(function HighlightOverlay({
               material={getHighlightFillMaterial(
                 meshData.palette.fill,
                 meshData.palette.fillOpacity,
+                visibleSurfaceOnly,
               )}
               matrix={meshData.meshData.matrix}
               matrixAutoUpdate={false}
@@ -2461,6 +2453,7 @@ const HighlightOverlay = memo(function HighlightOverlay({
               material={getHighlightFillMaterial(
                 meshData.palette.fill,
                 meshData.palette.fillOpacity,
+                visibleSurfaceOnly,
               )}
               matrix={meshData.meshData.matrix}
               matrixAutoUpdate={false}
@@ -2491,6 +2484,7 @@ const HighlightOverlay = memo(function HighlightOverlay({
               material={getHighlightFillMaterial(
                 meshData.palette.fill,
                 meshData.palette.fillOpacity,
+                visibleSurfaceOnly,
               )}
               matrix={meshData.meshData.matrix}
               matrixAutoUpdate={false}
@@ -2724,6 +2718,7 @@ const TowerScene = memo(function TowerScene({
 }) {
   const { camera, gl, invalidate, raycaster } = useThree();
   const isThreeDsMaxTrial = masterPlanConfig?.renderer === "3ds-max-vantage";
+  const visibleSurfaceOnly = masterPlanConfig?.inventorySource === "aira";
   const pickingMode = masterPlanConfig?.apartmentPickingMode ?? "hotspot-allowlist";
   const hotspotAllowlist = masterPlanConfig?.hotspotAllowlist;
   const snapFrames = useMemo(
@@ -2760,6 +2755,7 @@ const TowerScene = memo(function TowerScene({
         "A",
         enableBoundsTree,
         !useVisibleTrialModel && isThreeDsMaxTrial,
+        visibleSurfaceOnly,
       ),
     [
       enableBoundsTree,
@@ -2768,6 +2764,7 @@ const TowerScene = memo(function TowerScene({
       towerAGltf.scene,
       towerAInteractionGltf.scene,
       useVisibleTrialModel,
+      visibleSurfaceOnly,
     ],
   );
   const preparedTowerB = useMemo(
@@ -2779,6 +2776,7 @@ const TowerScene = memo(function TowerScene({
         "B",
         enableBoundsTree,
         !useVisibleTrialModel && isThreeDsMaxTrial,
+        visibleSurfaceOnly,
       ),
     [
       enableBoundsTree,
@@ -2787,6 +2785,7 @@ const TowerScene = memo(function TowerScene({
       towerBGltf.scene,
       towerBInteractionGltf.scene,
       useVisibleTrialModel,
+      visibleSurfaceOnly,
     ],
   );
   const preparedTrialModel = preparedTowerA;
@@ -3530,6 +3529,7 @@ const TowerScene = memo(function TowerScene({
                   selectedApartmentId={towerASelectedApartmentId}
                   simplifyFilteredVisuals={simplifyFilteredVisuals}
                   touchHighlightProfile={touchHighlightProfile}
+                  visibleSurfaceOnly={visibleSurfaceOnly}
                 />
               ) : null}
             </group>
@@ -3557,6 +3557,7 @@ const TowerScene = memo(function TowerScene({
                   selectedApartmentId={towerBSelectedApartmentId}
                   simplifyFilteredVisuals={simplifyFilteredVisuals}
                   touchHighlightProfile={touchHighlightProfile}
+                  visibleSurfaceOnly={visibleSurfaceOnly}
                 />
               ) : null}
             </group>
@@ -3583,6 +3584,7 @@ const TowerScene = memo(function TowerScene({
                 selectedApartmentId={fallbackSelectedApartmentId}
                 simplifyFilteredVisuals={simplifyFilteredVisuals}
                 touchHighlightProfile={touchHighlightProfile}
+                visibleSurfaceOnly={visibleSurfaceOnly}
               />
             ) : null}
           </group>
@@ -3640,6 +3642,7 @@ export default function MasterPlanFrameHoverStage({
   config,
 }: MasterPlanFrameHoverStageProps) {
   const isThreeDsMaxTrial = config?.renderer === "3ds-max-vantage";
+  const isAiraMasterPlan = config?.inventorySource === "aira";
   const scrubEnabled = dragEnabled;
   const snapFrames = useMemo(
     () => normalizeSnapFrames(config?.hotspotFrames),
@@ -5223,6 +5226,13 @@ export default function MasterPlanFrameHoverStage({
   const showVideo = isVideoReady;
   const showFallbackBackdrop = !isVideoReady;
   const canvasDpr: [number, number] = useMemo(() => {
+    if (isAiraMasterPlan) {
+      return getAiraMasterPlanCanvasDpr({
+        tier: performanceProfile.tier,
+        touchProfile: touchHighlightProfile,
+        isMoving: isDragging || isSettling,
+      });
+    }
     const baseRange = getCanvasDprRange(performanceProfile.tier, {
       isDragging: isThreeDsMaxTrial ? false : isDragging,
       isSafariLike: performanceProfile.isSafariLike,
@@ -5240,6 +5250,7 @@ export default function MasterPlanFrameHoverStage({
 
     return baseRange;
   }, [
+    isAiraMasterPlan,
     isDragging,
     isThreeDsMaxTrial,
     isSettling,
@@ -5986,7 +5997,7 @@ export default function MasterPlanFrameHoverStage({
                   performance={performanceProfile.canvasPerformance}
                   gl={{
                     alpha: true,
-                    antialias: false,
+                    antialias: isAiraMasterPlan,
                     depth: true,
                     powerPreference: "high-performance",
                     stencil: false,

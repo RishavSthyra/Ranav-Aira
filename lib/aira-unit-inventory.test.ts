@@ -7,6 +7,7 @@ import calibration from "../data/aira-masterplan-calibration.json";
 import { GET } from "../app/api/aira/inventory/route";
 import { getAiraInventoryApartments } from "./aira-unit-inventory";
 import { getAiraFloorPlan } from "./aira-floor-plans";
+import { getAiraRoomDimensions } from "./aira-room-dimensions";
 import { getInventoryApiPath, getInventoryFilterOptions, matchesInventoryStatus } from "./inventory-filter-options";
 import { refreshInventoryPlanAssets } from "./inventory-plan-refresh";
 import { AIRA_MASTER_PLAN_HOTSPOT_ALLOWLIST, isApartmentIdAllowedAtHotspot, isInventoryApartmentAllowedAtHotspot, MASTER_PLAN_HOTSPOT_KEYS } from "./master-plan-hotspots";
@@ -82,11 +83,13 @@ test("all 60 availability values use the user's confirmation without rewriting w
   assert(source.units.every(unit => unit.availability === null), "The workbook did not supply availability; keep that original evidence intact");
 });
 
-test("AIRA uses only its supplied plans without inventing prices or room dimensions", () => {
+test("AIRA uses its supplied plans and CAD dimensions without inventing prices or rewriting workbook evidence", () => {
   apartments.forEach(unit => {
     assert.equal(unit.priceLakhs, null);
     assert.equal(unit.status, "Available");
-    assert.equal(unit.roomDimensions, "");
+    assert.equal(source.units.find(original => original.unitNumber === unit.flatNumber)?.roomDimensions, null);
+    assert.equal(unit.roomDimensions, getAiraRoomDimensions(unit.specificationGroup!));
+    assert(unit.roomDimensions.split(" | ").length >= 12);
     const plan = getAiraFloorPlan(unit.specificationGroup!);
     assert(plan);
     assert.equal(unit.floorPlanId, plan.id);
