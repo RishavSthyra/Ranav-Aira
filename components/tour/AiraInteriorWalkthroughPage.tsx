@@ -19,6 +19,7 @@ export default function AiraInteriorWalkthroughPage({ unitNumber, balconyCamera 
       <link rel="preload" as="image" href={preview} crossOrigin="anonymous" fetchPriority="high" />
       <Suspense fallback={<div className="h-full w-full bg-[#111912]" />}>
         <InteriorPanoWalkthrough key={`aira-${unitNumber}`} config={tour.config}
+          verifiedNodeIds={[...tour.config.furnishedNodes, ...(tour.config.balconyNodes ?? [])].map(node => node.id)}
           initialNodeId={selected?.id}
           className="h-full w-full rounded-none border-0" forceFurnished
           minimap={tour.minimap} furnishedMinimap={tour.minimap}

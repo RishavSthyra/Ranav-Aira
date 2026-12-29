@@ -26,7 +26,7 @@ import {
   usePathname,
   useSearchParams,
 } from "next/navigation";
-import { type PointerEvent as ReactPointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { type PointerEvent as ReactPointerEvent, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import pLimit from "p-limit";
 import {
   ArrowDown,
@@ -64,6 +64,7 @@ import { FURNISHED_NAVIGATION_MAX_ANGLE, getConnectedNavigationCandidates, getNa
 import { getInteriorNavigationYawOverrides } from "@/lib/legacy-interior-navigation";
 import { getDoorwayArrivalView, getDoorwayForwardLink, getDoorwayTurnYaw, type InteriorDoorwayNavigation } from "@/lib/interior-doorway-navigation";
 import { getInteriorMinimapLayout, toDisplayedMinimapPosition, toSourceMinimapPosition } from "@/lib/interior-minimap-layout";
+import { createIdlePanoWarmup, createInteriorViewStore, getInteriorModeNodes, getVerifiedInteriorNodeIds, type InteriorViewStore } from "@/lib/interior-pano-performance";
 import type {
   ExteriorPanoNodeSource,
   ExteriorTourGraph,
@@ -86,8 +87,9 @@ import {
 const DEFAULT_ZOOM = 10;
 const MIN_PITCH = -Math.PI / 2 + 0.08;
 const MAX_PITCH = Math.PI / 2 - 0.08;
-const INTERIOR_SPHERE_RESOLUTION = 128;
-const INTERIOR_SLOW_SPHERE_RESOLUTION = 64;
+// PSV creates a material group per sphere cell. Its standard 64 resolution
+// keeps 16x8 full-resolution tiles but uses 2048 groups instead of 8192 at 128.
+const INTERIOR_SPHERE_RESOLUTION = 64;
 const INTERIOR_MIN_FOV = 36;
 const INTERIOR_MAX_FOV = 74;
 const TRACKPAD_PANO_YAW_RADIANS_PER_PIXEL = 0.0032;
@@ -147,6 +149,8 @@ const INTERIOR_PANO_VIEW_OVERRIDES = {
 } satisfies Record<string, InteriorPanoViewOverride>;
 
 type InteriorPanoWalkthroughProps = {
+  /** Explicit IDs from an already verified upload manifest (AIRA). */
+  verifiedNodeIds?: readonly string[];
   initialNodeId?: string;
   className?: string;
   config?: InteriorDeveloperConfig;
@@ -847,6 +851,60 @@ function ArrowButton({
   );
 }
 
+function InteriorNavigationControls({
+  viewStore, graph, activeNode, currentNodeId, doorwayNavigation, nodeLabels,
+  panoOnly, blockedNavigationPairKeys, additionalNavigationPairs, navigationYawOverrides,
+  maxDirectionAngle, isTransitioning, isTurningView, onNavigate,
+}: {
+  viewStore: InteriorViewStore;
+  graph: ExteriorTourGraph;
+  activeNode?: ExteriorTourNode;
+  currentNodeId: string;
+  doorwayNavigation?: InteriorDoorwayNavigation;
+  nodeLabels?: Record<string, string>;
+  panoOnly: boolean;
+  blockedNavigationPairKeys: ReadonlySet<string>;
+  additionalNavigationPairs: ReadonlyArray<readonly [string, string]>;
+  navigationYawOverrides: ReadonlyArray<readonly [string, string, number]>;
+  maxDirectionAngle: number;
+  isTransitioning: boolean;
+  isTurningView: boolean;
+  onNavigate: (direction: NavigationDirection) => Promise<void>;
+}) {
+  const position = useSyncExternalStore(viewStore.subscribe, viewStore.getSnapshot, viewStore.getServerSnapshot);
+  const navigationTargets = useMemo(() => getViewRelativeNavigationTargets(
+    graph, doorwayNavigation ? undefined : activeNode, position.yaw, panoOnly,
+    blockedNavigationPairKeys, additionalNavigationPairs, navigationYawOverrides, maxDirectionAngle,
+  ), [activeNode, additionalNavigationPairs, blockedNavigationPairKeys, doorwayNavigation, graph,
+    maxDirectionAngle, navigationYawOverrides, panoOnly, position.yaw]);
+  const doorwayForwardLink = doorwayNavigation
+    ? getDoorwayForwardLink(doorwayNavigation, currentNodeId, position) : null;
+  const forwardTargetId = doorwayNavigation ? doorwayForwardLink?.toId : navigationTargets.forward.node?.id;
+  const forwardRoomLabel = forwardTargetId ? nodeLabels?.[forwardTargetId] : undefined;
+  return (
+    <div className="interior-navigation-controls pointer-events-auto absolute z-20">
+      <div className="interior-direction-rail flex flex-row items-center gap-1.5 rounded-full p-1.5 sm:gap-2 sm:p-2">
+        <ArrowButton icon={ArrowUp}
+          label={doorwayNavigation ? forwardRoomLabel ? `Move forward to ${forwardRoomLabel}` : "Face an opening to move forward" : "Move forward"}
+          targetNodeId={forwardTargetId} onClick={() => void onNavigate("forward")}
+          disabled={!forwardTargetId || isTransitioning || isTurningView} />
+        <ArrowButton icon={ArrowLeft} label={doorwayNavigation ? "Turn left" : "Move left"}
+          targetNodeId={doorwayNavigation ? undefined : navigationTargets.left.node?.id}
+          onClick={() => void onNavigate("left")}
+          disabled={isTransitioning || isTurningView || (!doorwayNavigation && !navigationTargets.left.node)} />
+        <ArrowButton icon={ArrowRight} label={doorwayNavigation ? "Turn right" : "Move right"}
+          targetNodeId={doorwayNavigation ? undefined : navigationTargets.right.node?.id}
+          onClick={() => void onNavigate("right")}
+          disabled={isTransitioning || isTurningView || (!doorwayNavigation && !navigationTargets.right.node)} />
+        <ArrowButton icon={ArrowDown} label={doorwayNavigation ? "Turn around" : "Move back"}
+          targetNodeId={doorwayNavigation ? undefined : navigationTargets.backward.node?.id}
+          onClick={() => void onNavigate("backward")}
+          disabled={isTransitioning || isTurningView || (!doorwayNavigation && !navigationTargets.backward.node)} />
+      </div>
+    </div>
+  );
+}
+
 function InteriorFloorPlanMinimap({
   image,
   points,
@@ -1155,6 +1213,7 @@ function buildLinkPosition(
 }
 
 export default function InteriorPanoWalkthrough({
+  verifiedNodeIds,
   initialNodeId,
   className,
   config = INTERIOR_PANO_CONFIG,
@@ -1195,8 +1254,7 @@ export default function InteriorPanoWalkthrough({
   const [isDimensionsVisible, setIsDimensionsVisible] = useState(false);
   const [isTransitioning, setIsTransitioning] = useState(true);
   const [viewerError, setViewerError] = useState<string | null>(null);
-  const [viewYaw, setViewYaw] = useState(0);
-  const [viewPitch, setViewPitch] = useState(0);
+  const [viewStore] = useState(createInteriorViewStore);
   const [isTurningView, setIsTurningView] = useState(false);
   const turningViewRef = useRef(false);
   const [readyPanoramaVersion, setReadyPanoramaVersion] = useState(0);
@@ -1211,11 +1269,14 @@ export default function InteriorPanoWalkthrough({
     initialNodeId ?? (requestedBareShellMode ? config?.bareShellInitialNodeId : config?.furnishedInitialNodeId) ?? "",
   );
   const [availablePanoFolders, setAvailablePanoFolders] = useState<Record<string, string>>({});
-  const [availableNodeIds, setAvailableNodeIds] = useState<Set<string> | null>(null);
+  const [availableNodeIds, setAvailableNodeIds] = useState<Set<string> | null>(() =>
+    getVerifiedInteriorNodeIds(getInteriorModeNodes(config, requestedBareShellMode), verifiedNodeIds));
   const [preferredFrame, setPreferredFrame] = useState<string | null>(null);
   const [isSlowNetwork, setIsSlowNetwork] = useState(false);
   const [isMobileTouchViewport, setIsMobileTouchViewport] = useState(false);
   const viewerHostRef = useRef<HTMLDivElement | null>(null);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const viewerProfileRef = useRef({ moveSpeed: 2, moveInertia: 0.92, transitionSpeed: 650 });
   const bindingsRef = useRef<ViewerBindings | null>(null);
   const activeNodeIdRef = useRef(activeNodeId);
   const currentNodeIdRef = useRef("");
@@ -1243,10 +1304,8 @@ export default function InteriorPanoWalkthrough({
   });
 
   const allNodes = useMemo(
-    () => isBareShellMode
-      ? [...config.bareShellNodes, ...(config.bareShellBalconyNodes ?? [])]
-      : [...config.furnishedNodes, ...(config.balconyNodes ?? [])],
-    [config.balconyNodes, config.bareShellBalconyNodes, config.bareShellNodes, config.furnishedNodes, isBareShellMode],
+    () => getInteriorModeNodes(config, isBareShellMode),
+    [config, isBareShellMode],
   );
   const configuredBalconyNodeIds = useMemo(
     () => new Set([...(config.balconyNodes ?? []), ...(config.bareShellBalconyNodes ?? [])].map((node) => node.id)),
@@ -1299,34 +1358,6 @@ export default function InteriorPanoWalkthrough({
   const currentNodeId = explicitNodeId || preferredNodeId || fallbackNodeId;
   const activeNode = graph.byId[currentNodeId];
   const maxDirectionAngle = representativeFurnished && !isBareShellMode ? FURNISHED_NAVIGATION_MAX_ANGLE : 180;
-  const navigationTargets = useMemo(
-    () =>
-      getViewRelativeNavigationTargets(
-        graph,
-        activeNode,
-        viewYaw,
-        panoOnly,
-        blockedNavigationPairKeys,
-        additionalNavigationPairs,
-        navigationYawOverrides,
-        maxDirectionAngle,
-      ),
-    [
-      activeNode,
-      additionalNavigationPairs,
-      blockedNavigationPairKeys,
-      graph,
-      navigationYawOverrides,
-      panoOnly,
-      viewYaw,
-      maxDirectionAngle,
-    ],
-  );
-  const doorwayForwardLink = doorwayNavigation
-    ? getDoorwayForwardLink(doorwayNavigation, currentNodeId, { yaw: viewYaw, pitch: viewPitch })
-    : null;
-  const forwardTargetId = doorwayNavigation ? doorwayForwardLink?.toId : navigationTargets.forward.node?.id;
-  const forwardRoomLabel = forwardTargetId ? nodeLabels?.[forwardTargetId] : undefined;
   const menuRooms = useMemo<MenuRoomItem[]>(() => {
     if (panoOnly || !isMenuOpen) {
       return [];
@@ -1524,13 +1555,13 @@ export default function InteriorPanoWalkthrough({
     setActiveNodeId(preserveNodeOnModeToggle ? currentNodeId :
       (nextMode ? config.bareShellInitialNodeId : config.furnishedInitialNodeId) ?? "");
     setIsDimensionsVisible(false);
-    setViewYaw(0);
+    viewStore.update({ yaw: 0, pitch: 0 }, true);
     setIsMenuOpen(false);
     setIsTransitioning(true);
     setAvailablePanoFolders({});
-    setAvailableNodeIds(null);
+    setAvailableNodeIds(getVerifiedInteriorNodeIds(getInteriorModeNodes(config, nextMode), verifiedNodeIds));
     setIsBareShellMode(nextMode);
-  }, [config.bareShellInitialNodeId, config.furnishedInitialNodeId, isBareShellMode, preserveNodeOnModeToggle]);
+  }, [config, isBareShellMode, preserveNodeOnModeToggle, verifiedNodeIds, viewStore]);
 
   const handleModeToggle = useCallback(() => {
     if (forceBareShell || navigationInFlightRef.current || isTransitioning) return;
@@ -1885,6 +1916,10 @@ export default function InteriorPanoWalkthrough({
   }, []);
 
   useEffect(() => {
+    // AIRA's versioned upload manifests were verified in R2. Do not delay its
+    // first pano behind a metadata scan of every other room and balcony.
+    // resolvePano still checks real metadata for each panorama when selected.
+    if (getVerifiedInteriorNodeIds(allNodes, verifiedNodeIds)) return;
     let cancelled = false;
 
     const hydrateAvailableNodes = async () => {
@@ -1941,7 +1976,7 @@ export default function InteriorPanoWalkthrough({
     return () => {
       cancelled = true;
     };
-  }, [allNodes, configuredBalconyNodeIds, getAssetStoreForBaseUrl, isBareShellMode, isSlowNetwork, panoBases]);
+  }, [allNodes, configuredBalconyNodeIds, getAssetStoreForBaseUrl, isBareShellMode, isSlowNetwork, panoBases, verifiedNodeIds]);
 
   useEffect(() => {
     activeNodeIdRef.current = activeNodeId;
@@ -2050,14 +2085,28 @@ export default function InteriorPanoWalkthrough({
   }, []);
 
   useEffect(() => {
+    // Update motion options in place, rather than destroying/reloading WebGL
+    // whenever touch detection, orientation or connection information changes.
+    viewerProfileRef.current = { moveSpeed: interiorViewerMoveSpeed, moveInertia: interiorViewerMoveInertia,
+      transitionSpeed: interiorNodeTransitionSpeed };
+    bindingsRef.current?.viewer.setOptions({ moveSpeed: interiorViewerMoveSpeed, moveInertia: interiorViewerMoveInertia });
+  }, [interiorNodeTransitionSpeed, interiorViewerMoveInertia, interiorViewerMoveSpeed]);
+
+  useEffect(() => {
+    const unsubscribe = viewStore.subscribe(() => {
+      // Diagnostic attribute without a React render of the tour/minimaps.
+      if (sectionRef.current) sectionRef.current.dataset.interiorYaw = String(viewStore.getSnapshot().yaw);
+    });
+    return () => { unsubscribe(); viewStore.cancel(); };
+  }, [viewStore]);
+
+  useEffect(() => {
     const viewer = bindingsRef.current?.viewer;
     const node = graph.byId[currentNodeId];
-    if (!viewer || !node || isTransitioning || !readyPanoramaVersion) return;
-    let cancelled = false;
+    if (!viewer || !node || isTransitioning || isTurningView || !readyPanoramaVersion) return;
     const runId = ++warmupRunRef.current;
-    const shouldContinue = () => !cancelled && warmupRunRef.current === runId && bindingsRef.current?.viewer === viewer;
 
-    const warmNeighbors = async () => {
+    const warmNeighbors = async (shouldContinue: () => boolean) => {
       const position = viewer.getPosition();
       const targets = getViewRelativeNavigationTargets(graph, node, position.yaw, panoOnly,
         blockedNavigationPairKeys, additionalNavigationPairs, navigationYawOverrides, maxDirectionAngle);
@@ -2067,7 +2116,7 @@ export default function InteriorPanoWalkthrough({
         ? [guidedForward?.toId, ...doorwayNavigation.links.filter(link => link.fromId === node.id).map(link => link.toId)]
         : [targets.forward.node?.id, ...connected.map((neighbor) => neighbor.id)];
       const ids = [...new Set(prioritizedIds
-        .filter((id): id is string => Boolean(id)))].slice(0, isSlowNetwork ? 1 : 2);
+        .filter((id): id is string => Boolean(id)))].slice(0, isSlowNetwork || isMobileTouchViewport ? 1 : 2);
       for (const id of ids) {
         if (!shouldContinue()) return;
         try {
@@ -2081,7 +2130,7 @@ export default function InteriorPanoWalkthrough({
           const yaw = arrival?.yaw ?? (preserveViewDirection
             ? preserveViewYawBetweenNodes(node, target, position.yaw) : 0);
           const tiles = selectPriorityTiles(resolved.panoId, resolved.meta, resolved.baseUrl,
-            { yaw, pitch: arrival?.pitch ?? (preserveViewDirection ? position.pitch : 0), zoom: viewer.getZoomLevel() }, 4);
+            { yaw, pitch: arrival?.pitch ?? (preserveViewDirection ? position.pitch : 0), zoom: viewer.getZoomLevel() }, isMobileTouchViewport ? 2 : 4);
           const panorama = resolved.panorama;
           const tileLimit = pLimit(2);
           await Promise.allSettled(tiles.map((tile) => tileLimit(async () => {
@@ -2094,11 +2143,26 @@ export default function InteriorPanoWalkthrough({
         }
       }
     };
-    // Let the active panorama's visible tiles take priority over speculative work.
-    const timer = globalThis.setTimeout(() => { void warmNeighbors(); }, isSlowNetwork ? 700 : 350);
-    return () => { cancelled = true; globalThis.clearTimeout(timer); };
+    // Do not compete with dragging, foreground navigation or hidden tabs.
+    // A cancelled request may finish, but cannot enqueue more speculative work.
+    const warmup = createIdlePanoWarmup({
+      run: warmNeighbors,
+      canRun: () => !document.hidden && !navigationInFlightRef.current && !turningViewRef.current &&
+        warmupRunRef.current === runId && bindingsRef.current?.viewer === viewer,
+      schedule: callback => {
+        const timer = globalThis.setTimeout(callback, isSlowNetwork ? 1200 : 800);
+        return () => globalThis.clearTimeout(timer);
+      },
+    });
+    const unsubscribe = viewStore.subscribe(warmup.request);
+    document.addEventListener("visibilitychange", warmup.request);
+    warmup.request();
+    return () => {
+      unsubscribe(); warmup.cancel();
+      document.removeEventListener("visibilitychange", warmup.request);
+    };
   }, [additionalNavigationPairs, blockedNavigationPairKeys, currentNodeId, graph, isSlowNetwork,
-    isTransitioning, navigationYawOverrides, panoOnly, preserveViewDirection, readyPanoramaVersion, resolvePano, maxDirectionAngle, doorwayNavigation]);
+    isTransitioning, isTurningView, navigationYawOverrides, panoOnly, preserveViewDirection, readyPanoramaVersion, resolvePano, maxDirectionAngle, doorwayNavigation, isMobileTouchViewport, viewStore]);
 
   useEffect(() => {
     if (!viewerHostRef.current || !graph.nodes.length) {
@@ -2109,9 +2173,7 @@ export default function InteriorPanoWalkthrough({
     let initTimer: ReturnType<typeof globalThis.setTimeout> | null = null;
     let detachMarkerSelectListener: (() => void) | null = null;
     let detachViewerListeners: (() => void) | null = null;
-    let positionUpdateTimer: ReturnType<typeof globalThis.setTimeout> | null = null;
-    let latestYaw = 0;
-    let latestPitch = 0;
+    let ownedViewer: Viewer | undefined;
 
     const initializeViewer = async () => {
       const startNodeId = currentNodeIdRef.current;
@@ -2119,13 +2181,12 @@ export default function InteriorPanoWalkthrough({
 
       setViewerError(null);
       viewerHostRef.current.replaceChildren();
+      const profile = viewerProfileRef.current;
 
       const viewer = new Viewer({
         container: viewerHostRef.current,
         adapter: EquirectangularTilesAdapter.withConfig({
-          resolution: isSlowNetwork || isMobileTouchViewport
-            ? INTERIOR_SLOW_SPHERE_RESOLUTION
-            : INTERIOR_SPHERE_RESOLUTION,
+          resolution: INTERIOR_SPHERE_RESOLUTION,
           showErrorTile: false,
           baseBlur: true,
           antialias: true,
@@ -2138,8 +2199,8 @@ export default function InteriorPanoWalkthrough({
         defaultZoomLvl: DEFAULT_ZOOM,
         minFov: INTERIOR_MIN_FOV,
         maxFov: INTERIOR_MAX_FOV,
-        moveSpeed: interiorViewerMoveSpeed,
-        moveInertia: interiorViewerMoveInertia,
+        moveSpeed: profile.moveSpeed,
+        moveInertia: profile.moveInertia,
         rendererParameters: {
           antialias: true,
           powerPreference: "high-performance",
@@ -2165,7 +2226,7 @@ export default function InteriorPanoWalkthrough({
               // Avoid blending an unrestricted indoor camera across balcony glass.
               effect: isUnitBalconyNode(to.id) || isUnitBalconyNode(from?.id ?? "") ? "none" : "fade",
               showLoader: false,
-              speed: interiorNodeTransitionSpeed,
+              speed: viewerProfileRef.current.transitionSpeed,
               rotation: !isUnitBalconyNode(to.id) && !isUnitBalconyNode(from?.id ?? ""),
               ...(isUnitBalconyNode(to.id) ? { rotateTo: { yaw: 0, pitch: 0 } } : {}),
             }),
@@ -2173,10 +2234,12 @@ export default function InteriorPanoWalkthrough({
           }),
         ],
       });
+      ownedViewer = viewer;
 
       const virtualTour = viewer.getPlugin<VirtualTourPlugin>(VirtualTourPlugin);
       const detachBalconyLimits = installBalconyViewLimits(viewer);
       const handleNodeChanged = ({ node }: { node: VirtualTourNode }) => {
+        if (disposed) return;
         const pendingNodeView = pendingNodeViewRef.current;
         if (pendingNodeView) {
           viewer.rotate(pendingNodeView);
@@ -2185,37 +2248,23 @@ export default function InteriorPanoWalkthrough({
         syncNodeMarkers(viewer, node.id);
         activeNodeIdRef.current = node.id;
         currentNodeIdRef.current = node.id;
-        latestYaw = viewer.getPosition().yaw;
-        latestPitch = viewer.getPosition().pitch;
-        if (positionUpdateTimer !== null) {
-          globalThis.clearTimeout(positionUpdateTimer);
-          positionUpdateTimer = null;
-        }
+        viewStore.update(viewer.getPosition(), true);
         setActiveNodeId(node.id);
-        setViewYaw(latestYaw);
-        setViewPitch(latestPitch);
         navigationInFlightRef.current = false;
         setReadyPanoramaVersion((version) => version + 1);
         setViewerError(null);
         setIsTransitioning(false);
       };
       const handlePanoramaError = () => {
+        if (disposed) return;
         navigationInFlightRef.current = false;
         setViewerError("Panorama failed to load.");
         setIsTransitioning(false);
       };
       const handlePositionUpdated = (event: Event) => {
         const position = (event as Event & { position?: Position }).position;
-        if (!position) return;
-        latestYaw = position.yaw;
-        latestPitch = position.pitch;
-        // Rendering remains at the viewer's frame rate; only React controls are throttled.
-        if (positionUpdateTimer === null) {
-          positionUpdateTimer = globalThis.setTimeout(() => {
-            positionUpdateTimer = null;
-            if (!disposed) { setViewYaw(latestYaw); setViewPitch(latestPitch); }
-          }, 80);
-        }
+        if (!position || disposed) return;
+        viewStore.update(position);
       };
       const handleMarkerSelect = (event: Event) => {
         const targetNodeId = (
@@ -2268,25 +2317,20 @@ export default function InteriorPanoWalkthrough({
         globalThis.clearTimeout(initTimer);
       }
 
-      if (positionUpdateTimer !== null) globalThis.clearTimeout(positionUpdateTimer);
+      viewStore.cancel();
       detachViewerListeners?.();
-      const bindings = bindingsRef.current;
-      if (bindings) {
+      if (ownedViewer) {
         detachMarkerSelectListener?.();
-        bindings.viewer.destroy();
-        bindingsRef.current = null;
+        ownedViewer.destroy();
+        if (bindingsRef.current?.viewer === ownedViewer) bindingsRef.current = null;
       }
     };
   }, [
     buildTourNode,
     graph,
-    interiorNodeTransitionSpeed,
-    interiorViewerMoveInertia,
-    interiorViewerMoveSpeed,
-    isMobileTouchViewport,
-    isSlowNetwork,
     syncNodeMarkers,
     doorwayNavigation,
+    viewStore,
   ]);
 
   if (availableNodeIds === null) {
@@ -2319,8 +2363,9 @@ export default function InteriorPanoWalkthrough({
 
   return (
     <section
+      ref={sectionRef}
       data-interior-mode={isBareShellMode ? "bare-shell" : "furnished"}
-      data-interior-yaw={viewYaw}
+      data-interior-yaw={viewStore.getSnapshot().yaw}
       data-interior-node={currentNodeId}
       data-interior-ready={!isTransitioning}
       className={`interior-pano-walkthrough relative isolate h-full w-full overflow-hidden rounded-[2.25rem] border border-white/10 bg-black text-white  ${className ?? ""}`}
@@ -2664,38 +2709,12 @@ export default function InteriorPanoWalkthrough({
           {pointNavigationTitle ? <p className="mt-2 text-[9px] tracking-wide text-[#e1d7c3]">Representative interior · use the plan dots to explore</p> : null}
         </div>
       ) : null}
-      <div className="interior-navigation-controls pointer-events-auto absolute z-20">
-        <div className="interior-direction-rail flex flex-row items-center gap-1.5 rounded-full p-1.5 sm:gap-2 sm:p-2">
-          <ArrowButton
-            icon={ArrowUp}
-            label={doorwayNavigation ? forwardRoomLabel ? `Move forward to ${forwardRoomLabel}` : "Face an opening to move forward" : "Move forward"}
-            targetNodeId={forwardTargetId}
-            onClick={() => void navigateToDirection("forward")}
-            disabled={!forwardTargetId || isTransitioning || isTurningView}
-          />
-          <ArrowButton
-            icon={ArrowLeft}
-            label={doorwayNavigation ? "Turn left" : "Move left"}
-            targetNodeId={doorwayNavigation ? undefined : navigationTargets.left.node?.id}
-            onClick={() => void navigateToDirection("left")}
-            disabled={isTransitioning || isTurningView || (!doorwayNavigation && !navigationTargets.left.node)}
-          />
-          <ArrowButton
-            icon={ArrowRight}
-            label={doorwayNavigation ? "Turn right" : "Move right"}
-            targetNodeId={doorwayNavigation ? undefined : navigationTargets.right.node?.id}
-            onClick={() => void navigateToDirection("right")}
-            disabled={isTransitioning || isTurningView || (!doorwayNavigation && !navigationTargets.right.node)}
-          />
-          <ArrowButton
-            icon={ArrowDown}
-            label={doorwayNavigation ? "Turn around" : "Move back"}
-            targetNodeId={doorwayNavigation ? undefined : navigationTargets.backward.node?.id}
-            onClick={() => void navigateToDirection("backward")}
-            disabled={isTransitioning || isTurningView || (!doorwayNavigation && !navigationTargets.backward.node)}
-          />
-        </div>
-      </div>
+      <InteriorNavigationControls viewStore={viewStore} graph={graph} activeNode={activeNode}
+        currentNodeId={currentNodeId} doorwayNavigation={doorwayNavigation} nodeLabels={nodeLabels}
+        panoOnly={panoOnly} blockedNavigationPairKeys={blockedNavigationPairKeys}
+        additionalNavigationPairs={additionalNavigationPairs} navigationYawOverrides={navigationYawOverrides}
+        maxDirectionAngle={maxDirectionAngle} isTransitioning={isTransitioning}
+        isTurningView={isTurningView} onNavigate={navigateToDirection} />
 
       <style jsx global>{`
         @keyframes walkthroughMinimapPulse {
