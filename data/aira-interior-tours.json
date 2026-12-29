@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "assetRoot": "https://cdn.sthyra.com/RANAV/AIRA/Panos/Interior%20Panos%2012k",
+  "assetRoot": "https://cdn.sthyra.com/RANAV/AIRA/Panos/aira-interior-panos-v2",
   "representative": true,
   "renderUse": "User confirmed using the four supplied render folders despite similar frame-for-frame imagery. These are representative stack interiors, not floor-specific views.",
   "coordinateMapping": "Local render frame zero uses the last leading stationary coordinate before movement. Preserve original exported frame, ID, position and orientation. Only map frames with actual supplied images; unused export records are not reconstructed.",
@@ -8,9 +8,9 @@
   "pendingStacks": [],
   "pendingStackConfigs": [],
   "stacks": [
-    { "stack": "01", "sourceUnit": "101", "folder": "Ranav Aira unit 1  Panos", "imagePrefix": "render.", "count": 15, "coordinateStartFrame": 0 },
-    { "stack": "02", "sourceUnit": "102", "folder": "Ranav Aira unit-2 Panos", "imagePrefix": "Ranav Aira unit 2 interior Panos.", "count": 15, "coordinateStartFrame": 30 },
-    { "stack": "03", "sourceUnit": "103", "folder": "Ranav Aira unit-3 Panos", "imagePrefix": "Ranav Aira unit-3 Panos.", "count": 15, "coordinateStartFrame": 60 },
+    { "stack": "01", "sourceUnit": "101", "folder": "1", "imagePrefix": "AIRA UNIT 1 INTERIOR PANOS.", "count": 15, "coordinateStartFrame": 0 },
+    { "stack": "02", "sourceUnit": "102", "folder": "2", "imagePrefix": "AIRA INTERIOR UNIT 2  PANOS.", "count": 16, "coordinateStartFrame": 30 },
+    { "stack": "03", "sourceUnit": "103", "folder": "3", "imagePrefix": "AIRA INTERIOR UNIT 3 PANOS.", "count": 15, "coordinateStartFrame": 60 },
     { "stack": "04", "sourceUnit": "104", "folder": "4", "imagePrefix": "Ranav aira unit 4 panos.", "count": 17, "coordinateStartFrame": 44, "assetRoot": "https://cdn.sthyra.com/RANAV/AIRA/Panos/aira-interior-panos-v2" },
     { "stack": "05", "sourceUnit": "105", "folder": "5", "imagePrefix": "Ranav aira unit 5 panos.", "count": 17, "coordinateStartFrame": 15, "coordinateFrameOverrides": { "16": 15 }, "assetRoot": "https://cdn.sthyra.com/RANAV/AIRA/Panos/aira-interior-panos-v2" }
   ],

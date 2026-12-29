@@ -2,15 +2,17 @@
 
 ## Current delivery (29 December 2026)
 
-The new renders in `12k/4` and `12k/5` now contain 17 images each and are served
-CDN-only from `RANAV/AIRA/Panos/aira-interior-panos-v2/4` and `/5` for every
-04/05-stack flat. Their local tile folders are offline/upload copies, not runtime
-dependencies. Stacks 01-03 still use the existing CDN interior folders.
-All balcony media remains CDN-only. The coordinate exports are unchanged.
-See [aira-interior-v2.md](aira-interior-v2.md) for exact filenames and checks.
+All five stacks are CDN-only under `RANAV/AIRA/Panos/aira-interior-panos-v2`,
+in folders 1-5. Replacement stacks 01/02/03 contain 15/16/15 images at 8640 x
+4320; stacks 04/05 retain their 17 images each at 12288 x 6144. The website never
+uses the local upload copies or falls back to old indoor media. All balcony
+media remains CDN-only, and the original coordinate exports are unchanged.
+Type 02's extra alternate entrance uses its already supplied frame 45.
+See [aira-interior-v3.md](aira-interior-v3.md) and
+[aira-interior-v2.md](aira-interior-v2.md) for exact filenames and checks.
 
 The sections below describe the original four-set integration and audit;
-their old 04/05 folder/count/delivery details are superseded by the v2 note.
+their old folder/count/delivery details are superseded by the current notes.
 
 ## Original integration history
 

@@ -37,8 +37,9 @@ has not been pushed to GitHub.
 `data/aira-interior-tours.json` declares the public CDN `assetRoot`
 `https://cdn.sthyra.com/RANAV/AIRA/Panos/aira-interior-panos-v2` for 04 and 05.
 It is used in development and production, without a local or old-media fallback.
-Stacks 01-03 retain their existing CDN root, and all 189 balcony panos retain
-their separate CDN-only mapping. The v2 public prefix is allowed through both
+Stacks 01-03 now use their replacement 8640px sets in numbered folders 1, 2 and
+3 under the same v2 CDN root; see `aira-interior-v3.md`. All 189 balcony panos
+retain their separate CDN-only mapping. The v2 public prefix is allowed through both
 the signing helper and panorama asset store; it never needs the private Worker.
 
 All 17 unit-04 views and the initial 11 unit-05 views were reviewed on QA contact

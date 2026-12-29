@@ -22,8 +22,8 @@ async function checkPano(base: string) {
   assert(response.headers.get("content-type")?.includes("application/json"));
   const meta = await response.json();
   assert.deepEqual(meta, {
-    width: 12288, height: 6144, cols: 16, rows: 8, tileWidth: 768,
-    tileHeight: 768, preview: "preview.jpg", tileFormat: "jpg", tileUrl: "tiles/tile_{col}_{row}.jpg",
+    width: 8640, height: 4320, cols: 16, rows: 8, tileWidth: 540,
+    tileHeight: 540, preview: "preview.jpg", tileFormat: "jpg", tileUrl: "tiles/tile_{col}_{row}.jpg",
   }, base);
   metadata++;
   for (const file of [meta.preview, "tiles/tile_0_0.jpg", "tiles/tile_15_7.jpg"]) {
@@ -52,7 +52,7 @@ async function main() {
     assert(!html.includes('href="/Interior%20Panos%2012k/'), `Local pano preload for ${unit}`);
   }
   console.log(JSON.stringify({ metadata, previews, sampledTiles, cors: true, cloudRoutes: units,
-    note: "The original CDN-backed indoor stacks are checked here. Updated CDN unit 04/05 media and routes are checked by verify-aira-interior-v2-routes.ts; balconies retain their separate CDN configuration." }, null, 2));
+    note: "The replacement unit 01-03 media is checked here. All five numbered CDN sets and all 60 routes are checked by verify-aira-interior-v2-routes.ts; balconies retain their separate CDN configuration." }, null, 2));
 }
 
 void main().catch(error => { console.error(error); process.exitCode = 1; });

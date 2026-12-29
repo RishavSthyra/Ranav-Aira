@@ -16,8 +16,8 @@ import { AIRA_INTERIOR_PANO_BASE_PATH, getAiraInteriorPanoBasePath } from "./air
 import type { ExteriorPanoNodeSource, PanoMeta } from "./exterior-tour/types";
 
 const uploadedMeta: PanoMeta = {
-  width: 12288, height: 6144, cols: 16, rows: 8, tileWidth: 768,
-  tileHeight: 768, preview: "preview.jpg", tileFormat: "jpg", tileUrl: "tiles/tile_{col}_{row}.jpg",
+  width: 8640, height: 4320, cols: 16, rows: 8, tileWidth: 540,
+  tileHeight: 540, preview: "preview.jpg", tileFormat: "jpg", tileUrl: "tiles/tile_{col}_{row}.jpg",
 };
 
 const apartments = getAiraInventoryApartments();
@@ -52,7 +52,7 @@ test("every rendered pano matches its own folder and explicit non-stationary exp
     assert.equal(data.config.furnishedInitialNodeId, data.config.furnishedNodes[0].id);
     assert.equal(data.config.furnishedPanoBasePath, getAiraInteriorPanoBasePath(stack.folder, stack.assetRoot));
     assert.equal(decodeURIComponent(new URL(data.config.furnishedPanoBasePath).pathname),
-      stack.assetRoot ? `/RANAV/AIRA/Panos/aira-interior-panos-v2/${stack.folder}` : `/RANAV/AIRA/Panos/Interior Panos 12k/${stack.folder}`);
+      `/RANAV/AIRA/Panos/aira-interior-panos-v2/${stack.folder}`);
     data.config.furnishedNodes.forEach((node, index) => {
       const sourceFrame = (stack.coordinateFrameOverrides as Record<string, number> | undefined)?.[index] ?? stack.coordinateStartFrame + index;
       const original = coordinates.find(value => value.frame === sourceFrame)!;
@@ -67,7 +67,7 @@ test("every rendered pano matches its own folder and explicit non-stationary exp
     });
     assert(new Set(data.config.furnishedNodes.map(node => `${node.x},${node.y}`)).size > 10);
   }
-  assert.equal(count, 79);
+  assert.equal(count, 80);
 });
 
 test("first and typical minimaps use each flat's actual AIRA preview and independently registered POIs", () => {

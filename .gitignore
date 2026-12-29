@@ -34,6 +34,11 @@
 # Updated 12K unit 04/05 source renders and temporary local tiled delivery
 /12k/
 /public/aira-interior-panos-v2/
+# Updated unit 01-03 source renders and generated upload copies
+/AIRA INTERIOR UNIT 1 PANOS/
+/AIRA INTERIOR UNIT 2  PANOS/
+/AIRA INTERIOR UNIT 3  PANOS/
+/public/aira-interior-panos-v3/
 # Loose AIRA unit render batches, including the pending unit-5 renders
 /Ranav Aira unit-* Panos/
 /public/Ranav Aira unit-* Panos/

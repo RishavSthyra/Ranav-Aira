@@ -56,7 +56,7 @@ test("uploaded unit plans use the signed Cloudflare URL without a local image fa
 });
 
 test("public AIRA interior availability/previews bypass signing while unrelated private keys still sign", async (context) => {
-  const base = `${AIRA_INTERIOR_PANO_BASE_PATH}/Ranav%20Aira%20unit%201%20%20Panos/render.00000`;
+  const base = `${AIRA_INTERIOR_PANO_BASE_PATH}/1/AIRA%20UNIT%201%20INTERIOR%20PANOS.00000`;
   const publicAssets = ["meta.json", "preview.jpg", "tiles/tile_15_7.jpg"].map(file => `${base}/${file}`);
   const privateKey = "TULA/Images/interior-cloud-regression-private.avif";
   const signed = "https://assets.sthyra.com/private-regression?sig=test";
