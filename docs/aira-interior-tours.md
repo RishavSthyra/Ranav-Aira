@@ -1,5 +1,19 @@
 # AIRA stack interior tours
 
+## Current delivery (29 December 2026)
+
+The new renders in `12k/4` and `12k/5` now contain 17 images each and are served
+CDN-only from `RANAV/AIRA/Panos/aira-interior-panos-v2/4` and `/5` for every
+04/05-stack flat. Their local tile folders are offline/upload copies, not runtime
+dependencies. Stacks 01-03 still use the existing CDN interior folders.
+All balcony media remains CDN-only. The coordinate exports are unchanged.
+See [aira-interior-v2.md](aira-interior-v2.md) for exact filenames and checks.
+
+The sections below describe the original four-set integration and audit;
+their old 04/05 folder/count/delivery details are superseded by the v2 note.
+
+## Original integration history
+
 `/walkthrough?project=aira&unit=401` opens AIRA 401, not the legacy Tower A unit.
 Masterplan selection enables all 60 flats. Stacks 01-04 have the four supplied
 representative indoor sets; stack 05 opens its own available floor-specific

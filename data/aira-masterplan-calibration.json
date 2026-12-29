@@ -2,7 +2,7 @@
   "modelAssetKey": "local:models/Aira-60-Units-and-Dummies4.glb",
   "positionUnits": "millimeters",
   "rotationUnits": "degrees",
-  "horizontalFovDegrees": 57.222,
+  "horizontalFovDegrees": 75,
   "verticalTiltDegrees": 11,
   "cameraStops": [
     {

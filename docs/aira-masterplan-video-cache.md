@@ -1,15 +1,15 @@
 # AIRA masterplan video cache
 
 The `/master-plan` route uses the latest public Cloudflare replacement:
-`https://cdn.sthyra.com/RANAV/AIRA/Videos/AIRA_360_4K_30fps_scrub_gop3_45mbps_v2.mp4`.
+`https://cdn.sthyra.com/RANAV/AIRA/Videos/AIRA_360_4K_30fps_scrub_gop3_45mbps_v3.mp4`.
 It is 3840 x 2160, 30 fps, 360 frames and 12 seconds. The complete file is
-67,046,845 bytes (67.05 MB / 63.94 MiB).
+67,576,722 bytes (67.58 MB / 64.45 MiB).
 `lib/aira-masterplan-media.ts` owns its byte count, frame rate and content
-revision (`ae23fa3d9aab`). Update these together when replacing the file.
+revision (`31021bc3f7bb`). Update these together when replacing the file.
 The public URL includes that revision query; it bypasses private asset signing.
-It also includes the stable delivery revision `&cors=20261224-1` to avoid the
-old Cloudflare cache entry without production CORS headers. This does not change
-the MP4, camera calibration or byte hash. Home warmup, native playback and
+It also includes the stable delivery revision `&cors=20261229-1` to avoid stale
+Cloudflare CORS cache entries. The content revision changes with the uploaded
+MP4. Home warmup, native playback and
 CacheStorage all share this exact revised URL. Redeploy to publish this change;
 the running production deployment keeps its previous URL until then.
 The home masterplan warmup shares the same URL. There is no local MP4 fallback.
@@ -20,28 +20,30 @@ video is ready, then fades out. Cross-origin video requests use anonymous CORS.
 
 ## Replacement encoding
 
-The source is `public/1.mp4` (104,650,186 bytes, AV1, 4K, 360 frames).
+The source is `Z:\360.mp4` (193,620,705 bytes, H.264, 4K, 360 frames).
 The existing `scripts/encode-aira-masterplan-scrub.ps1` was used unchanged:
 
 ```powershell
-powershell -NoProfile -File scripts/encode-aira-masterplan-scrub.ps1 -InputVideo 'public/1.mp4' -OutputVideo 'public/AIRA_360_4K_30fps_scrub_gop3_45mbps_v2.mp4'
+powershell -NoProfile -File scripts/encode-aira-masterplan-scrub.ps1 -InputVideo 'Z:\360.mp4' -OutputVideo 'public/AIRA_360_4K_30fps_scrub_gop3_45mbps_v3.mp4'
 ```
 
 - Two-pass libx264, slow preset, H.264 High / Level 5.1, 8-bit YUV 4:2:0.
-- 45 Mbps target, 60 Mbps maximum, 120 Mbps buffer; actual 44.696 Mbps video.
+- 45 Mbps target, 60 Mbps maximum, 120 Mbps buffer; actual 45.049 Mbps video.
 - Constant 30 fps, GOP 3, scene-cut disabled, no B-frames. All 360 frames
   decode: 120 I/keyframes at indexes 0, 3, ... 357 and 240 P-frames.
 - No audio/subtitle/data streams; metadata stripped; MP4 fast-start verified
   (`moov` before `mdat`). No source frames were dropped or duplicated.
-- SHA-256: `ae23fa3d9aabc2d365c051bc1348be7d1ca71a14744e5c0df8b3d05b06cfb74b`.
+- SHA-256: `31021bc3f7bbe58fb170507ffd823494f766c69f5b198c61a6cd6bb963f32524`.
 - Current supplied first-frame fallback: `public/first-frame.avif`,
   3840 x 2160, 644,835 bytes. The older generated
   `public/aira-masterplan-v2-preview.avif` is no longer selected by this route.
 
-The four quarter-turn views were compared with the source. Camera stops,
-model calibration, 57.222-degree FOV, vertical tilt and unit allowlists are
-unchanged. The original source and processed MP4 upload copies are Git-ignored
-and are not required at runtime; the matching AVIF preview is not ignored.
+The replacement keeps the 360-frame timeline and four quarter-turn camera stops.
+Its user-supplied horizontal FOV is **75 degrees**, applied to every camera in
+`data/aira-masterplan-calibration.json`. Model alignment, camera poses, vertical
+tilt and unit allowlists are unchanged. The processed MP4 upload copy is
+Git-ignored and is not required at runtime; the supplied AVIF preview is retained
+and is not ignored.
 
 ## Loading and storage
 
@@ -50,7 +52,7 @@ and are not required at runtime; the matching AVIF preview is not ignored.
   preload that could bypass this lookup.
 - On a first visit, native playback can begin without waiting for the whole
   download. A shared downloader fetches the full MP4 in sequential 4 MiB
-  HTTP ranges (16 requests for this file, including the short final chunk).
+  HTTP ranges (17 requests for this file, including the short final chunk).
 - Responses are checked for status, MIME, length, exposed Content-Range and
   consistent ETag. Partial chunks remain in memory for retry/resume; only
   the complete validated MP4 is persisted as a status-200 response.
@@ -100,7 +102,10 @@ AVIF responded with HTTP 200. In Chrome, all four dots reached frames
 1 / 91 / 181 / 271, and residence selection (502) and front-view hover (205)
 continued to work over the replacement video.
 
-Cloud switch verification: the CDN returned the same 67,046,845 bytes and full
-SHA-256 in 16 range requests, with browser CORS allowed. Stored restore still
-made no video fetch. The local MP4 was absent and was not required. Chrome
-successfully reloaded the cloud-backed masterplan. Camera calibration is unchanged.
+The earlier v2 cloud switch was verified with full range reconstruction and a
+live Chrome reload. The v3 HTTP verification rebuilt all 67,576,722 bytes in 17
+range requests and matched the updated SHA-256 above and the local upload copy.
+Production-origin CORS passed, the updated local route and preview returned 200,
+and the Cache-compatible stored restore made no video fetch. The local MP4 is
+optional. All 44 focused media/cache/camera/highlight/picking tests passed with
+the new 75-degree FOV. This v3 check did not include a live-browser visual audit.

@@ -29,14 +29,14 @@ const build = (unit: string) => {
   return buildAiraInteriorPanoData(apartment, loadCoordinates(stack.sourceUnit));
 };
 
-test("all 60 AIRA flats resolve to their own numbered stack; pending fifth-unit rooms never borrow a tour", () => {
+test("all 60 AIRA flats resolve to their own numbered stack with supplied indoor images", () => {
   assert.equal(apartments.filter(unit => hasAiraInteriorTour(unit.flatNumber)).length, 60);
   for (const unit of apartments) {
     assert.equal(hasAiraInteriorTour(unit.flatNumber), true, unit.title);
     assert.equal(buildWalkthroughHref({ apartment: unit }), getAiraInteriorHref(unit.flatNumber));
     assert.equal(getWalkthroughTour(new URLSearchParams(buildWalkthroughHref({ apartment: unit }).split("?")[1])), null);
     assert.equal(getAiraInteriorStack(unit.flatNumber)?.sourceUnit, `1${unit.flatNumber.slice(-2)}`);
-    assert.equal(getAiraInteriorStack(unit.flatNumber)?.pending, unit.flatNumber.endsWith("05"));
+    assert.equal(getAiraInteriorStack(unit.flatNumber)?.pending, false);
   }
   for (const unit of ["005", "0101", "1301", "0", "101junk", "__proto__"])
     assert.equal(getAiraInteriorStack(unit), null);
@@ -50,21 +50,24 @@ test("every rendered pano matches its own folder and explicit non-stationary exp
     assert.equal(data.config.furnishedNodes.length, stack.count);
     assert.deepEqual(data.config.bareShellNodes, []);
     assert.equal(data.config.furnishedInitialNodeId, data.config.furnishedNodes[0].id);
-    assert.equal(data.config.furnishedPanoBasePath, getAiraInteriorPanoBasePath(stack.folder));
+    assert.equal(data.config.furnishedPanoBasePath, getAiraInteriorPanoBasePath(stack.folder, stack.assetRoot));
     assert.equal(decodeURIComponent(new URL(data.config.furnishedPanoBasePath).pathname),
-      `/RANAV/AIRA/Panos/Interior Panos 12k/${stack.folder}`);
+      stack.assetRoot ? `/RANAV/AIRA/Panos/aira-interior-panos-v2/${stack.folder}` : `/RANAV/AIRA/Panos/Interior Panos 12k/${stack.folder}`);
     data.config.furnishedNodes.forEach((node, index) => {
-      const original = coordinates.find(value => value.frame === stack.coordinateStartFrame + index)!;
-      for (const key of ["id", "frame", "x", "y", "z", "yaw", "pitch", "roll", "forward_vector", "right_vector", "left_vector"] as const)
+      const sourceFrame = (stack.coordinateFrameOverrides as Record<string, number> | undefined)?.[index] ?? stack.coordinateStartFrame + index;
+      const original = coordinates.find(value => value.frame === sourceFrame)!;
+      for (const key of ["frame", "x", "y", "z", "yaw", "pitch", "roll", "forward_vector", "right_vector", "left_vector"] as const)
         assert.deepEqual(node[key], original[key], `${stack.stack}/${index}/${key}`);
+      assert.equal(node.id, stack.stack === "05" && index === 16 ? `${original.id}_render00016` : original.id);
       assert.equal(node.panoId, `${stack.imagePrefix}${String(index).padStart(5, "0")}`);
-      assert.equal(data.frameMapping[index].sourceId, node.id);
+      assert.equal(data.frameMapping[index].sourceId, original.id);
+      assert.equal(data.frameMapping[index].nodeId, node.id);
       assert(data.labels[node.id] && !data.labels[node.id].includes("Line213"));
       count++;
     });
     assert(new Set(data.config.furnishedNodes.map(node => `${node.x},${node.y}`)).size > 10);
   }
-  assert.equal(count, 62);
+  assert.equal(count, 79);
 });
 
 test("first and typical minimaps use each flat's actual AIRA preview and independently registered POIs", () => {
@@ -85,7 +88,7 @@ test("first and typical minimaps use each flat's actual AIRA preview and indepen
       assert(position.left > 0 && position.left < 100 && position.top > 0 && position.top < 100);
     }
   }
-  for (const ending of ["01", "02", "03"]) {
+  for (const ending of ["01", "02", "03", "05"]) {
     assert.notDeepEqual(Object.values(build(`1${ending}`).minimap.pointPositions!),
       Object.values(build(`2${ending}`).minimap.pointPositions!));
   }
@@ -111,8 +114,8 @@ test("explicit room links reach all supplied views, including same-position entr
   }
 });
 
-test("all four interiors follow rendered kitchen, bedroom and bathroom openings, not nearby export cameras", () => {
-  for (const unit of ["401", "402", "403", "404"]) {
+test("all five interiors follow rendered kitchen, bedroom and bathroom openings, not nearby export cameras", () => {
+  for (const unit of ["401", "402", "403", "404", "405"]) {
     const data = build(unit);
     const id = (frame: number) => data.config.furnishedNodes[frame].id;
     const at = (frame: number, yaw: number, pitch = 0) => getDoorwayForwardLink(data.doorwayNavigation,
@@ -129,6 +132,7 @@ test("all four interiors follow rendered kitchen, bedroom and bathroom openings,
     assert.equal(at(13, -174)?.toId, id(11));
     assert.equal(data.labels[id(3)], "Kitchen alternate view");
     for (const [frame, yaw] of [[1,0],[1,-40],[2,-90],[2,90],[4,0],[6,90],[8,90],[9,0],[10,0],[11,70],[12,-90],[13,90]]) {
+      if (frame >= data.config.furnishedNodes.length) continue;
       assert.equal(at(frame, yaw), null, `${unit}, render ${frame}: facing a wall/mirror/closed door at ${yaw}`);
     }
     assert.equal(at(1, -13, 60), null, "Looking at ceiling cannot walk through a doorway");
@@ -206,7 +210,7 @@ test("cloud interior metadata, previews and tiles resolve directly without priva
     return Response.json(uploadedMeta);
   };
   try {
-    for (const stack of catalog.stacks) {
+    for (const stack of catalog.stacks.filter(stack => !stack.assetRoot)) {
       const data = build(stack.sourceUnit);
       const source = data.config.furnishedNodes[0];
       const store = new PanoAssetStore(data.config.furnishedPanoBasePath);
@@ -220,7 +224,7 @@ test("cloud interior metadata, previews and tiles resolve directly without priva
       assert(Object.values(urls).every(url => url.startsWith(`${AIRA_INTERIOR_PANO_BASE_PATH}/`)));
       assert.equal(await store.getPanorama(source.panoId!, true), pano);
     }
-    assert.equal(requests, 4);
+    assert.equal(requests, 3);
   } finally { globalThis.fetch = originalFetch; }
 });
 

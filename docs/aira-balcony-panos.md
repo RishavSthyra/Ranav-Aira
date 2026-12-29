@@ -69,20 +69,15 @@ uploaded file. It does not delete remote objects. Re-running uploads new or
 changed files rather than forcing a full re-upload. The S3 endpoint excludes
 the bucket suffix because the bucket is already in the destination URI.
 
-## Pending unit 05 indoor set
+## Unit 05 indoor set
 
-Balconies for 105 through 1205 work with their own supplied images now. The
-future indoor prefix is preconfigured under the existing public interior root:
-
-`Interior Panos 12k/Ranav Aira unit-5 Panos/Ranav Aira unit-5 Panos.00000/`
-through `.00015/`, each with the standard `meta.json`, `preview.jpg`, `tiles/`.
-
-The fifth unit's own coordinate export supplies frames 15-30; first/typical
-plan registrations and provisional room titles are ready. Metadata availability
-hides these indoor points until matching uploads exist. No missing room image
-or doorway heading is reconstructed. Render-local forward openings require
-visual review when those actual indoor images arrive; explicit plan navigation
-and turning do not depend on that audit.
+Balconies for 105 through 1205 retain their own supplied CDN images. The new
+29 December indoor batch now contains 17 unit-05 renders and is CDN-only,
+including the six added corridor, bathroom, bedroom and entrance views. It uses
+the original coordinate frames 15-30; the final repeated entrance image explicitly
+reuses the existing entrance coordinate with a unique image/node ID. Indoor room
+labels, first/typical plan dots and doorway links match the supplied sequence. See
+[aira-interior-v2.md](aira-interior-v2.md). Balcony configuration is unchanged.
 
 ## Reproduce and check
 

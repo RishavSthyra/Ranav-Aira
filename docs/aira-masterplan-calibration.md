@@ -14,8 +14,8 @@ Three's `(x, z, -y)` millimeters. Do not pass these values as meters directly.
 | 360_4 | 270 | 271 | 9 s |
 
 The quarter-turn frame assignments retain the existing timing assumption.
-The **57.222-degree horizontal FOV** is the user's supplied value,
-replacing the previous 57-degree trial and preserved without rounding.
+The **75-degree horizontal FOV** is the user's supplied value for the v3
+masterplan video, replacing the previous 57.222-degree setting.
 All four supplied stop transforms are exact. Intermediate camera positions
 use the existing closed Catmull-Rom interpolation and rotations use slerp;
 these are interpolations, not a supplied per-frame camera export.
@@ -122,7 +122,7 @@ steps. Decimals are retained without rounding. Save and refresh to apply.
 For quick development-only trials, use
 `/master-plan?orbitDebug=1&orbitVerticalTilt=0.05` (or `-0.05`). The query overrides
 the JSON value for that request; it is not saved. Remove `orbitVerticalTilt` to
-use the JSON again. Keep `orbitFov` out of the URL to retain **57.222**.
+use the JSON again. Keep `orbitFov` out of the URL to retain **75**.
 
 This is our **projection/image-plane tilt in degrees**, not camera roll, a GLB
 rotation, or a readout of Chaos Vantage's automatic correction. Positive values

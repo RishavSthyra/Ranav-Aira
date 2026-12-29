@@ -93,17 +93,20 @@ test("balconies are CDN-only in development and production with no local overrid
   assert.equal(build("405").tour.config.balconyPanoBasePath, AIRA_BALCONY_PANO_BASE_PATH);
 });
 
-test("unit 05 is ready on all floors without borrowing images or unaudited doorway headings", () => {
+test("unit 05 uses all 17 new CDN indoor views on all floors while keeping its exact CDN balconies", () => {
   for (let floor = 1; floor <= 12; floor++) {
     const { tour, source } = build(`${floor}05`);
-    assert.equal(tour.interiorPending, true);
-    assert.equal(tour.config.furnishedNodes.length, 16);
-    assert(tour.config.furnishedPanoBasePath.endsWith("/Ranav%20Aira%20unit-5%20Panos"));
+    assert.equal(tour.interiorPending, false);
+    assert.equal(tour.config.furnishedNodes.length, 17);
+    assert.equal(tour.config.furnishedPanoBasePath, "https://cdn.sthyra.com/RANAV/AIRA/Panos/aira-interior-panos-v2/5");
     tour.config.furnishedNodes.forEach((node, index) => {
-      assert.equal(node.panoId, `Ranav Aira unit-5 Panos.${String(index).padStart(5, "0")}`);
-      assert.equal(node.id, source.find(original => original.frame === 15 + index)!.id);
+      assert.equal(node.panoId, `Ranav aira unit 5 panos.${String(index).padStart(5, "0")}`);
+      const original = source.find(original => original.frame === (index === 16 ? 15 : 15 + index))!;
+      assert.equal(node.id, index === 16 ? `${original.id}_render00016` : original.id);
     });
-    assert.deepEqual(tour.doorwayNavigation.links, []);
+    assert(tour.doorwayNavigation.links.length > 0);
+    const indoorIds = new Set(tour.config.furnishedNodes.map(node => node.id));
+    assert(tour.doorwayNavigation.links.every(link => indoorIds.has(link.fromId) && indoorIds.has(link.toId)));
     assert.equal(tour.balconyEntries.length, floor === 1 ? 3 : 4);
   }
   const viewer = readFileSync("components/tour/InteriorPanoWalkthrough.tsx", "utf8");

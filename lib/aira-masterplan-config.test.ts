@@ -71,7 +71,7 @@ test("AIRA model and cameras retain the cloud replacement/cache timeline without
   assert.equal(config.fallbackImageKey, AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY);
   assert.equal(config.fallbackImageKey, "local:first-frame.avif");
   assert.equal(config.scrubVideoKey, AIRA_MASTERPLAN_VIDEO_PATH);
-  assert.match(config.scrubVideoKey, /^https:\/\/cdn\.sthyra\.com\/RANAV\/AIRA\/Videos\/AIRA_360_4K_30fps_scrub_gop3_45mbps_v2\.mp4\?v=/);
+  assert.match(config.scrubVideoKey, /^https:\/\/cdn\.sthyra\.com\/RANAV\/AIRA\/Videos\/AIRA_360_4K_30fps_scrub_gop3_45mbps_v3\.mp4\?v=/);
   assert.deepEqual(filterSignableAssetKeys([config.scrubVideoKey, config.fallbackImageKey]), [],
     "The public CDN video and matching local preview must never be signed as private keys");
   assert.equal(config.fps, 30);
@@ -80,8 +80,12 @@ test("AIRA model and cameras retain the cloud replacement/cache timeline without
   assert.equal(config.apartmentPickingMode, "frontmost");
   assert.deepEqual(config.hotspotAllowlist, AIRA_MASTER_PLAN_HOTSPOT_ALLOWLIST);
   assert.equal(config.inventorySource, "aira");
-  assert.equal(config.frameCameras![0].fov, 57.222);
-  assert(config.frameCameras!.every(camera => camera.fov === 57.222), "All orbit frames preserve the supplied horizontal FOV without rounding");
+  assert.equal(calibration.horizontalFovDegrees, 75);
+  assert.equal(config.frameCameras![0].fov, 75);
+  assert(config.frameCameras!.every(camera => camera.fov === 75), "All orbit frames use the replacement video's supplied 75-degree horizontal FOV");
+  assert(config.hotspots.every(stop => stop.camera.fov === 75));
+  assert(Object.values(config.towerACameras).every(camera => camera.fov === 75));
+  assert(Object.values(config.towerBCameras).every(camera => camera.fov === 75));
   const legacy = getOrbitPreviewMasterPlanConfig();
   assert.equal(legacy.towerAModelKey, "local:models/without balcony.glb");
   assert.equal(legacy.reverseHotspotDirection, true);

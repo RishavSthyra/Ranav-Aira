@@ -5,7 +5,8 @@ import { getAiraInteriorPanoBasePath } from "../lib/aira-interior-assets";
 const origin = process.argv[2] ?? "http://localhost:3000";
 const headers = { Origin: origin };
 let metadata = 0, previews = 0, sampledTiles = 0;
-const queue = catalog.stacks.flatMap(stack => Array.from({ length: stack.count }, (_, frame) => ({
+const cloudStacks = catalog.stacks.filter(stack => !stack.assetRoot);
+const queue = cloudStacks.flatMap(stack => Array.from({ length: stack.count }, (_, frame) => ({
   base: `${getAiraInteriorPanoBasePath(stack.folder)}/${encodeURIComponent(`${stack.imagePrefix}${String(frame).padStart(5, "0")}`)}`,
 })));
 
@@ -38,20 +39,20 @@ async function main() {
   await Promise.all(Array.from({ length: 6 }, async () => {
     while (index < queue.length) await checkPano(queue[index++].base);
   }));
-  assert.equal(metadata, 62);
-  const units = ["401", "402", "403", "404"];
+  assert.equal(metadata, cloudStacks.reduce((sum, stack) => sum + stack.count, 0));
+  const units = cloudStacks.map(stack => `4${stack.stack}`);
   for (const [index, unit] of units.entries()) {
     const response = await fetch(new URL(`/walkthrough?project=aira&unit=${unit}`, origin), {
       signal: AbortSignal.timeout(45_000),
     });
     assert.equal(response.status, 200, unit);
     const html = await response.text();
-    assert(html.includes(getAiraInteriorPanoBasePath(catalog.stacks[index].folder)), `Cloud config missing for ${unit}`);
+    assert(html.includes(getAiraInteriorPanoBasePath(cloudStacks[index].folder)), `Cloud config missing for ${unit}`);
     assert(html.includes('crossorigin="anonymous"'), `Cross-origin preview preload missing for ${unit}`);
     assert(!html.includes('href="/Interior%20Panos%2012k/'), `Local pano preload for ${unit}`);
   }
   console.log(JSON.stringify({ metadata, previews, sampledTiles, cors: true, cloudRoutes: units,
-    note: "Every pano's metadata/preview and two corner tiles checked over the public CDN. Full 8,060-object existence/size verification is separately performed against the R2 listing." }, null, 2));
+    note: "The original CDN-backed indoor stacks are checked here. Updated CDN unit 04/05 media and routes are checked by verify-aira-interior-v2-routes.ts; balconies retain their separate CDN configuration." }, null, 2));
 }
 
 void main().catch(error => { console.error(error); process.exitCode = 1; });
