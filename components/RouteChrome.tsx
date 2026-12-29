@@ -17,8 +17,9 @@ export default function RouteChrome() {
   const isHomeRoute = pathname === "/";
   const isAmenitiesRoute = pathname === "/amenities";
   const isAreaMapRoute = pathname === "/area-map";
+  const isProjectOverviewRoute = pathname === "/project-overview";
   const isExteriorRoute = isExteriorWalkthroughPath(pathname);
-  const useTopNavigation = pathname === "/project-overview" || isAiraPanoWalkthroughPath(pathname);
+  const useTopNavigation = isAiraPanoWalkthroughPath(pathname);
   const isImmersiveRoute =
     pathname === "/tower-hover-test" ||
     pathname === "/project-layout" ||
@@ -53,17 +54,17 @@ export default function RouteChrome() {
 
   return (
     <>
-      {!isExteriorRoute ? <SiteNavigation /> : null}
+      {!isExteriorRoute ? <SiteNavigation showOverviewUtilities={isProjectOverviewRoute} /> : null}
       <MobileSiteNav key={pathname} />
 
       <QuoteRequestController
         mergeRouteLinks={isExteriorRoute}
         showCta={
-          (useTopNavigation && !shouldMergeDockIntoCta) || (!shouldMergeDockIntoCta &&
+          !isProjectOverviewRoute && ((useTopNavigation && !shouldMergeDockIntoCta) || (!shouldMergeDockIntoCta &&
           !isAmenitiesRoute &&
           !isImmersiveRoute &&
           !isHomeRoute &&
-          !isAreaMapRoute)
+          !isAreaMapRoute))
         }
       />
     </>

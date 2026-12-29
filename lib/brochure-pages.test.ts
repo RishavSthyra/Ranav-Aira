@@ -74,6 +74,39 @@ test("brochure sizing fits wide, short-laptop and phone viewports without changi
   assert.match(viewer, /disableFlipByClick=\{false\}/);
 });
 
+test("desktop brochures fill the available padded height, with no top-toolbar allowance", () => {
+  for (const [width, height] of [[1024, 600], [1366, 768], [1536, 864], [1920, 1080], [2560, 1440]]) {
+    const blockPadding = Math.min(28, Math.max(16, height * .02));
+    const size = getBrochurePageSize(width - 112 - 84, height - blockPadding * 2);
+    assert.equal(size.height, height - blockPadding * 2);
+    assert(size.width * 2 <= width - 112 - 84);
+  }
+  // A narrow/tall viewport must still fit both pages rather than crop the PDF.
+  const narrowSpread = getBrochurePageSize(1024 - 112 - 84, 768 - 32);
+  assert.equal(narrowSpread.width * 2, 1024 - 112 - 84);
+  assert(narrowSpread.height < 768 - 32);
+  const css = fs.readFileSync("components/deck/FlipBookDeck.module.css", "utf8");
+  assert.match(css, /--reader-block-padding: clamp\(16px, 2dvh, 28px\)/);
+  assert.match(css, /height: 100dvh/);
+  assert.doesNotMatch(css, /padding: (?:88px|76px)|max\(76px/);
+  assert.match(css, /env\(safe-area-inset-bottom\) \+ 60px/, "Leave the mobile menu's tap area clear");
+});
+
+test("only Project Overview moves its top utility buttons into the shared sidebar", () => {
+  const chrome = fs.readFileSync("components/RouteChrome.tsx", "utf8");
+  assert.match(chrome, /const isProjectOverviewRoute = pathname === "\/project-overview"/);
+  assert.match(chrome, /showOverviewUtilities=\{isProjectOverviewRoute\}/);
+  assert.match(chrome, /showCta=\{\s*!isProjectOverviewRoute &&/);
+  const sidebar = fs.readFileSync("components/HomeFloatingDock.tsx", "utf8");
+  assert.match(sidebar, /showOverviewUtilities = false/);
+  assert.match(sidebar, /showOverviewUtilities && overviewUtilities\.map/);
+  assert.match(sidebar, /label: "Contact Us", href: "tel:\+91-8088004411"/);
+  assert.match(sidebar, /label: "Brochure", href: "\/project-overview"/);
+  const mobile = fs.readFileSync("components/MobileSiteNav.tsx", "utf8");
+  assert.match(mobile, /href="tel:\+91-8088004411"/);
+  assert.match(mobile, /href="\/project-overview" data-menu-utility/);
+});
+
 test("the supplied background is preloaded site-wide, cached by its static fingerprint and separated from the sharp book", async () => {
   const background = fs.readFileSync("lib/project-overview-background.ts", "utf8");
   assert.match(background, /@\/public\/Edit _input_ _input is a measured picture of a real place_ s \(1\)\.avif/);
