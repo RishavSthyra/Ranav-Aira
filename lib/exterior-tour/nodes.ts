@@ -175,7 +175,7 @@ function buildNeighborGraph(nodes: ExteriorTourNode[], medianNearestDistance: nu
   });
 }
 
-export function buildExteriorTourGraph(sourceNodes: ExteriorPanoNodeSource[]): ExteriorTourGraph {
+export function buildExteriorTourGraph(sourceNodes: ExteriorPanoNodeSource[], options: { sequentialOnly?: boolean; extraLinks?: readonly (readonly [string, string])[] } = {}): ExteriorTourGraph {
   const validNodes = [...sourceNodes].sort((a, b) => {
     const aFrame = Number(a.id.match(/F(\d{4})$/i)?.[1] ?? a.frame ?? 0);
     const bFrame = Number(b.id.match(/F(\d{4})$/i)?.[1] ?? b.frame ?? 0);
@@ -197,18 +197,47 @@ export function buildExteriorTourGraph(sourceNodes: ExteriorPanoNodeSource[]): E
   );
 
   const baseNodes = validNodes.map((node, order) => buildBaseNode(node, order));
-  const nodes = buildNeighborGraph(baseNodes, medianNearestDistance);
+  const nodes = options.sequentialOnly
+    ? baseNodes.map((node, index) => {
+      const linkedIds = (options.extraLinks ?? []).flatMap(([a, b]) => a === node.id ? [b] : b === node.id ? [a] : []);
+      const targets = [baseNodes[index - 1], baseNodes[index + 1], ...linkedIds.map(id => baseNodes.find(candidate => candidate.id === id))]
+        .filter((target): target is ExteriorTourNode => Boolean(target));
+      const neighbors = [...new Map(targets.map(target => [target.id, target])).values()].map(target => {
+        const direction = normalizePlanar(subVec3(target.rawPosition, node.rawPosition));
+        return { id: target.id, direction, distance: distancePlanar(target.rawPosition, node.rawPosition), alignment: dotPlanar(direction, node.forward) };
+      });
+      return { ...node, neighbors, nearestDistance: neighbors.length ? Math.min(...neighbors.map(n => n.distance)) : medianNearestDistance };
+    })
+    : buildNeighborGraph(baseNodes, medianNearestDistance);
   const byId = Object.fromEntries(nodes.map((node) => [node.id, node])) as Record<
     string,
     ExteriorTourNode
   >;
 
   return {
+    ...(options.sequentialOnly ? { sequentialOnly: true } : {}),
     nodes,
     byId,
     order: nodes.map((node) => node.id),
     medianNearestDistance,
   };
+}
+
+/** Directional travel along the authored route and explicitly reviewed road links,
+ * not across an arbitrary nearby fence/building.
+ * A 70-degree cone tolerates the new wider camera gaps without selecting a
+ * physically unrelated camera on the opposite side of the court or entrance.
+ */
+export function getRouteViewDirectionalCandidates(graph: ExteriorTourGraph, nodeId: string, direction: NavigationDirection, currentYaw: number) {
+  const node = graph.byId[nodeId];
+  if (!node) return [];
+  const heading = getNodeHeading(node) + currentYaw + ({ forward: 0, backward: Math.PI, left: -Math.PI / 2, right: Math.PI / 2 }[direction]);
+  const axis = { x: Math.cos(heading), y: Math.sin(heading), z: 0 };
+  return node.neighbors
+    .map(neighbor => graph.byId[neighbor.id]).filter(Boolean)
+    .map(target => ({ node: target, score: dotPlanar(normalizePlanar(subVec3(target.rawPosition, node.rawPosition)), axis) }))
+    .filter(candidate => candidate.score >= Math.cos(70 * Math.PI / 180))
+    .sort((a, b) => b.score - a.score);
 }
 
 export function getSequentialNodeIds(graph: ExteriorTourGraph, nodeId: string) {

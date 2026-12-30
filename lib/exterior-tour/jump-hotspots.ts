@@ -1,6 +1,7 @@
 import { distancePlanar, dotPlanar, normalizePlanar, subVec3, wrapAngleRad } from "./math";
 import { getNodeHeading } from "./nodes";
 import type { ExteriorTourGraph, ExteriorTourNode } from "./types";
+import { airaExteriorGroundRingPlacements } from "../../data/airaExteriorGroundRings";
 
 export const EXTERIOR_JUMP_LIMITS = {
   minSteps: 2,
@@ -11,7 +12,8 @@ export const EXTERIOR_JUMP_LIMITS = {
   maxSegmentAngleDegrees: 25,
   maxDetourRatio: 1.04,
   worldUnitsPerMetre: 100,
-  eyeLevelPitchDegrees: 2,
+  groundElevationWorldUnits: 0,
+  maxAnchorDistanceMetres: 6,
 } as const;
 
 export type ExteriorJumpHotspot = {
@@ -20,6 +22,11 @@ export type ExteriorJumpHotspot = {
   label: string;
   steps: number;
   distanceMetres: number;
+  /** Route stop defining the bearing; a wide gap uses a nearer point on that segment. */
+  anchorId: string;
+  groundPosition: { x: number; y: number; z: number };
+  radiusMetres?: number;
+  calibrated: boolean;
   position: { yaw: number; pitch: number };
 };
 
@@ -54,7 +61,7 @@ export function isStraightExteriorJumpPath(path: readonly ExteriorTourNode[]) {
   return routeDistance <= directDistance * limits.maxDetourRatio;
 }
 
-/** At most one useful distant stop in either direction along the existing route. */
+/** One grounded route cue per available direction. Shorten jumps before corners. */
 export function getExteriorJumpHotspots(graph: ExteriorTourGraph, sourceId: string): ExteriorJumpHotspot[] {
   const source = graph.byId[sourceId];
   const sourceIndex = graph.order.indexOf(sourceId);
@@ -67,22 +74,37 @@ export function getExteriorJumpHotspots(graph: ExteriorTourGraph, sourceId: stri
     for (let steps = 1; steps <= limits.maxSteps; steps++) {
       const candidate = graph.byId[graph.order[sourceIndex + steps * direction]];
       if (!candidate) break;
+      if (![candidate.rawPosition.x, candidate.rawPosition.y, candidate.rawPosition.z].every(Number.isFinite)) break;
+      if (distancePlanar(path[path.length - 1].rawPosition, candidate.rawPosition) > limits.maxDistanceMetres * limits.worldUnitsPerMetre) break;
       path.push(candidate);
+      // At a sharp bend the next real camera is safer than cutting landscaping.
+      if (steps === 1) { target = candidate; targetSteps = 1; }
       if (steps < limits.minSteps) continue;
       if (!isStraightExteriorJumpPath(path)) break;
       target = candidate;
       targetSteps = steps;
     }
     if (!target) return [];
-    const delta = subVec3(target.rawPosition, source.rawPosition);
+    // Stay on a real camera-route stop, within comfortable viewing distance.
+    const safePath = path.slice(1, targetSteps + 1);
+    const anchor = [...safePath].reverse().find(node => distancePlanar(source.rawPosition, node.rawPosition) <= limits.maxAnchorDistanceMetres * limits.worldUnitsPerMetre) || safePath[0];
+    const delta = subVec3(anchor.rawPosition, source.rawPosition);
     const distance = distancePlanar(target.rawPosition, source.rawPosition);
+    const placement = airaExteriorGroundRingPlacements[source.id]?.[direction === 1 ? "forward" : "backward"];
+    const anchorDistance = placement?.distanceMetres ?? Math.min(limits.maxAnchorDistanceMetres, distancePlanar(anchor.rawPosition, source.rawPosition) / limits.worldUnitsPerMetre);
+    const yaw = wrapAngleRad(placement?.yawDegrees !== undefined ? placement.yawDegrees * Math.PI / 180 : Math.atan2(delta.y, delta.x) - getNodeHeading(source));
+    const groundY = (limits.groundElevationWorldUnits - source.rawPosition.z) / limits.worldUnitsPerMetre;
+    if (![anchorDistance, groundY].every(Number.isFinite) || anchorDistance < 0.5 || groundY >= 0) return [];
     return [{
       sourceId, targetId: target.id, label: target.label, steps: targetSteps,
       distanceMetres: distance / limits.worldUnitsPerMetre,
+      anchorId: anchor.id,
+      calibrated: Boolean(placement),
+      ...(placement?.radiusMetres ? { radiusMetres: placement.radiusMetres } : {}),
+      groundPosition: { x: -Math.sin(yaw) * anchorDistance, y: groundY, z: Math.cos(yaw) * anchorDistance },
       position: {
-        yaw: wrapAngleRad(Math.atan2(delta.y, delta.x) - getNodeHeading(source)),
-        // Float just above eye level, consistently for near and distant targets.
-        pitch: limits.eyeLevelPitchDegrees * Math.PI / 180,
+        yaw,
+        pitch: Math.atan2(groundY, anchorDistance),
       },
     }];
   });

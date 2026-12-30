@@ -12,10 +12,8 @@ export type GroundPointerPosition = { yawDegrees: number; pitchDegrees: number; 
 // Calibrated to the floor immediately in front of the clubhouse glass door.
 // These are marker bearings, not replacements for the user's camera headings.
 const CLUBHOUSE_ENTRANCES: Record<string, GroundPointerPosition> = {
-  Exterior_PANO_Spline_F0003: { yawDegrees: 38.16, pitchDegrees: -6.48, distanceMetres: 12 },
-  Exterior_PANO_Spline_F0004: { yawDegrees: 80.64, pitchDegrees: -8.1, distanceMetres: 10 },
-  Exterior_PANO_Spline_F0047: { yawDegrees: 153.36, pitchDegrees: -7.2, distanceMetres: 10 },
-  Exterior_PANO_Spline_F0048: { yawDegrees: -159.3, pitchDegrees: -5.4, distanceMetres: 12 },
+  Exterior_PANO_Spline_F0002: { yawDegrees: 80, pitchDegrees: -Math.atan2(2.13, 10) * 180 / Math.PI, distanceMetres: Math.hypot(10, 2.13) },
+  Exterior_PANO_Spline_F0024: { yawDegrees: 120, pitchDegrees: -Math.atan2(2.13, 6) * 180 / Math.PI, distanceMetres: Math.hypot(6, 2.13) },
 };
 
 const CLUBHOUSE_EXITS: Record<string, GroundPointerPosition> = {

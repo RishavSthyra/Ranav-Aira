@@ -5,6 +5,8 @@ import HeroSection from "@/components/sections/HeroSection";
 import AiraRevealPreloader from "@/components/ui/AiraRevealPreloader";
 import { canRevealHomeHero, HOME_VIDEO_PRELOAD_WAIT_MS, type HomeVideoLoadStatus } from "@/lib/home-hero-loading";
 import type { HomeDeveloperConfig } from "@/types/developer-config";
+import { getAiraMasterplanVideoCache } from "@/lib/masterplan-video-cache";
+import { scheduleMasterplanWarmup } from "@/lib/masterplan-warmup";
 
 export default function HomePageClient({ config }: { config: HomeDeveloperConfig }) {
   const [introComplete, setIntroComplete] = useState(false);
@@ -18,6 +20,16 @@ export default function HomePageClient({ config }: { config: HomeDeveloperConfig
     const timer = window.setTimeout(() => setVideoWaitExpired(true), HOME_VIDEO_PRELOAD_WAIT_MS);
     return () => window.clearTimeout(timer);
   }, []);
+
+  useEffect(() => {
+    if (!introComplete || videoStatus === "loading") return;
+    const cache = getAiraMasterplanVideoCache(config.masterPlanWarmupVideoKey);
+    if (!cache) return;
+    const connection = (navigator as Navigator & {
+      connection?: { saveData?: boolean; effectiveType?: string; downlink?: number };
+    }).connection;
+    return scheduleMasterplanWarmup(cache, { connection });
+  }, [introComplete, videoStatus, config.masterPlanWarmupVideoKey]);
 
   const handleIntroComplete = useCallback(() => {
     if (previewReady) setIntroComplete(true);

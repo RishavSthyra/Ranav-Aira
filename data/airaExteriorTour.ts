@@ -1,4 +1,4 @@
-import sourceNodes from "./Aira by Ranav - Final Assets Relinked - Optimized Instanced Landscape - Restored Forest Sizes_pano_walkthrough_data.json";
+import sourceNodes from "./Whitefield_5km_Landscape_2026_03_VantageFixed_pano_walkthrough_data.json";
 import type { ExteriorAmenity } from "./exteriorAmenities";
 import type { ExteriorPanoNodeSource } from "@/lib/exterior-tour/types";
 import { getAiraExteriorLocation } from "./airaExteriorLocations";
@@ -6,7 +6,7 @@ import { AIRA_EXTERIOR_PANO_BASE_PATH, getAiraExteriorPanoFolder } from "@/lib/e
 
 export { AIRA_EXTERIOR_PANO_BASE_PATH } from "@/lib/exterior-tour/aira-assets";
 
-// This export contains exactly frames 0–50, matching the 51 supplied renders.
+// This export contains exactly frames 0–27, matching the 28 supplied renders.
 // Preserve its coordinates and orientation vectors without legacy overrides.
 export const airaExteriorNodes: ExteriorPanoNodeSource[] = sourceNodes
   .map((node) => ({
@@ -20,14 +20,14 @@ export const AIRA_EXTERIOR_INITIAL_PREVIEW =
 
 // Viewer-only framing from the approved first-scene camera; world vectors stay unchanged.
 const initialView = {
-  yaw: -2.864,
+  yaw: 0,
   pitch: 3.0233,
-  angle: -2.864,
-  viewYaw: -2.864,
+  angle: 0,
+  viewYaw: 0,
   viewPitch: 3.0233,
 };
 
-// Keep all 51 camera stops; location names are independent of the scene counter.
+// Keep all 28 camera stops; location names are independent of the scene counter.
 export const airaExteriorScenes: ExteriorAmenity[] = airaExteriorNodes.map((node) => ({
   id: node.id,
   name: getAiraExteriorLocation(node.frame!).name,

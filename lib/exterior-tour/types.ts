@@ -46,6 +46,8 @@ export type ExteriorTourNode = {
 };
 
 export type ExteriorTourGraph = {
+  /** Arrows stay on the authored route and explicitly reviewed road connections. */
+  sequentialOnly?: boolean;
   nodes: ExteriorTourNode[];
   byId: Record<string, ExteriorTourNode>;
   order: string[];

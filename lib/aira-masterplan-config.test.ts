@@ -89,11 +89,11 @@ test("AIRA model and cameras retain the cloud replacement/cache timeline without
   assert.equal(config.scrubVideoKey, AIRA_MASTERPLAN_VIDEO_KEY);
   assert.equal(config.interactionVideoKey, AIRA_MASTERPLAN_VIDEO_KEY);
   assert.equal(config.fallbackImageKey, AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY);
-  assert.equal(config.fallbackImageKey, "local:first-frame.avif");
+  assert.equal(config.fallbackImageKey, "https://cdn.sthyra.com/RANAV/AIRA/Images/360.00000.avif");
   assert.equal(config.scrubVideoKey, AIRA_MASTERPLAN_VIDEO_PATH);
-  assert.match(config.scrubVideoKey, /^https:\/\/cdn\.sthyra\.com\/RANAV\/AIRA\/Videos\/AIRA_360_4K_30fps_scrub_gop3_45mbps_v3\.mp4\?v=/);
+  assert.match(config.scrubVideoKey, /^https:\/\/cdn\.sthyra\.com\/RANAV\/AIRA\/Videos\/AIRA_360_4K_30fps_scrub_gop3_45mbps_v4\.mp4\?v=/);
   assert.deepEqual(filterSignableAssetKeys([config.scrubVideoKey, config.fallbackImageKey]), [],
-    "The public CDN video and matching local preview must never be signed as private keys");
+    "The public CDN video and preview must never be signed as private keys");
   assert.equal(config.fps, 30);
   assert.equal(config.totalFrames, 360);
   assert.equal(config.debugModel, false);

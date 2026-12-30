@@ -7,10 +7,11 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
-const input = path.join(root, "public/Aira Home Page.mp4");
+const inputArgument = process.argv.find(value => value.startsWith("--input="));
+const input = path.resolve(inputArgument?.slice("--input=".length) ?? "C:/Users/HP/Downloads/Ranav - Cloud Timelapse 4K.mp4");
 const folder = path.join(root, "public/aira-home");
-const video = path.join(folder, "hero-hevc.mp4");
-const poster = path.join(folder, "hero-preview.avif");
+const video = path.join(folder, "cloud-timelapse-hevc.mp4");
+const poster = path.join(folder, "cloud-timelapse-preview.avif");
 const verifyOnly = process.argv.includes("--verify-only");
 function run(command, args) {
   return new Promise((resolve, reject) => {
@@ -73,8 +74,8 @@ for (let offset = 0; offset + 8 <= bytes.length;) {
 assert(atoms.includes("moov") && atoms.indexOf("moov") < atoms.indexOf("mdat"), "Fast-start metadata precedes video data");
 assert.equal(createHash("sha256").update(await readFile(input)).digest("hex"), sourceHash, "Source remains unchanged");
 const report = {
-  source: "Aira Home Page.mp4", sourceBytes: sourceBytes.length, sourceSha256: sourceHash,
-  video: "/aira-home/hero-hevc.mp4", poster: "/aira-home/hero-preview.avif",
+  source: path.basename(input), sourceBytes: sourceBytes.length, sourceSha256: sourceHash,
+  video: "/aira-home/cloud-timelapse-hevc.mp4", poster: "/aira-home/cloud-timelapse-preview.avif",
   videoBytes: bytes.length, posterBytes: (await stat(poster)).size,
   encoder: "hevc_qsv", preset: "veryslow", icq: 34, profile: "Main 10", tag: "hvc1",
   width: stream.width, height: stream.height, frameRate: stream.r_frame_rate,

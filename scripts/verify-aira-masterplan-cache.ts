@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY, AIRA_MASTERPLAN_VIDEO_BYTES, AIRA_MASTERPLAN_VIDEO_KEY, AIRA_MASTERPLAN_VIDEO_PATH, AIRA_MASTERPLAN_VIDEO_SHA256 } from "../lib/aira-masterplan-media";
-import { toLocalPublicAssetPath } from "../lib/master-plan-asset-keys";
+import { isRemoteAssetUrl, toLocalPublicAssetPath } from "../lib/master-plan-asset-keys";
 import { MASTERPLAN_CHUNK_BYTES, MasterplanVideoCache } from "../lib/masterplan-video-cache";
 
 async function main() {
@@ -74,7 +74,9 @@ async function main() {
     AIRA_MASTERPLAN_VIDEO_KEY.replaceAll("&", "&amp;"),
   ];
   assert(serializedVideoKeys.some(key => html.includes(key)), "The route uses the configured video asset key");
-  const previewPath = toLocalPublicAssetPath(AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY);
+  const previewPath = isRemoteAssetUrl(AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY)
+    ? AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY
+    : toLocalPublicAssetPath(AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY);
   assert(html.includes(previewPath), "The route preloads the matching replacement preview");
   const preview = await fetch(new URL(previewPath, origin));
   assert(preview.ok);

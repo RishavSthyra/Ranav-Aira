@@ -14,6 +14,7 @@ import { usePanoArrivalMotion } from "./usePanoArrivalMotion";
 import type { PanoArrivalPlan } from "@/lib/pano-arrival-motion";
 import { getExteriorJumpHotspots, type ExteriorJumpHotspot } from "@/lib/exterior-tour/jump-hotspots";
 import { getAiraExteriorLocation } from "@/data/airaExteriorLocations";
+import { AIRA_EXTERIOR_ROAD_LINKS } from "@/data/airaExteriorRoadLinks";
 import { useWalkthroughHandoff } from "./useWalkthroughHandoff";
 import { getWalkthroughHandoff, completeWalkthroughHandoff, clearWalkthroughHandoff } from "@/lib/exterior-tour/walkthrough-handoff";
 
@@ -84,6 +85,7 @@ import {
 } from "@/lib/fonts";
 import {
   buildExteriorTourGraph,
+  getRouteViewDirectionalCandidates,
   getSequentialNodeIds,
   preserveViewYawBetweenNodes,
 } from "@/lib/exterior-tour/nodes";
@@ -473,6 +475,10 @@ function getViewDirectionalCandidates(
   const node = graph.byId[nodeId];
   if (!node) {
     return [] as Array<{ node: ExteriorTourNode; score: number }>;
+  }
+
+  if (graph.sequentialOnly) {
+    return getRouteViewDirectionalCandidates(graph, nodeId, direction, currentYaw);
   }
 
   if (
@@ -1055,7 +1061,10 @@ export default function ExteriorPanoWalkthrough({
     return handoff?.target === tourPath ? handoff : null;
   });
   primeSignedAssetUrls(initialSignedAssetUrls);
-  const graph = useMemo(() => buildExteriorTourGraph(nodes), [nodes]);
+  const graph = useMemo(() => buildExteriorTourGraph(nodes, {
+    sequentialOnly: isAiraExterior,
+    extraLinks: isAiraExterior ? AIRA_EXTERIOR_ROAD_LINKS : undefined,
+  }), [nodes, isAiraExterior]);
   const quickNavigationAmenities = useMemo<ExteriorAmenity[]>(() => {
     const amenityMetadataById = new Map(
       amenities.map((amenity) => [amenity.id, amenity]),

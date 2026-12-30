@@ -1,7 +1,6 @@
 import { AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY } from "@/lib/aira-masterplan-media";
-import { toLocalPublicAssetPath } from "@/lib/master-plan-asset-keys";
 
-const previewUrl = toLocalPublicAssetPath(AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY);
+const previewUrl = AIRA_MASTERPLAN_FALLBACK_IMAGE_KEY;
 
 export default function MasterPlanLoading() {
   return (

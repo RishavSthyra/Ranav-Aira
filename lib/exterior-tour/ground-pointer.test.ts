@@ -5,10 +5,10 @@ import { createGroundPointer, getClubhouseEntrance, getGroundPointerMotion, getW
 import { AIRA_CLUBHOUSE_PANO_BASE_PATH } from "./clubhouse-assets";
 import { AIRA_EXTERIOR_PANO_BASE_PATH } from "./aira-assets";
 
-test("clubhouse markers are restricted to the four supplied AIRA panoramas", () => {
+test("clubhouse markers are restricted to the two new exterior approach panoramas", () => {
   for (let frame = 0; frame < 51; frame++) {
     const node = `Exterior_PANO_Spline_F${String(frame).padStart(4, "0")}`;
-    assert.equal(Boolean(getClubhouseEntrance(node, AIRA_EXTERIOR_PANO_BASE_PATH)), [3, 4, 47, 48].includes(frame));
+    assert.equal(Boolean(getClubhouseEntrance(node, AIRA_EXTERIOR_PANO_BASE_PATH)), [2, 24].includes(frame));
     assert.equal(getClubhouseEntrance(node, "/exterior-panos-v1"), undefined);
     assert.equal(getClubhouseEntrance(node, "/exterior-panos-v2"), undefined);
     assert.equal(getClubhouseEntrance(node, "/other-tour"), undefined);
@@ -26,12 +26,12 @@ test("the replacement lobby exit links outside without reusing V1 bearings in ot
     assert.equal(getWalkthroughDoorway(node, "/clubhouse-panos-v2"), undefined);
     assert.equal(getWalkthroughDoorway(node, "https://cdn.sthyra.com/RANAV/AIRA/Panos/clubhouse-panos-v1"), undefined);
   }
-  assert.equal(getWalkthroughDoorway("Exterior_PANO_Spline_F0047", AIRA_EXTERIOR_PANO_BASE_PATH)?.href, "/clubhouse-walkthrough");
+  assert.equal(getWalkthroughDoorway("Exterior_PANO_Spline_F0024", AIRA_EXTERIOR_PANO_BASE_PATH)?.href, "/clubhouse-walkthrough");
 });
 
 test("ground pointer rotates, bounces gently, and remains still for reduced motion", () => {
   const source = new BoxGeometry(1, 2, 1);
-  const pointer = createGroundPointer(source, getClubhouseEntrance("Exterior_PANO_Spline_F0047", AIRA_EXTERIOR_PANO_BASE_PATH)!);
+  const pointer = createGroundPointer(source, getClubhouseEntrance("Exterior_PANO_Spline_F0024", AIRA_EXTERIOR_PANO_BASE_PATH)!);
   const arrow = pointer.group.getObjectByName("rotating-clubhouse-arrow")!;
   pointer.update(0.9);
   assert(Math.abs(arrow.position.y - 0.15) < 0.0001);

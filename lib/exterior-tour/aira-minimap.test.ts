@@ -13,14 +13,21 @@ test("AIRA POIs have unique IDs, in-image anchors and real exterior destinations
     assert(Number.isFinite(poi.yaw) && Number.isFinite(poi.pitch));
   }
 });
-test("pergola POI opens pano 8 at the requested starting view", () => {
+test("pergola POI opens new frame 5 at its reviewed starting view", () => {
   const poi = AIRA_EXTERIOR_POIS.find(p => p.id === "pergola")!;
-  assert.equal(poi.frame, 7);
+  assert.equal(poi.frame, 5);
   assert.equal(poi.yaw, -38.2052);
   assert.equal(poi.pitch, -6.4155);
-  assert.equal(airaExteriorNodes.find(n => n.frame === poi.frame)?.id, "Exterior_PANO_Spline_F0007");
+  assert.equal(airaExteriorNodes.find(n => n.frame === poi.frame)?.id, "Exterior_PANO_Spline_F0005");
 });
-test("all 51 live exterior positions remain on the supplied site image", () => {
+
+test("clubhouse and ramp POIs face the openings, not a nearby wall", () => {
+  for (const [id, frame, yaw] of [['clubhouse', 2, 80], ['basement-entry', 20, -150], ['basement-exit', 22, -145]] as const) {
+    const poi = AIRA_EXTERIOR_POIS.find(p => p.id === id)!;
+    assert.equal(poi.frame, frame); assert.equal(poi.yaw, yaw);
+  }
+});
+test("all 28 live exterior positions remain on the supplied site image", () => {
   assert.equal(AIRA_EXTERIOR_CAMERA_POINTS.length, airaExteriorNodes.length);
   for (const node of airaExteriorNodes) {
     const point = projectAiraExteriorPosition(node);
@@ -30,15 +37,16 @@ test("all 51 live exterior positions remain on the supplied site image", () => {
   }
 });
 test("return visits agree and camera locations are distinct from amenity centres", () => {
-  for (const [a,b] of [[0,50],[1,49],[2,48],[3,47]]) {
+  for (const [a,b] of [[0,27]]) {
     assert.deepEqual(projectAiraExteriorPosition(airaExteriorNodes[a]), projectAiraExteriorPosition(airaExteriorNodes[b]));
   }
-  const court = projectAiraExteriorPosition(airaExteriorNodes[10]);
+  const court = projectAiraExteriorPosition(airaExteriorNodes[8]);
   assert(court.x * 1600 < 1000, "court view must not drift into the garden east of the court");
-  assert.notDeepEqual(AIRA_EXTERIOR_CAMERA_POINTS[15], AIRA_EXTERIOR_POIS.find(p=>p.id==='clubhouse')!.point);
+  assert.notDeepEqual(AIRA_EXTERIOR_CAMERA_POINTS[2], AIRA_EXTERIOR_POIS.find(p=>p.id==='clubhouse')!.point);
 });
-test("every exterior stop has location copy, including pano 16", () => {
-  assert.equal(airaExteriorScenes[15].name, "Clubhouse walkway");
+test("every new exterior stop has current location copy", () => {
+  assert.equal(airaExteriorScenes[10].name, "Clubhouse walkway");
+  assert.equal(airaExteriorScenes[15].name, "Children’s play area");
   for(const scene of airaExteriorScenes) {
     assert(!/^Scene \d/.test(scene.name));
     assert(!scene.description.includes("garden villa landscape"));

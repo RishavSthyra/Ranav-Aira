@@ -149,6 +149,10 @@ export function startMasterplanVideoDownload(cache: MasterplanVideoCache, page: 
     running = false;
     if (cancelled || cache.getStatus().objectURL) return;
     if (cache.getStatus().error) failures++;
+    // A speculative home download may be in flight when the real player mounts.
+    // Its cancellation can stop that shared promise at the next chunk boundary;
+    // continue immediately, not after the five-second NETWORK-error retry delay.
+    if (allowed() && !cache.getStatus().error) { void run(); return; }
     if (allowed() && failures < 3) timer = setTimeout(() => { void run(); }, 5_000);
   };
   const resume = () => { if (allowed()) { failures = 0; void run(); } };

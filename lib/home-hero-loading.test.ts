@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync, statSync } from "node:fs";
 import test from "node:test";
 import { canRevealHomeHero, hasHomeVideoBuffer } from "./home-hero-loading";
-import { AIRA_HOME_VIDEO, AIRA_HOME_PREVIEW } from "./aira-home-media";
+import { AIRA_HOME_VIDEO, AIRA_HOME_PREVIEW, AIRA_HOME_PREVIEW_FALLBACK } from "./aira-home-media";
 import audit from "../data/aira-home-media.json";
 
 test("the preview is mandatory even after the video wait expires or a previous intro was seen", () => {
@@ -34,27 +34,33 @@ test("readiness requires decoded frames plus a contiguous buffer around the play
 test("home outputs match amenity encoding settings and preserve all source video frames", () => {
   assert.equal(audit.video, AIRA_HOME_VIDEO);
   assert.equal(audit.poster, AIRA_HOME_PREVIEW);
+  assert.equal(AIRA_HOME_PREVIEW_FALLBACK, AIRA_HOME_PREVIEW);
+  assert.equal(audit.source, "Ranav - Cloud Timelapse 4K.mp4");
   assert.equal(audit.encoder, "hevc_qsv");
   assert.equal(audit.preset, "veryslow");
   assert.equal(audit.icq, 34);
   assert.equal(audit.profile, "Main 10");
   assert.equal(audit.tag, "hvc1");
-  assert.equal(audit.width, 3840);
-  assert.equal(audit.height, 2160);
-  assert.equal(audit.frames, 240);
-  assert.equal(audit.frameRate, "60/1");
-  assert.equal(audit.duration, 4);
+  assert.equal(audit.width, 4096);
+  assert.equal(audit.height, 2304);
+  assert.equal(audit.frames, 450);
+  assert.equal(audit.frameRate, "30/1");
+  assert.equal(audit.duration, 15);
+  assert.equal(audit.preview.frame, 0);
   assert.equal(audit.audio, false);
   assert.equal(audit.fastStart, true);
   assert.equal(statSync(`public${AIRA_HOME_VIDEO}`).size, audit.videoBytes);
   assert.equal(statSync(`public${AIRA_HOME_PREVIEW}`).size, audit.posterBytes);
   assert(audit.videoBytes < audit.sourceBytes * .1);
 });
-test("only the real hero video preloads; no old TULA model/video or cross-page media warmups", () => {
+test("hero loading stays primary; only the current masterplan warms after the hero is ready", () => {
   const home = readFileSync("components/HomePageClient.tsx", "utf8");
   const hero = readFileSync("components/sections/HeroSection.tsx", "utf8");
   const route = readFileSync("app/page.tsx", "utf8");
-  assert.doesNotMatch(home, /warmVideo|warmMasterPlan|preloadBrochure|scheduleAmenity|forglb|FramePreload|useSigned/);
+  assert.doesNotMatch(home, /warmVideo|preloadBrochure|scheduleAmenity|forglb|FramePreload|useSigned/);
+  assert.match(home, /if \(!introComplete \|\| videoStatus === "loading"\) return/);
+  assert.match(home, /getAiraMasterplanVideoCache\(config\.masterPlanWarmupVideoKey\)/);
+  assert.match(home, /return scheduleMasterplanWarmup\(cache, \{ connection \}\)/);
   assert.doesNotMatch(route, /getPublishedDeveloperRuntimeConfig|TOWER_SELECTION|MASTER_PLAN_ORBIT_VIDEO_URL/);
   assert.match(route, /href=\{AIRA_HOME_PREVIEW\}/);
   assert.match(hero, /loading="eager" decoding="async" fetchPriority="high"/);

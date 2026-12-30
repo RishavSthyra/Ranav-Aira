@@ -38,7 +38,7 @@ test("public clubhouse metadata, previews and tiles stay on the CDN without sign
   assert(Object.values(tiles).every(url => url.startsWith(`${AIRA_CLUBHOUSE_PANO_BASE_PATH}/`)));
 });
 
-test("public AIRA exterior metadata, previews and all 128 tiles use Cloudflare without signing or local fallback", async (t) => {
+test("public AIRA exterior metadata, previews and all 128 tiles use CDN only without signing", async (t) => {
   const originalFetch = globalThis.fetch;
   const requests: string[] = [];
   const exteriorMeta: PanoMeta = {
@@ -48,10 +48,11 @@ test("public AIRA exterior metadata, previews and all 128 tiles use Cloudflare w
   };
   const folder = "exterior panos.00000";
   const base = `${AIRA_EXTERIOR_PANO_BASE_PATH}/${folder}`;
+  assert.equal(new URL(base).origin, "https://cdn.sthyra.com");
   globalThis.fetch = async input => {
     const url = String(input);
     requests.push(url);
-    assert.equal(url, `${base}/meta.json`, "Never call signing APIs or local panorama paths");
+    assert.equal(url, `${base}/meta.json`, "Never call signing APIs or the old CDN batch");
     return Response.json(exteriorMeta);
   };
   t.after(() => { globalThis.fetch = originalFetch; });
@@ -71,7 +72,7 @@ test("public AIRA exterior metadata, previews and all 128 tiles use Cloudflare w
   assert.deepEqual(requests, [`${base}/meta.json`], "Metadata remains cached; public images need no signing requests");
 });
 
-test("a CDN error is surfaced without falling back to local exterior files", async (t) => {
+test("an active exterior CDN error is surfaced without falling back locally or to an older batch", async (t) => {
   const originalFetch = globalThis.fetch;
   const requests: string[] = [];
   globalThis.fetch = async input => {

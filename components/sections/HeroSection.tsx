@@ -123,12 +123,12 @@ export default function HeroSection({
       {/* The eager AVIF stays mounted underneath playback and survives video errors. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img ref={imageRef} data-home-hero-preview src={previewSource}
-        alt="AIRA curved balconies with cascading greenery" width={3840} height={2160}
+        alt="AIRA by Ranav" width={4096} height={2304}
         loading="eager" decoding="async" fetchPriority="high"
         className="absolute inset-0 h-full w-full object-cover object-center"
         onLoad={handlePreviewLoad} onError={handlePreviewError} />
       <video ref={videoRef} data-home-hero-video src={heroVideoSrc}
-        poster={heroImageSrc} width={3840} height={2160}
+        poster={heroImageSrc} width={4096} height={2304}
         muted loop playsInline preload="auto" autoPlay={active}
         disablePictureInPicture disableRemotePlayback controls={false} aria-hidden="true"
         className={`pointer-events-none absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-500 motion-reduce:transition-none ${videoVisible && previewReady ? "opacity-100" : "opacity-0"}`}
