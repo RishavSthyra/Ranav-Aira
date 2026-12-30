@@ -114,7 +114,7 @@ test("near and far jumps use a nearby road cue, not a tiny distant horizon circl
   assert(hotspots.every(point => point.position.pitch < -10 * Math.PI / 180));
 });
 
-test("circles are additive, scoped to AIRA exterior, and use the existing locked panorama loader", () => {
+test("exterior circles remain additive and use the existing locked panorama loader", () => {
   const component = readFileSync("components/tour/ExteriorPanoWalkthrough.tsx", "utf8");
   for (const label of ["Move forward", "Move left", "Move right", "Move back"]) {
     assert(component.includes(`label="${label}"`), "Keep every existing arrow");
@@ -161,7 +161,7 @@ test("rings are horizontal ground meshes with translucent centres and no icons o
 test("shortcut points have no hover tooltips but retain accessible destination names", () => {
   const hook = readFileSync("components/tour/useExteriorJumpHotspots.ts", "utf8");
   const css = readFileSync("components/tour/ExteriorJumpHotspots.module.css", "utf8");
-  assert.match(hook, /button\.setAttribute\("aria-label", `Go to \$\{hotspot\.label\}/);
+  assert.match(hook, /button\.setAttribute\("aria-label", hotspot\.ariaLabel \?\? `Go to \$\{hotspot\.label\}/);
   assert.doesNotMatch(hook, /button\.title|setAttribute\("title"|styles\.label|role.*tooltip/);
   assert.doesNotMatch(css, /\.label\b|tooltip/);
   assert.match(hook, /createExteriorGroundRing\(hotspot\)/);

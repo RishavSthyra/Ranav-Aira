@@ -4,7 +4,7 @@ import MinimapPoiLayer from "@/components/tour/MinimapPoiLayer";
 import AiraExteriorMinimap from "@/components/tour/AiraExteriorMinimap";
 import { exteriorMinimapLocationPoint } from "@/lib/exterior-tour/minimap-projection";
 import { getPublicExteriorAssetBase } from "@/lib/exterior-tour/assets";
-import { canAutomaticallyLoadPano } from "@/lib/exterior-tour/clubhouse-assets";
+import { AIRA_CLUBHOUSE_PANO_BASE_PATH, canAutomaticallyLoadPano } from "@/lib/exterior-tour/clubhouse-assets";
 import { createExteriorRenderer } from "@/lib/exterior-tour/renderer";
 import { shouldShowExteriorPanoDevTool } from "@/lib/exterior-tour/developer-tools";
 import { AIRA_EXTERIOR_PANO_BASE_PATH } from "@/lib/exterior-tour/aira-assets";
@@ -13,6 +13,7 @@ import { useExteriorJumpHotspots } from "./useExteriorJumpHotspots";
 import { usePanoArrivalMotion } from "./usePanoArrivalMotion";
 import type { PanoArrivalPlan } from "@/lib/pano-arrival-motion";
 import { getExteriorJumpHotspots, type ExteriorJumpHotspot } from "@/lib/exterior-tour/jump-hotspots";
+import { getClubhouseRoomHotspots } from "@/lib/exterior-tour/clubhouse-room-hotspots";
 import { getAiraExteriorLocation } from "@/data/airaExteriorLocations";
 import { AIRA_EXTERIOR_ROAD_LINKS } from "@/data/airaExteriorRoadLinks";
 import { useWalkthroughHandoff } from "./useWalkthroughHandoff";
@@ -1053,6 +1054,7 @@ export default function ExteriorPanoWalkthrough({
   const exteriorPanoDevToolEnabled = shouldShowExteriorPanoDevTool();
   const tourLabel = tourVariant === "clubhouse" ? "Clubhouse" : "Exterior";
   const isAiraExterior = tourVariant === "exterior" && cdnBaseUrl === AIRA_EXTERIOR_PANO_BASE_PATH;
+  const isAiraClubhouse = tourVariant === "clubhouse" && cdnBaseUrl === AIRA_CLUBHOUSE_PANO_BASE_PATH;
   const useExteriorLayout = isAiraExterior || tourVariant === "clubhouse";
   const prioritizeVisibleTiles = isAiraExterior || tourVariant === "clubhouse";
   const tourPath = tourVariant === "clubhouse" ? "/clubhouse-walkthrough" : "/exterior-walkthrough";
@@ -2638,16 +2640,19 @@ export default function ExteriorPanoWalkthrough({
   const exteriorJumpHotspots = useMemo(() => isAiraExterior
     ? getExteriorJumpHotspots(graph, activeNodeId).map(hotspot => ({
       ...hotspot, label: getAiraExteriorLocation(graph.byId[hotspot.targetId].order).name,
-    })) : [], [isAiraExterior, graph, activeNodeId]);
+    })) : isAiraClubhouse ? getClubhouseRoomHotspots(graph, activeNodeId) : [],
+    [isAiraExterior, isAiraClubhouse, graph, activeNodeId]);
   const jumpToExteriorHotspot = useCallback(async (hotspot: ExteriorJumpHotspot) => {
-    if (!isAiraExterior || activeNodeIdRef.current !== hotspot.sourceId ||
-      !getExteriorJumpHotspots(graph, activeNodeIdRef.current).some(current => current.targetId === hotspot.targetId)) return false;
+    const currentHotspots = isAiraExterior ? getExteriorJumpHotspots(graph, activeNodeIdRef.current)
+      : isAiraClubhouse ? getClubhouseRoomHotspots(graph, activeNodeIdRef.current) : [];
+    if (activeNodeIdRef.current !== hotspot.sourceId ||
+      !currentHotspots.some(current => current.targetId === hotspot.targetId)) return false;
     setIsTrailPlaying(false);
     // Reuse the same CDN loader, history and world-heading-preserving transition as the minimap.
     return jumpToNode(hotspot.targetId, { primeNeighbors: true });
-  }, [isAiraExterior, graph, jumpToNode]);
+  }, [isAiraExterior, isAiraClubhouse, graph, jumpToNode]);
   useExteriorJumpHotspots(viewerRef, exteriorJumpHotspots,
-    isAiraExterior && hasCompletedInitialPano && hasCompletedLogoReveal && isInitialPanoReady &&
+    (isAiraExterior || isAiraClubhouse) && hasCompletedInitialPano && hasCompletedLogoReveal && isInitialPanoReady &&
       !isTransitioning && flythroughPhase === "idle" && !isAppleTouchFallbackMode,
     jumpToExteriorHotspot);
 

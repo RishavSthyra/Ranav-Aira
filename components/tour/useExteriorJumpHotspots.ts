@@ -35,7 +35,7 @@ export function useExteriorJumpHotspots(
       button.dataset.exteriorJumpSteps = String(hotspot.steps);
       button.dataset.exteriorJumpAnchor = hotspot.anchorId;
       const distance = Math.round(hotspot.distanceMetres);
-      button.setAttribute("aria-label", `Go to ${hotspot.label}, ${distance} metres along the path`);
+      button.setAttribute("aria-label", hotspot.ariaLabel ?? `Go to ${hotspot.label}, ${distance} metres along the path`);
       const ring = createExteriorGroundRing(hotspot);
       // PSV can bundle its own Three version. Use its own Vector3 instance for
       // visibility checks, which rely on instanceof rather than structural typing.
@@ -67,7 +67,7 @@ export function useExteriorJumpHotspots(
         busy = true;
         markers.forEach(marker => { marker.button.disabled = true; });
         void onJumpRef.current(hotspot).catch(error => {
-          console.warn("Exterior path shortcut could not load:", error);
+          console.warn("Walkthrough destination could not load:", error);
         }).finally(() => {
           busy = false;
           if (!disposed) markers.forEach(marker => { marker.button.disabled = false; });

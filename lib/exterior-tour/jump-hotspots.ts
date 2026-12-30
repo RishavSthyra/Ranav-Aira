@@ -20,6 +20,8 @@ export type ExteriorJumpHotspot = {
   sourceId: string;
   targetId: string;
   label: string;
+  /** Accessible destination copy for room entrances (no visible tooltip). */
+  ariaLabel?: string;
   steps: number;
   distanceMetres: number;
   /** Route stop defining the bearing; a wide gap uses a nearer point on that segment. */
