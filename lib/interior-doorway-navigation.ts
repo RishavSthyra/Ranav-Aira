@@ -16,9 +16,16 @@ export type InteriorDoorwayNavigation = {
   turnStepDegrees: number;
 };
 
-// Fail closed: a nearby camera, a side door, a wall, floor or ceiling is never
-// a reason to leave a room. Only a visually registered opening straight ahead
-// can be walked through. The same function drives the UI and the live click.
+/** Keep the calibrated opening separate from its forgiving input zone.
+ * A 15-degree arrow turn should not skip over an 8-degree doorway target.
+ * Never expand into the legacy 90-degree side/behind-camera half-plane. */
+export function getDoorwayForwardHalfWidthDegrees(link: InteriorDoorwayLink) {
+  return clamp(link.halfWidthDegrees + 16, 28, 36);
+}
+
+// Accept a forward-facing sector, not pixel-perfect aiming at the door centre.
+// Only registered openings are candidates; floor/ceiling and side/back-facing
+// views still cannot choose an unrelated nearby camera. UI and clicks agree.
 export function getDoorwayForwardLink(
   navigation: InteriorDoorwayNavigation,
   fromId: string,
@@ -28,9 +35,14 @@ export function getDoorwayForwardLink(
       Math.abs(view.pitch) > degToRad(navigation.maxPitchDegrees)) return null;
   const candidates = navigation.links.filter(link => link.fromId === fromId)
     .map(link => ({ link, error: Math.abs(wrapAngleRad(view.yaw - degToRad(link.yawDegrees))) }))
-    .filter(({ link, error }) => error <= degToRad(link.halfWidthDegrees) + 1e-8)
-    .sort((a, b) => a.error - b.error);
-  return candidates[0]?.link ?? null;
+    .filter(({ error }) => Number.isFinite(error))
+    .sort((a, b) => Math.abs(a.error - b.error) > 1e-8 ? a.error - b.error :
+      a.link.toId < b.link.toId ? -1 : a.link.toId > b.link.toId ? 1 : 0);
+  const nearest = candidates[0];
+  // Choose the closest opening BEFORE testing its input window. Otherwise a
+  // farther, wider doorway can steal a click aimed just beside a narrower door.
+  return nearest && nearest.error <= degToRad(getDoorwayForwardHalfWidthDegrees(nearest.link)) + 1e-8
+    ? nearest.link : null;
 }
 
 export function getDoorwayArrivalView(

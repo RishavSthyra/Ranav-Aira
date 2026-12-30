@@ -85,8 +85,9 @@ Type 02's additional `.00015` image is an alternate entrance capture and uses
 its already supplied frame 45. No XYZ, export frame, ID or orientation is
 invented. All 46 previews were reviewed on QA contact sheets: their room order
 and opening layout retain the existing representative tour registration.
-Room labels, the 13 primary indoor minimap dots and narrow doorway rules remain
-unchanged. The alternate entrance has a safe outgoing living-room link but no
+Room labels, the 13 primary indoor minimap dots and registered doorway directions remain
+unchanged. Forward-input tolerance is now widened as documented in
+[aira-interior-tours.md](aira-interior-tours.md). The alternate entrance has a safe outgoing living-room link but no
 duplicate plan dot. All 189 blue balcony POIs retain their separate CDN mapping.
 
 Full R2 listing verification matched **all 5,980 files and their sizes** against

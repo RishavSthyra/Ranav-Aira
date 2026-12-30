@@ -9,6 +9,7 @@ import { applyMasterPlanCameraProjection } from "./master-plan-camera-projection
 import { getAiraMasterPlanMeshIdentity } from "./master-plan-mesh-identity";
 import { readGlbNodeAnchors } from "./glb-node-anchors";
 import { pickMasterPlanApartment, resolveAiraModelApartmentIds } from "./master-plan-picking";
+import { getAiraMasterPlanConfig } from "./aira-masterplan-config";
 
 test("nearest front surface wins over a legacy-allowed rear flat; common surfaces also occlude", () => {
   const front = new Mesh(), rear = new Mesh(), common = new Mesh();
@@ -40,11 +41,14 @@ test("actual AIRA front-face rays pick visible units and copied windows retain t
     if (id) object.userData.apartmentId = id;
     meshes.push(object);
   });
-  // GLB anchors and render points agree at a 1000x scene conversion (covered
-  // precisely by aira-masterplan-config.test.ts). Use that raw camera space.
+  // This historical component-GLB regression uses its original camera space,
+  // independently of the current lightweight model/render calibration.
   scene.scale.setScalar(1000);
   scene.updateMatrixWorld(true);
-  const stop = calibration.cameraStops[0];
+  const stop = {
+    position: { x: -1535.889, y: -11258.965, z: 812.076 },
+    rotationDegrees: { x: 82.043, y: 0, z: -63.613 },
+  };
   const rotation = stop.rotationDegrees;
   const basis = new Matrix4().set(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1);
   const max = new Quaternion().setFromEuler(new Euler(rotation.x * Math.PI / 180, rotation.y * Math.PI / 180, rotation.z * Math.PI / 180, "ZYX"));
@@ -113,18 +117,19 @@ test("lightweight 60-unit GLB keeps every flat reachable under the requested per
     object.userData.apartmentId = id;
     units.push(object);
   });
-  scene.scale.setScalar(1000);
+  const config = getAiraMasterPlanConfig();
+  const transform = config.towerATransform;
+  scene.position.fromArray(transform.position);
+  scene.quaternion.fromArray(transform.quaternion);
+  scene.scale.setScalar(transform.scale);
   scene.updateMatrixWorld(true);
-  const basis = new Matrix4().set(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1);
   const cameras = calibration.cameraStops.map(stop => {
-    const rotation = stop.rotationDegrees;
-    const max = new Quaternion().setFromEuler(new Euler(rotation.x * Math.PI / 180, rotation.y * Math.PI / 180, rotation.z * Math.PI / 180, "ZYX"));
-    const horizontalFov = calibration.horizontalFovDegrees * Math.PI / 180;
+    const pose = config.frameCameras![stop.frame];
+    const horizontalFov = pose.fov * Math.PI / 180;
     const camera = new PerspectiveCamera(2 * Math.atan(Math.tan(horizontalFov / 2) / (16 / 9)) * 180 / Math.PI, 16 / 9, 100, 500000);
-    applyMasterPlanCameraProjection(camera, { fov: camera.fov, verticalTiltDegrees: calibration.verticalTiltDegrees });
-    camera.position.set(stop.position.x, stop.position.z, -stop.position.y);
-    camera.quaternion.setFromRotationMatrix(basis.clone().multiply(new Matrix4().makeRotationFromQuaternion(max)).multiply(basis.clone().invert()))
-      .multiply(new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), -Math.PI / 2));
+    applyMasterPlanCameraProjection(camera, { fov: camera.fov, verticalTiltDegrees: pose.verticalTiltDegrees });
+    camera.position.set(pose.position.x, pose.position.y, pose.position.z);
+    camera.quaternion.fromArray(pose.quaternion);
     camera.updateMatrixWorld(true);
     return camera;
   });

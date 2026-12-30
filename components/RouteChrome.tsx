@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 import QuoteRequestController from "@/components/QuoteRequestController";
 import SiteNavigation from "@/components/HomeFloatingDock";
 import MobileSiteNav from "@/components/MobileSiteNav";
-import { isAiraPanoWalkthroughPath, isExteriorWalkthroughPath } from "@/lib/site-navigation";
+import { isAiraPanoWalkthroughPath } from "@/lib/site-navigation";
 import { clearWalkthroughHandoff } from "@/lib/exterior-tour/walkthrough-handoff";
 
 export default function RouteChrome() {
@@ -18,7 +18,6 @@ export default function RouteChrome() {
   const isAmenitiesRoute = pathname === "/amenities";
   const isAreaMapRoute = pathname === "/area-map";
   const isProjectOverviewRoute = pathname === "/project-overview";
-  const isExteriorRoute = isExteriorWalkthroughPath(pathname);
   const useTopNavigation = isAiraPanoWalkthroughPath(pathname);
   const isImmersiveRoute =
     pathname === "/tower-hover-test" ||
@@ -54,11 +53,11 @@ export default function RouteChrome() {
 
   return (
     <>
-      {!isExteriorRoute ? <SiteNavigation showOverviewUtilities={isProjectOverviewRoute} /> : null}
+      {!useTopNavigation ? <SiteNavigation showOverviewUtilities={isProjectOverviewRoute} /> : null}
       <MobileSiteNav key={pathname} />
 
       <QuoteRequestController
-        mergeRouteLinks={isExteriorRoute}
+        mergeRouteLinks={useTopNavigation}
         showCta={
           !isProjectOverviewRoute && ((useTopNavigation && !shouldMergeDockIntoCta) || (!shouldMergeDockIntoCta &&
           !isAmenitiesRoute &&

@@ -16,21 +16,37 @@ const config = getAiraMasterPlanConfig();
 const point = (p: { x: number; y: number; z: number }) => new Vector3(p.x, p.y, p.z);
 const toThreeMm = (p: { x: number; y: number; z: number }) => new Vector3(p.x, p.z, -p.y);
 
-test("all four GLB node origins align to the supplied Max dummy coordinates within 0.001 mm", () => {
-  assert.deepEqual(calibration.dummyAnchors.map(anchor => anchor.name), ["dummy_1", "dummy_2", "dummy_003", "dummy_004"]);
-  assert.deepEqual(calibration.dummyAnchors[2].position, { x: 1481.534, y: -9745.257, z: 87.884 });
-  assert.deepEqual(calibration.dummyAnchors[3].position, { x: 1586.303, y: -10029.076, z: 87.884 });
+test("only dummy_01/02 align the existing GLB to the new render within 0.01 mm", () => {
+  assert.deepEqual(calibration.dummyAnchors, [
+    { name: "dummy_1", sourceName: "dummy_01", position: { x: 147.399, y: -16447.054, z: 44526.661 } },
+    { name: "dummy_2", sourceName: "dummy_02", position: { x: 1578.083, y: -5399.782, z: 44221.661 } },
+  ]);
   const transform = config.towerATransform;
   const quaternion = new Quaternion(...transform.quaternion);
   anchors.forEach((anchor, index) => {
     const actual = point(anchor).applyQuaternion(quaternion).multiplyScalar(transform.scale).add(new Vector3(...transform.position));
-    assert(actual.distanceTo(toThreeMm(calibration.dummyAnchors[index].position)) < 0.001);
+    assert(actual.distanceTo(toThreeMm(calibration.dummyAnchors[index].position)) < 0.01);
   });
-  assert(Math.abs(transform.scale - 1000) < 0.01, "GLB meter scene space is converted to Max millimeters only once");
-  assert.deepEqual(Object.values(config.towerAWorldDummies), calibration.dummyAnchors.map(anchor => {
+  assert(Math.abs(transform.scale - 39370.84708) < 0.00001,
+    "Recompute the uniform scale from the new pair, never keep the old 1000x fit");
+  const worlds = calibration.dummyAnchors.map(anchor => {
     const world = toThreeMm(anchor.position);
     return { x: world.x, y: world.y, z: world.z };
-  }), "The lower anchors are real points, not duplicates of the upper pair");
+  });
+  assert.deepEqual(Object.values(config.towerAWorldDummies), [worlds[0], worlds[1], worlds[1], worlds[0]],
+    "Legacy four-slot debug data repeats the two real anchors; dummy 3/4 never participate");
+  assert.deepEqual(config.towerBTransform, transform);
+});
+
+test("the four quarter-turn stops retain every confirmed coordinate and rotation", () => {
+  assert.equal(calibration.positionUnits, "millimeters");
+  assert.equal(calibration.rotationUnits, "degrees");
+  assert.deepEqual(calibration.cameraStops.map(({ frame, position, rotationDegrees }) => ({ frame, position, rotationDegrees })), [
+    { frame: 0, position: { x: 69762.139, y: -9276.255, z: 32104.416 }, rotationDegrees: { x: 78.917, y: 0, z: 87.069 } },
+    { frame: 90, position: { x: -31900.942, y: -74535.798, z: 31699.749 }, rotationDegrees: { x: 82.395, y: 0, z: -10.577 } },
+    { frame: 180, position: { x: -97415.719, y: 3983.653, z: 31501.337 }, rotationDegrees: { x: 82.476, y: 0, z: -95.522 } },
+    { frame: 270, position: { x: -9848.044, y: 70428.101, z: 33004.025 }, rotationDegrees: { x: 80.211, y: 0, z: 172.818 } },
+  ]);
 });
 
 test("all supplied camera positions/rotations are exact at their zero-based video stop", () => {
@@ -52,12 +68,16 @@ test("all supplied camera positions/rotations are exact at their zero-based vide
 test("360 interpolated cameras loop continuously with finite, normalized transforms", () => {
   const cameras = config.frameCameras!;
   assert.equal(cameras.length, 360);
+  const stops = calibration.cameraStops;
+  const largestQuarterTravel = Math.max(...stops.map((stop, index) =>
+    point(stop.position).distanceTo(point(stops[(index + 1) % stops.length].position))));
+  const maximumStep = largestQuarterTravel / 90 * 1.5;
   cameras.forEach((camera, index) => {
     assert(Object.values(camera.position).every(Number.isFinite));
     assert(camera.quaternion.every(Number.isFinite));
     assert(Math.abs(new Quaternion(...camera.quaternion).length() - 1) < 1e-8);
     const next = cameras[(index + 1) % cameras.length];
-    assert(point(camera.position).distanceTo(point(next.position)) < 70, "No camera position jump at the loop seam/stops");
+    assert(point(camera.position).distanceTo(point(next.position)) < maximumStep, "No camera position jump at the loop seam/stops");
     assert(new Quaternion(...camera.quaternion).angleTo(new Quaternion(...next.quaternion)) < 0.04);
   });
 });
@@ -127,17 +147,21 @@ test("manual vertical tilt preserves decimals across all cameras without changin
   assert.throws(() => getAiraMasterPlanConfig({ verticalTiltDegrees: 46 }), /vertical tilt/);
 });
 
-test("four-point calibration rejects swapped lower anchors and keeps debug offsets opt-in", () => {
-  const [a, b, c, d] = calibration.dummyAnchors.map(anchor => ({
+test("AIRA uses exactly the supplied pair and keeps debug offsets opt-in", () => {
+  const [a, b] = calibration.dummyAnchors.map(anchor => ({
     x: anchor.position.x / 1000, y: anchor.position.y / 1000, z: anchor.position.z / 1000,
   }));
   const cameraStops = calibration.cameraStops.map(stop => ({ ...stop, position: {
     x: stop.position.x / 1000, y: stop.position.y / 1000, z: stop.position.z / 1000,
   } }));
-  assert.throws(() => getOrbitPreviewMasterPlanConfig({
-    modelDummyAnchors: [anchors[0], anchors[1], anchors[2], anchors[3]],
-    maxMetersCalibration: { cameraStops, dummyAnchors: [a, b, d, c] },
-  }), /dummy alignment differs/);
+  const pairOnly = getOrbitPreviewMasterPlanConfig({
+    modelDummyAnchors: [anchors[0], anchors[1]],
+    maxMetersCalibration: { cameraStops, dummyAnchors: [a, b] },
+  });
+  assert.deepEqual(config.towerATransform, pairOnly.towerATransform);
+  const adapter = readFileSync("lib/aira-masterplan-config.ts", "utf8");
+  assert.match(adapter, /calibration\.dummyAnchors\.length !== 2/);
+  assert.doesNotMatch(adapter, /\.slice\(2\)/, "Lower GLB anchors cannot leak into the fit");
   const adjusted = getAiraMasterPlanConfig({ modelOffset: { x: 5, y: -10, z: 15 } });
   adjusted.towerATransform.position.forEach((position, index) =>
     assert(Math.abs(position - config.towerATransform.position[index] - [5, -10, 15][index]) < 1e-8));

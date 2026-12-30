@@ -15,14 +15,16 @@ test("clubhouse markers are restricted to the four supplied AIRA panoramas", () 
   }
 });
 
-test("five clubhouse exit markers link back outside without affecting other scenes", () => {
+test("the replacement lobby exit links outside without reusing V1 bearings in other rooms", () => {
   for (let frame = 0; frame < 51; frame++) {
     const node = `CLUBHOUSE_PANO_01_F${String(frame).padStart(4, "0")}`;
     const doorway = getWalkthroughDoorway(node, AIRA_CLUBHOUSE_PANO_BASE_PATH);
-    assert.equal(Boolean(doorway), [1, 2, 4, 16, 17].includes(frame));
+    assert.equal(Boolean(doorway), frame === 1);
     if (doorway) assert.equal(doorway.href, "/exterior-walkthrough");
     assert.equal(getWalkthroughDoorway(node, AIRA_EXTERIOR_PANO_BASE_PATH), undefined);
     assert.equal(getWalkthroughDoorway(node, "/clubhouse-panos-v1"), undefined);
+    assert.equal(getWalkthroughDoorway(node, "/clubhouse-panos-v2"), undefined);
+    assert.equal(getWalkthroughDoorway(node, "https://cdn.sthyra.com/RANAV/AIRA/Panos/clubhouse-panos-v1"), undefined);
   }
   assert.equal(getWalkthroughDoorway("Exterior_PANO_Spline_F0047", AIRA_EXTERIOR_PANO_BASE_PATH)?.href, "/clubhouse-walkthrough");
 });

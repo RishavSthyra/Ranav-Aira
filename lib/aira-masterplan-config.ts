@@ -19,6 +19,11 @@ type DebugOptions = Pick<OrbitPreviewOptions,
   "debugModel" | "fov" | "verticalTiltDegrees" | "modelOffset" | "modelScaleMultiplier" | "modelYawOffsetDegrees">;
 
 export function getAiraMasterPlanConfig(options: DebugOptions = {}): MasterPlanDeveloperConfig {
+  // The new render uses only dummy_01/02 (named dummy_1/2 in the existing GLB).
+  // Never silently reintroduce the GLB's lower dummy_003/004 into this fit.
+  if (calibration.dummyAnchors.length !== 2) {
+    throw new Error("AIRA masterplan calibration requires only dummy_01 and dummy_02.");
+  }
   const modelBytes = readFileSync(join(process.cwd(), "public", calibration.modelAssetKey.replace(/^local:/, "")));
   const modelDummyAnchors = readGlbNodeAnchors(modelBytes, calibration.dummyAnchors.map(anchor => anchor.name));
   const config = getOrbitPreviewMasterPlanConfig({
@@ -26,7 +31,7 @@ export function getAiraMasterPlanConfig(options: DebugOptions = {}): MasterPlanD
     fov: options.fov ?? calibration.horizontalFovDegrees,
     verticalTiltDegrees: options.verticalTiltDegrees ?? calibration.verticalTiltDegrees,
     modelAssetKey: calibration.modelAssetKey,
-    modelDummyAnchors: [modelDummyAnchors[0], modelDummyAnchors[1], ...modelDummyAnchors.slice(2)],
+    modelDummyAnchors: [modelDummyAnchors[0], modelDummyAnchors[1]],
     hotspotFrames: calibration.cameraStops.map(stop => stop.frame),
     maxMetersCalibration: {
       cameraStops: calibration.cameraStops.map(stop => ({
@@ -37,7 +42,6 @@ export function getAiraMasterPlanConfig(options: DebugOptions = {}): MasterPlanD
       dummyAnchors: [
         millimetersToMeters(calibration.dummyAnchors[0].position),
         millimetersToMeters(calibration.dummyAnchors[1].position),
-        ...calibration.dummyAnchors.slice(2).map(anchor => millimetersToMeters(anchor.position)),
       ],
     },
   });

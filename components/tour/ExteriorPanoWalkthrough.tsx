@@ -9,11 +9,15 @@ import { createExteriorRenderer } from "@/lib/exterior-tour/renderer";
 import { shouldShowExteriorPanoDevTool } from "@/lib/exterior-tour/developer-tools";
 import { AIRA_EXTERIOR_PANO_BASE_PATH } from "@/lib/exterior-tour/aira-assets";
 import { useExteriorGroundPointer } from "./useExteriorGroundPointer";
+import { useExteriorJumpHotspots } from "./useExteriorJumpHotspots";
+import { usePanoArrivalMotion } from "./usePanoArrivalMotion";
+import type { PanoArrivalPlan } from "@/lib/pano-arrival-motion";
+import { getExteriorJumpHotspots, type ExteriorJumpHotspot } from "@/lib/exterior-tour/jump-hotspots";
+import { getAiraExteriorLocation } from "@/data/airaExteriorLocations";
 import { useWalkthroughHandoff } from "./useWalkthroughHandoff";
 import { getWalkthroughHandoff, completeWalkthroughHandoff, clearWalkthroughHandoff } from "@/lib/exterior-tour/walkthrough-handoff";
 
 import { Cache, Viewer } from "@photo-sphere-viewer/core";
-import { AutorotatePlugin } from "@photo-sphere-viewer/autorotate-plugin";
 import { EquirectangularTilesAdapter } from "@photo-sphere-viewer/equirectangular-tiles-adapter";
 import "@photo-sphere-viewer/core/index.css";
 import Image from "next/image";
@@ -112,14 +116,13 @@ const EXTERIOR_APPLE_TOUCH_SPHERE_RESOLUTION = 64;
 const EXTERIOR_MIN_FOV = 36;
 const EXTERIOR_MAX_FOV = 74;
 const IOS_PREVIEW_OVERLAY_FADE_MS = 180;
-const PANO_TRANSITION_MS = 200;
+const PANO_TRANSITION_MS = 560;
 const REDUCED_MOTION_CROSSFADE_MS = 120;
 const RESOLVED_PANO_CACHE_LIMIT = 10;
 // PSV counts panorama groups, not individual tiles, and its TTL is in seconds.
 // Hundreds of groups retain gigabytes of decoded images during a long tour.
 const CACHE_MAX_ITEMS = 6;
 const CACHE_TTL_SECONDS = 60 * 10;
-const AUTOROTATE_IDLE_MS = 4000;
 const TRAIL_ADVANCE_MS = 15000;
 const DIRECTIONS: NavigationDirection[] = [
   "forward",
@@ -1044,6 +1047,7 @@ export default function ExteriorPanoWalkthrough({
   const exteriorPanoDevToolEnabled = shouldShowExteriorPanoDevTool();
   const tourLabel = tourVariant === "clubhouse" ? "Clubhouse" : "Exterior";
   const isAiraExterior = tourVariant === "exterior" && cdnBaseUrl === AIRA_EXTERIOR_PANO_BASE_PATH;
+  const useExteriorLayout = isAiraExterior || tourVariant === "clubhouse";
   const prioritizeVisibleTiles = isAiraExterior || tourVariant === "clubhouse";
   const tourPath = tourVariant === "clubhouse" ? "/clubhouse-walkthrough" : "/exterior-walkthrough";
   const [incomingHandoff] = useState(() => {
@@ -1190,11 +1194,12 @@ export default function ExteriorPanoWalkthrough({
   const walkthroughRootRef = useRef<HTMLElement | null>(null);
   const viewerHostRef = useRef<HTMLDivElement | null>(null);
   const viewerRef = useRef<Viewer | null>(null);
+  const arrivalMotion = usePanoArrivalMotion();
+  const initialArrivalPlanRef = useRef<PanoArrivalPlan | null>(null);
   useWalkthroughHandoff(viewerRef, activeNodeId, hasCompletedInitialPano && !isTransitioning, tourPath);
   useExteriorGroundPointer(viewerRef, activeNodeId,
     isInitialPanoReady && !isTransitioning && flythroughPhase === "idle", cdnBaseUrl);
   const navigationLockRef = useRef(false);
-  const autorotatePluginRef = useRef<AutorotatePlugin | null>(null);
   const trailProgressFillRef = useRef<HTMLDivElement | null>(null);
   const nodeHistoryRef = useRef<string[]>([]);
   const panoTapRef = useRef<{
@@ -1939,6 +1944,8 @@ export default function ExteriorPanoWalkthrough({
           ? clamp(degToRad(initialNode.pitch), MIN_PITCH, MAX_PITCH)
           : 0);
       const initialZoom = incomingHandoff?.arrival?.zoom ?? initialAmenity?.startingPano.viewZoom ?? DEFAULT_ZOOM;
+      const arrivalPlan = arrivalMotion.prepare({ yaw: initialYaw, pitch: initialPitch });
+      initialArrivalPlanRef.current = arrivalPlan;
       const initialPreviewFallback = buildPreviewOnlyFallback(
         initialResolved.panorama,
         initialResolved.previewUrl,
@@ -1971,18 +1978,10 @@ export default function ExteriorPanoWalkthrough({
           : {}),
         panorama: initialResolved.panorama,
         navbar: false,
-        plugins: [
-          AutorotatePlugin.withConfig({
-            autostartDelay: AUTOROTATE_IDLE_MS,
-            autostartOnIdle: true,
-            autorotateSpeed: "0.55rpm",
-            autorotatePitch: 0,
-          }),
-        ],
         touchmoveTwoFingers: false,
         mousewheelCtrlKey: false,
-        defaultYaw: initialYaw,
-        defaultPitch: initialPitch,
+        defaultYaw: arrivalPlan.start.yaw,
+        defaultPitch: arrivalPlan.start.pitch,
         defaultZoomLvl: initialZoom,
         minFov: EXTERIOR_MIN_FOV,
         maxFov: EXTERIOR_MAX_FOV,
@@ -1997,9 +1996,7 @@ export default function ExteriorPanoWalkthrough({
       });
 
       viewerRef.current = localViewer;
-      localViewer.renderer.setCustomRenderer(createExteriorRenderer);
-      autorotatePluginRef.current =
-        localViewer.getPlugin<AutorotatePlugin>(AutorotatePlugin);
+      localViewer.renderer.setCustomRenderer(renderer => arrivalMotion.createRenderer(renderer, createExteriorRenderer));
 
       localViewer.addEventListener("load-progress", ({ progress }) => {
         setLoadState(
@@ -2035,8 +2032,8 @@ export default function ExteriorPanoWalkthrough({
           void localViewer
             .setPanorama(initialPreviewFallback, {
               position: {
-                yaw: initialYaw,
-                pitch: initialPitch,
+                yaw: arrivalPlan.start.yaw,
+                pitch: arrivalPlan.start.pitch,
               },
               zoom: initialZoom,
               showLoader: false,
@@ -2092,16 +2089,16 @@ export default function ExteriorPanoWalkthrough({
 
     return () => {
       cancelled = true;
+      arrivalMotion.cancel();
+      initialArrivalPlanRef.current = null;
       if (debugViewTimer !== null) clearTimeout(debugViewTimer);
       localViewer?.destroy();
       if (viewerRef.current === localViewer) {
         viewerRef.current = null;
       }
-      if (autorotatePluginRef.current) {
-        autorotatePluginRef.current = null;
-      }
     };
   }, [
+    arrivalMotion,
     amenities,
     assetStore,
     cdnBaseUrl,
@@ -2116,6 +2113,15 @@ export default function ExteriorPanoWalkthrough({
     updateMinimapHeading,
     prioritizeVisibleTiles,
   ]);
+
+  useEffect(() => {
+    if (!hasCompletedInitialPano || !hasCompletedLogoReveal || !isInitialPanoReady) return;
+    const viewer = viewerRef.current;
+    const plan = initialArrivalPlanRef.current;
+    if (!viewer || !plan) return;
+    initialArrivalPlanRef.current = null;
+    arrivalMotion.play(viewer, plan, viewerHostRef.current ?? undefined);
+  }, [arrivalMotion, hasCompletedInitialPano, hasCompletedLogoReveal, isInitialPanoReady]);
 
   useEffect(() => {
     if (!isInitialPanoReady || !activeNode || isAppleTouchFallbackMode) {
@@ -2408,7 +2414,7 @@ export default function ExteriorPanoWalkthrough({
         );
         const targetZoom = options.viewZoom ?? DEFAULT_ZOOM;
 
-        autorotatePluginRef.current?.stop();
+        arrivalMotion.cancel();
         viewer.rotate({
           yaw: targetYaw,
           pitch: targetPitch,
@@ -2488,7 +2494,7 @@ export default function ExteriorPanoWalkthrough({
 
       const warmupProfile = getWarmupProfile(isCompactExperienceRef.current);
       navigationLockRef.current = true;
-      autorotatePluginRef.current?.stop();
+      arrivalMotion.cancel();
       setIsTransitioning(true);
       setLoadState(createLoadState("preview", "Switching panorama"));
       let flythroughRunId: number | null = null;
@@ -2511,6 +2517,7 @@ export default function ExteriorPanoWalkthrough({
                 currentPosition.yaw,
               )
             : degToRad(options.viewYawDegrees);
+        const arrivalPlan = arrivalMotion.prepare({ yaw: targetYaw, pitch: targetPitch });
 
         const targetPromise = resolvePano(targetId, {
           previewPriority: "high",
@@ -2533,17 +2540,12 @@ export default function ExteriorPanoWalkthrough({
           targetWarmupRunId,
         );
         const panoramaOptions = {
-          position: {
-            yaw: targetYaw,
-            pitch: targetPitch,
-          },
+          position: arrivalPlan.start,
           zoom: targetZoom,
           transition: {
             effect: "fade",
             rotation: false,
-            speed: prefersReducedMotionRef.current
-              ? REDUCED_MOTION_CROSSFADE_MS
-              : Math.min(warmupProfile.transitionSpeed, PANO_TRANSITION_MS),
+            speed: arrivalPlan.fadeMs,
           },
           showLoader: false,
         } as const;
@@ -2569,8 +2571,7 @@ export default function ExteriorPanoWalkthrough({
 
         if (completed !== false) {
           viewRef.current = {
-            yaw: targetYaw,
-            pitch: targetPitch,
+            ...arrivalPlan.start,
             zoom: targetZoom,
           };
           if (exteriorPanoDevToolEnabled) {
@@ -2587,6 +2588,7 @@ export default function ExteriorPanoWalkthrough({
             primePanoNavigationNeighbors(targetNode, targetYaw);
           }
           await finishFlythrough(flythroughRunId);
+          arrivalMotion.play(viewer, arrivalPlan);
 
           return true;
         }
@@ -2606,6 +2608,7 @@ export default function ExteriorPanoWalkthrough({
       }
     },
     [
+      arrivalMotion,
       beginFlythrough,
       cancelFlythrough,
       exteriorPanoDevToolEnabled,
@@ -2622,6 +2625,22 @@ export default function ExteriorPanoWalkthrough({
       startWarmupRun,
     ],
   );
+
+  const exteriorJumpHotspots = useMemo(() => isAiraExterior
+    ? getExteriorJumpHotspots(graph, activeNodeId).map(hotspot => ({
+      ...hotspot, label: getAiraExteriorLocation(graph.byId[hotspot.targetId].order).name,
+    })) : [], [isAiraExterior, graph, activeNodeId]);
+  const jumpToExteriorHotspot = useCallback(async (hotspot: ExteriorJumpHotspot) => {
+    if (!isAiraExterior || activeNodeIdRef.current !== hotspot.sourceId ||
+      !getExteriorJumpHotspots(graph, activeNodeIdRef.current).some(current => current.targetId === hotspot.targetId)) return false;
+    setIsTrailPlaying(false);
+    // Reuse the same CDN loader, history and world-heading-preserving transition as the minimap.
+    return jumpToNode(hotspot.targetId, { primeNeighbors: true });
+  }, [isAiraExterior, graph, jumpToNode]);
+  useExteriorJumpHotspots(viewerRef, exteriorJumpHotspots,
+    isAiraExterior && hasCompletedInitialPano && hasCompletedLogoReveal && isInitialPanoReady &&
+      !isTransitioning && flythroughPhase === "idle" && !isAppleTouchFallbackMode,
+    jumpToExteriorHotspot);
 
   const jumpToAmenity = useCallback(
     (amenity: ExteriorAmenity) => {
@@ -2854,7 +2873,7 @@ export default function ExteriorPanoWalkthrough({
 
       const warmupProfile = getWarmupProfile(isCompactExperienceRef.current);
       navigationLockRef.current = true;
-      autorotatePluginRef.current?.stop();
+      arrivalMotion.cancel();
       setIsTransitioning(true);
       setLoadState(createLoadState("preview", "Switching panorama"));
 
@@ -2883,6 +2902,7 @@ export default function ExteriorPanoWalkthrough({
             candidate.node,
             currentPosition.yaw,
           );
+          const arrivalPlan = arrivalMotion.prepare({ yaw: targetYaw, pitch: targetPitch });
           let target: ResolvedPano;
           let flythroughRunId: number | null = null;
 
@@ -2925,17 +2945,12 @@ export default function ExteriorPanoWalkthrough({
 
           try {
             const panoramaOptions = {
-              position: {
-                yaw: targetYaw,
-                pitch: targetPitch,
-              },
+              position: arrivalPlan.start,
               zoom: targetZoom,
               transition: {
                 effect: "fade",
                 rotation: false,
-                speed: prefersReducedMotionRef.current
-                  ? REDUCED_MOTION_CROSSFADE_MS
-                  : Math.min(warmupProfile.transitionSpeed, PANO_TRANSITION_MS),
+                speed: arrivalPlan.fadeMs,
               },
               showLoader: false,
             } as const;
@@ -2950,8 +2965,7 @@ export default function ExteriorPanoWalkthrough({
             }
 
             viewRef.current = {
-              yaw: targetYaw,
-              pitch: targetPitch,
+              ...arrivalPlan.start,
               zoom: targetZoom,
             };
             if (exteriorPanoDevToolEnabled) {
@@ -2964,6 +2978,7 @@ export default function ExteriorPanoWalkthrough({
               setActiveNodeId(targetId);
             });
             await finishFlythrough(flythroughRunId);
+            arrivalMotion.play(viewer, arrivalPlan);
             navigated = true;
             break;
           } catch (previewTransitionError) {
@@ -2982,26 +2997,13 @@ export default function ExteriorPanoWalkthrough({
             }
 
             try {
-              const targetYaw = preserveViewYawBetweenNodes(
-                fromNode,
-                candidate.node,
-                currentPosition.yaw,
-              );
               const completed = await viewer.setPanorama(fallbackPanorama, {
-                position: {
-                  yaw: targetYaw,
-                  pitch: targetPitch,
-                },
+                position: arrivalPlan.start,
                 zoom: targetZoom,
                 transition: {
                   effect: "fade",
                   rotation: false,
-                  speed: prefersReducedMotionRef.current
-                    ? REDUCED_MOTION_CROSSFADE_MS
-                    : Math.min(
-                        warmupProfile.transitionSpeed,
-                        PANO_TRANSITION_MS,
-                      ),
+                  speed: arrivalPlan.fadeMs,
                 },
                 showLoader: false,
               });
@@ -3012,8 +3014,7 @@ export default function ExteriorPanoWalkthrough({
               }
 
               viewRef.current = {
-                yaw: targetYaw,
-                pitch: targetPitch,
+                ...arrivalPlan.start,
                 zoom: targetZoom,
               };
               if (exteriorPanoDevToolEnabled) {
@@ -3026,6 +3027,7 @@ export default function ExteriorPanoWalkthrough({
                 setActiveNodeId(targetId);
               });
               await finishFlythrough(flythroughRunId);
+              arrivalMotion.play(viewer, arrivalPlan);
               navigated = true;
               break;
             } catch (fallbackTransitionError) {
@@ -3057,6 +3059,7 @@ export default function ExteriorPanoWalkthrough({
       }
     },
     [
+      arrivalMotion,
       beginFlythrough,
       cancelFlythrough,
       exteriorPanoDevToolEnabled,
@@ -3181,7 +3184,6 @@ export default function ExteriorPanoWalkthrough({
       }
 
       event.preventDefault();
-      autorotatePluginRef.current?.stop();
 
       const position = viewer.getPosition();
       const nextView = {
@@ -3215,7 +3217,7 @@ export default function ExteriorPanoWalkthrough({
 
   useEffect(() => {
     if (
-      isAiraExterior ||
+      useExteriorLayout ||
       !isTrailPlaying ||
       !activeNode ||
       graph.order.length < 2 ||
@@ -3277,7 +3279,7 @@ export default function ExteriorPanoWalkthrough({
   }, [
     activeNode,
     graph.order.length,
-    isAiraExterior,
+    useExteriorLayout,
     isTransitioning,
     isTrailPlaying,
     jumpToNode,
@@ -3289,7 +3291,6 @@ export default function ExteriorPanoWalkthrough({
     setIsTrailPlaying((current) => {
       const next = !current;
       if (!next) {
-        autorotatePluginRef.current?.stop();
         resetTrailProgress();
       }
       return next;
@@ -3418,6 +3419,7 @@ export default function ExteriorPanoWalkthrough({
       aria-label={title}
       data-exterior-navigation-ready={hasCompletedInitialPano && hasCompletedLogoReveal}
       data-exterior-pano-node={activeNode.id}
+      data-walkthrough-layout={useExteriorLayout ? "exterior" : "legacy"}
       className={`relative isolate h-full min-h-[100svh] w-full overflow-hidden rounded-none border border-white/10 bg-[linear-gradient(180deg,#040608_0%,#05070a_50%,#040608_100%)] text-white shadow-[0_30px_80px_rgba(0,0,0,0.35)] md:min-h-0 md:rounded-[2.25rem] ${className ?? ""}`}
     >
       <AnimatePresence initial={false}>
@@ -3618,9 +3620,9 @@ export default function ExteriorPanoWalkthrough({
         </div>
       </div>
 
-      <div className={`pointer-events-auto absolute right-3 top-1/2 z-20 -translate-y-1/2 sm:right-5 ${isAiraExterior ? "lg:bottom-[max(1rem,env(safe-area-inset-bottom))] lg:left-1/2 lg:right-auto lg:top-auto lg:-translate-x-1/2 lg:translate-y-0" : ""}`}>
+      <div className={`pointer-events-auto absolute right-3 top-1/2 z-20 -translate-y-1/2 sm:right-5 ${useExteriorLayout ? "lg:bottom-[max(1rem,env(safe-area-inset-bottom))] lg:left-1/2 lg:right-auto lg:top-auto lg:-translate-x-1/2 lg:translate-y-0" : ""}`}>
         <div
-          className={`walkthrough-direction-rail flex flex-col items-center gap-1.5 rounded-full p-1.5 sm:gap-2 sm:p-2 ${isAiraExterior ? "lg:flex-row" : ""} ${PREMIUM_PANEL_SURFACE}`}
+          className={`walkthrough-direction-rail flex flex-col items-center gap-1.5 rounded-full p-1.5 sm:gap-2 sm:p-2 ${useExteriorLayout ? "lg:flex-row" : ""} ${PREMIUM_PANEL_SURFACE}`}
         >
           <ArrowButton
             icon={ArrowUp}
@@ -3737,14 +3739,15 @@ export default function ExteriorPanoWalkthrough({
         </div>
       ) : null}
 
-      <div className="pointer-events-none absolute bottom-6 left-5 z-30 hidden w-[19rem] lg:block 2xl:left-7 2xl:w-[20rem]">
+      <div data-walkthrough-location-shell
+        className="pointer-events-none absolute bottom-6 left-5 z-30 hidden w-[19rem] lg:block 2xl:left-7 2xl:w-[20rem]">
         <CurrentAmenityPanel
           name={activeAmenity?.name ?? "Exterior Trail"}
           description={activeAmenityDescription}
         />
       </div>
 
-      {!isAiraExterior ? <div className="pointer-events-none absolute inset-x-0 bottom-[92px] z-30 hidden justify-end px-3 pl-[clamp(4.5rem,20vw,6.25rem)] lg:flex sm:pl-[6rem] sm:pr-4 md:justify-center md:px-3">
+      {!useExteriorLayout ? <div className="pointer-events-none absolute inset-x-0 bottom-[92px] z-30 hidden justify-end px-3 pl-[clamp(4.5rem,20vw,6.25rem)] lg:flex sm:pl-[6rem] sm:pr-4 md:justify-center md:px-3">
         <div
           className={`${uiFont.className} pointer-events-auto flex h-[3.75rem] w-[min(40rem,calc(100vw-clamp(5rem,22vw,6.75rem)))] items-center gap-3 rounded-full px-3 text-white sm:w-[min(40rem,calc(100vw-6rem))] sm:px-4 md:w-[min(40rem,calc(100vw-1.5rem))] ${PREMIUM_PANEL_SURFACE}`}
         >

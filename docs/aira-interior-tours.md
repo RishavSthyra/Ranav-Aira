@@ -93,17 +93,27 @@ non-AIRA tour. Original XYZ and yaw exports remain untouched.
 
 The previous 90-degree half-plane/distance scoring could choose a room nearly
 sideways while the camera faced a wall. Some inferred plan links also bypassed
-the actual rendered openings. AIRA now fails closed: forward only moves inside
-an explicitly registered 8-20-degree opening, with the camera within 30 degrees
-of eye level. Looking at a wall, mirror, ceiling, floor or closed door does not
-pick the nearest alternative. The click rechecks the live camera, not just the
-throttled button state. Hidden VirtualTour arrows have no legacy link bypass.
+the actual rendered openings. The physical/render-local registrations still
+have 8-20-degree half-widths, but the 30 December usability update gives them a
+separate forgiving input sector: `clamp(halfWidth + 16, 28, 36)` degrees on each
+side. You can look generally toward an opening instead of aiming at its centre.
+Normal upward/downward glances up to 45 degrees are accepted; floor/ceiling
+views and doors at the side or behind the camera remain blocked.
+
+The nearest registered doorway is selected before checking its input window.
+A farther, wider door cannot steal a click just outside the nearer door's
+window. Adjacent kitchen/bedroom and bathroom/bedroom openings choose the
+closest heading; equivalent seam headings and exact ties behave consistently.
+There is no unrestricted nearest-camera fallback. The same resolver drives
+the control state, live click, walk-intent recheck and prefetch. Hidden VirtualTour
+arrows have no legacy link bypass. Camera XYZ, door centres, links and POIs are
+unchanged; no arrival turn, auto-aim or forced zoom is added.
 
 Left/right turn the camera 15 degrees in the same panorama. Back turns around
 180 degrees. They never choose another room. Minimap dots are intentional
 direct jumps and use a useful default view of the chosen room.
 Walking uses a visually registered arrival yaw instead of unrelated export
-headings, retaining the user's small look offset. Prefetch uses these same views.
+headings, retaining the user's look offset. Prefetch uses these same views.
 
 Audited corrections include living -> kitchen at -13 degrees (the narrow
 opening LEFT of the projecting wall), master entrance -> dining, dining ->

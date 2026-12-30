@@ -8,7 +8,7 @@ import { buildAiraInteriorPanoData } from "./aira-interior-pano-data";
 import { buildWalkthroughHref, getWalkthroughTour } from "./walkthrough";
 import { buildInteriorTourGraph } from "./interior-balcony-graph";
 import { getConnectedNavigationCandidates, getNavigationPairKey } from "./interior-navigation";
-import { getDoorwayArrivalView, getDoorwayForwardLink, getDoorwayTurnYaw } from "./interior-doorway-navigation";
+import { getDoorwayArrivalView, getDoorwayForwardLink, getDoorwayForwardHalfWidthDegrees, getDoorwayTurnYaw } from "./interior-doorway-navigation";
 import { degToRad, wrapAngleRad } from "./exterior-tour/math";
 import doorwayRegistration from "../data/aira-interior-navigation.json";
 import { PanoAssetStore } from "./exterior-tour/pano";
@@ -121,6 +121,9 @@ test("all five interiors follow rendered kitchen, bedroom and bathroom openings,
     const at = (frame: number, yaw: number, pitch = 0) => getDoorwayForwardLink(data.doorwayNavigation,
       id(frame), { yaw: degToRad(yaw), pitch: degToRad(pitch) });
     assert.equal(at(1, -13)?.toId, id(2), "The narrow opening left of the kitchen wall goes to Kitchen");
+    for (const yaw of [-40, -26, 0, 8, 14])
+      assert.equal(at(1, yaw)?.toId, id(2), "Looking generally toward the kitchen no longer requires an exact aim");
+    assert.equal(at(1, 0, -40)?.toId, id(2), "A normal downward glance should not disable walking");
     assert.equal(at(1, 43)?.toId, id(6), "The different door on its right goes to Master bedroom");
     assert.equal(at(2, -147)?.toId, id(1), "Kitchen exits through its open passage");
     assert.equal(at(4, 160)?.toId, id(6), "Approach the master-bedroom doorway without leaving sideways");
@@ -131,7 +134,7 @@ test("all five interiors follow rendered kitchen, bedroom and bathroom openings,
     assert.equal(at(12, -174)?.toId, id(11), "Common bathroom returns to corridor, not Bedroom 3");
     assert.equal(at(13, -174)?.toId, id(11));
     assert.equal(data.labels[id(3)], "Kitchen alternate view");
-    for (const [frame, yaw] of [[1,0],[1,-40],[2,-90],[2,90],[4,0],[6,90],[8,90],[9,0],[10,0],[11,70],[12,-90],[13,90]]) {
+    for (const [frame, yaw] of [[1,-55],[2,-90],[2,90],[4,0],[6,90],[8,90],[9,0],[10,0],[11,70],[12,-90],[13,90]]) {
       if (frame >= data.config.furnishedNodes.length) continue;
       assert.equal(at(frame, yaw), null, `${unit}, render ${frame}: facing a wall/mirror/closed door at ${yaw}`);
     }
@@ -141,7 +144,7 @@ test("all five interiors follow rendered kitchen, bedroom and bathroom openings,
   }
 });
 
-test("every audited opening is reachable, narrow and fail-closed through a complete 360-degree sweep", () => {
+test("all five interiors have forgiving forward sectors while side/behind-camera views stay blocked", () => {
   for (const stack of catalog.stacks) {
     const { doorwayNavigation: navigation, config } = build(stack.sourceUnit);
     const ids = new Set(config.furnishedNodes.map(node => node.id));
@@ -157,8 +160,11 @@ test("every audited opening is reachable, narrow and fail-closed through a compl
         const result = getDoorwayForwardLink(navigation, node.id, { yaw: degToRad(degrees), pitch: 0 });
         if (!result) continue;
         const difference = Math.abs(wrapAngleRad(degToRad(degrees - result.yawDegrees)));
-        assert(difference <= degToRad(result.halfWidthDegrees) + 1e-8, "No side/behind-door fallback");
-        assert(difference < degToRad(21), "Never reuse the legacy 90-degree half-plane policy");
+        assert(difference <= degToRad(getDoorwayForwardHalfWidthDegrees(result)) + 1e-8, "Stay within the forgiving forward sector");
+        assert(difference <= degToRad(36) + 1e-8, "Never reuse the legacy 90-degree half-plane policy");
+        const nearest = Math.min(...navigation.links.filter(link => link.fromId === node.id)
+          .map(link => Math.abs(wrapAngleRad(degToRad(degrees - link.yawDegrees)))));
+        assert(Math.abs(difference - nearest) < 1e-8, "Do not jump to a farther doorway instead of the one being faced");
       }
     }
     const visited = new Set<string>();

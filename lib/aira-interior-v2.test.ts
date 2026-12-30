@@ -101,7 +101,8 @@ test("unit 05's corridor, bathroom and Bedroom 3 are reachable only at their ren
   assert.equal(getDoorwayForwardLink(tour.doorwayNavigation, tour.config.furnishedNodes[1].id,
     { yaw: degToRad(169), pitch: 0 })?.toId, tour.config.furnishedNodes[11].id);
   assert.equal(getDoorwayForwardLink(tour.doorwayNavigation, tour.config.furnishedNodes[1].id,
-    { yaw: 0, pitch: 0 }), null);
+    { yaw: 0, pitch: 0 })?.toId, tour.config.furnishedNodes[2].id,
+    "Kitchen accepts the same forward direction without aiming at precisely -13 degrees");
 });
 
 test("the 17th unit-05 entrance alternative reuses a supplied camera without inventing frame 31", () => {

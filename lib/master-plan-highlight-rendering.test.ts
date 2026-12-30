@@ -1,11 +1,12 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { DoubleSide, EqualDepth, Euler, FrontSide, LessEqualDepth, Matrix4, Mesh, PerspectiveCamera, Quaternion, Raycaster, Vector2, Vector3 } from "three";
+import { DoubleSide, EqualDepth, FrontSide, LessEqualDepth, Mesh, PerspectiveCamera, Raycaster, Vector2 } from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import calibration from "../data/aira-masterplan-calibration.json";
 import { applyMasterPlanCameraProjection } from "./master-plan-camera-projection";
 import { createMasterPlanHighlightFillMaterial, createMasterPlanOcclusionMaterial, getAiraMasterPlanCanvasDpr } from "./master-plan-highlight-rendering";
+import { getAiraMasterPlanConfig } from "./aira-masterplan-config";
 
 test("AIRA writes all building depths before transparent highlights, without painting the video", () => {
   const material = createMasterPlanOcclusionMaterial(true);
@@ -73,18 +74,19 @@ test("the supplied AIRA facade winding supports front-only highlights at all fou
     object.material = proxy;
     meshes.push(object);
   });
-  scene.scale.setScalar(1000);
+  const config = getAiraMasterPlanConfig();
+  const transform = config.towerATransform;
+  scene.position.fromArray(transform.position);
+  scene.quaternion.fromArray(transform.quaternion);
+  scene.scale.setScalar(transform.scale);
   scene.updateMatrixWorld(true);
-  const basis = new Matrix4().set(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1);
   const raycaster = new Raycaster();
   for (const stop of calibration.cameraStops) {
-    const r = stop.rotationDegrees;
-    const maxRotation = new Quaternion().setFromEuler(new Euler(r.x * Math.PI / 180, r.y * Math.PI / 180, r.z * Math.PI / 180, "ZYX"));
-    const camera = new PerspectiveCamera(2 * Math.atan(Math.tan(calibration.horizontalFovDegrees * Math.PI / 360) / (16 / 9)) * 180 / Math.PI, 16 / 9, 100, 500000);
-    applyMasterPlanCameraProjection(camera, { fov: camera.fov, verticalTiltDegrees: calibration.verticalTiltDegrees });
-    camera.position.set(stop.position.x, stop.position.z, -stop.position.y);
-    camera.quaternion.setFromRotationMatrix(basis.clone().multiply(new Matrix4().makeRotationFromQuaternion(maxRotation)).multiply(basis.clone().invert()))
-      .multiply(new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), -Math.PI / 2));
+    const pose = config.frameCameras![stop.frame];
+    const camera = new PerspectiveCamera(2 * Math.atan(Math.tan(pose.fov * Math.PI / 360) / (16 / 9)) * 180 / Math.PI, 16 / 9, 100, 500000);
+    applyMasterPlanCameraProjection(camera, { fov: camera.fov, verticalTiltDegrees: pose.verticalTiltDegrees });
+    camera.position.set(pose.position.x, pose.position.y, pose.position.z);
+    camera.quaternion.fromArray(pose.quaternion);
     camera.updateMatrixWorld(true);
     let checked = 0;
     for (let y = -0.8; y <= 0.8; y += 0.08) for (let x = -0.4; x <= 0.4; x += 0.04) {

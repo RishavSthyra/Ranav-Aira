@@ -3,7 +3,7 @@ import { clamp, wrapAngleRad } from "@/lib/exterior-tour/math";
 import { AIRA_CLUBHOUSE_PANO_BASE_PATH } from "./clubhouse-assets";
 import { AIRA_EXTERIOR_PANO_BASE_PATH } from "./aira-assets";
 import { AIRA_INTERIOR_PANO_BASE_PATH, AIRA_INTERIOR_V2_PANO_BASE_PATH } from "@/lib/aira-interior-assets";
-import { AIRA_BALCONY_PANO_BASE_PATH } from "@/lib/aira-balcony-assets";
+import { AIRA_BALCONY_PANO_BASE_PATH, isPublicAiraBalconyAsset } from "@/lib/aira-balcony-assets";
 import {
   getSignedAssetUrl,
   getSignedAssetUrls,
@@ -26,7 +26,7 @@ const publicPanoPrefixes = [AIRA_CLUBHOUSE_PANO_BASE_PATH, AIRA_EXTERIOR_PANO_BA
   .map(base => `${base}/`);
 
 function isPublicPanoAsset(assetPath: string) {
-  return publicPanoPrefixes.some(prefix => assetPath.startsWith(prefix));
+  return isPublicAiraBalconyAsset(assetPath) || publicPanoPrefixes.some(prefix => assetPath.startsWith(prefix));
 }
 
 function ensureTrailingSlash(value: string) {

@@ -1,5 +1,8 @@
 # AIRA floor-specific balcony panoramas
 
+> Historical V1 record below. The active 30 December replacement batch and
+> verified cloud-only delivery are documented in [aira-balcony-v2.md](aira-balcony-v2.md).
+
 All 189 supplied PNGs in `final-189-panoramas` were matched exactly against the
 user's `Unit-camera-index.csv`, copied unchanged to
 `data/aira-balcony-camera-index.csv`. The original CSV and PNGs are untouched.

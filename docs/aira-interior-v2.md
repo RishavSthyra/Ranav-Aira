@@ -45,10 +45,14 @@ the signing helper and panorama asset store; it never needs the private Worker.
 All 17 unit-04 views and the initial 11 unit-05 views were reviewed on QA contact
 sheets under `output/aira-interior-v2`; the six new unit-05 previews were also
 inspected individually. They show the same room/doorway layout as the previously
-registered representative interiors. The existing render-local narrow-doorway headings are
+registered representative interiors. The existing render-local doorway headings are
 retained only when both endpoint images are present. They are not inferred from
 camera proximity. This review does not certify the renders against the actual
 architectural layouts of every floor.
+
+The current forgiving forward-input sectors are documented in
+[aira-interior-tours.md](aira-interior-tours.md); they do not change these camera
+or doorway registrations.
 
 Unit 05 is no longer marked pending. Its actual image order is entrance, living,
 kitchen, alternate kitchen, master bedroom, master bathroom, master approach,

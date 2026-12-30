@@ -1,6 +1,8 @@
 "use client";
 import { buildInteriorTourGraph, isUnitBalconyNode } from "@/lib/interior-balcony-graph";
 import { installBalconyViewLimits } from "@/lib/install-balcony-view-limits";
+import { usePanoArrivalMotion } from "./usePanoArrivalMotion";
+import type { PanoArrivalPlan } from "@/lib/pano-arrival-motion";
 
 import { Viewer, events as viewerEvents, type Position } from "@photo-sphere-viewer/core";
 import "@photo-sphere-viewer/core/index.css";
@@ -1275,6 +1277,8 @@ export default function InteriorPanoWalkthrough({
   const [isSlowNetwork, setIsSlowNetwork] = useState(false);
   const [isMobileTouchViewport, setIsMobileTouchViewport] = useState(false);
   const viewerHostRef = useRef<HTMLDivElement | null>(null);
+  const arrivalMotion = usePanoArrivalMotion();
+  const pendingArrivalRef = useRef<{ nodeId: string; plan: PanoArrivalPlan; reveal: boolean } | null>(null);
   const sectionRef = useRef<HTMLElement | null>(null);
   const viewerProfileRef = useRef({ moveSpeed: 2, moveInertia: 0.92, transitionSpeed: 650 });
   const bindingsRef = useRef<ViewerBindings | null>(null);
@@ -1696,6 +1700,8 @@ export default function InteriorPanoWalkthrough({
         (turningViewRef.current || getDoorwayForwardLink(doorwayNavigation,
           sourceNode?.id ?? "", currentPosition)?.toId !== targetId)) return;
 
+    arrivalMotion.cancel();
+
     navigationInFlightRef.current = true;
     warmupRunRef.current += 1;
     setIsTransitioning(true);
@@ -1720,22 +1726,28 @@ export default function InteriorPanoWalkthrough({
         : null;
     pendingNodeViewRef.current = targetPosition;
     const balconyBoundary = isUnitBalconyNode(targetId) || isUnitBalconyNode(sourceNode?.id ?? "");
+    const arrivalPlan = arrivalMotion.prepare(targetPosition ?? currentPosition, { allowTravel: !balconyBoundary });
+    pendingArrivalRef.current = { nodeId: targetId, plan: arrivalPlan, reveal: balconyBoundary };
 
     try {
       const completed = await virtualTour.setCurrentNode(targetId, {
         effect: balconyBoundary ? "none" : "fade",
         showLoader: false,
-        speed: interiorNodeTransitionSpeed,
-        rotation: !balconyBoundary && !targetPosition,
-        rotateTo: targetPosition ?? undefined,
+        speed: arrivalPlan.fadeMs,
+        rotation: false,
+        rotateTo: arrivalPlan.start,
         zoomTo: targetPosition ? bindings.viewer.getZoomLevel() : undefined,
       });
 
       if (completed === false) {
+        arrivalMotion.cancel();
+        pendingArrivalRef.current = null;
         pendingNodeViewRef.current = null;
         setIsTransitioning(false);
       }
     } catch (error) {
+      arrivalMotion.cancel();
+      pendingArrivalRef.current = null;
       console.error("Failed to change interior pano node:", error);
       pendingNodeViewRef.current = null;
       setViewerError(`Failed to load ${getRoomLabel(targetNode.imageFilename, targetNode.id)}.`);
@@ -1744,8 +1756,8 @@ export default function InteriorPanoWalkthrough({
       navigationInFlightRef.current = false;
     }
   }, [
+    arrivalMotion,
     graph.byId,
-    interiorNodeTransitionSpeed,
     isTransitioning,
     preserveViewDirection,
     doorwayNavigation,
@@ -1760,6 +1772,7 @@ export default function InteriorPanoWalkthrough({
       const viewer = bindingsRef.current?.viewer;
       const source = graph.byId[activeNodeIdRef.current];
       if (!viewer || !source) return;
+      arrivalMotion.cancel();
       if (doorwayNavigation) {
         if (navigationInFlightRef.current || turningViewRef.current || isTransitioning) return;
         const position = viewer.getPosition();
@@ -1793,7 +1806,7 @@ export default function InteriorPanoWalkthrough({
 
       await goToNode(target.id);
     },
-    [additionalNavigationPairs, blockedNavigationPairKeys, doorwayNavigation, goToNode, graph, isTransitioning, navigationYawOverrides, panoOnly, maxDirectionAngle],
+    [arrivalMotion, additionalNavigationPairs, blockedNavigationPairKeys, doorwayNavigation, goToNode, graph, isTransitioning, navigationYawOverrides, panoOnly, maxDirectionAngle],
   );
 
   useEffect(() => {
@@ -2182,6 +2195,9 @@ export default function InteriorPanoWalkthrough({
       setViewerError(null);
       viewerHostRef.current.replaceChildren();
       const profile = viewerProfileRef.current;
+      const initialView = doorwayNavigation?.defaultViews[startNodeId] ?? { yaw: 0, pitch: 0 };
+      const initialArrivalPlan = arrivalMotion.prepare(initialView, { allowTravel: false });
+      pendingArrivalRef.current = { nodeId: startNodeId, plan: initialArrivalPlan, reveal: true };
 
       const viewer = new Viewer({
         container: viewerHostRef.current,
@@ -2194,8 +2210,8 @@ export default function InteriorPanoWalkthrough({
         navbar: false,
         touchmoveTwoFingers: false,
         mousewheelCtrlKey: false,
-        defaultYaw: doorwayNavigation?.defaultViews[startNodeId]?.yaw ?? "0deg",
-        defaultPitch: doorwayNavigation?.defaultViews[startNodeId]?.pitch ?? 0,
+        defaultYaw: initialArrivalPlan.start.yaw,
+        defaultPitch: initialArrivalPlan.start.pitch,
         defaultZoomLvl: DEFAULT_ZOOM,
         minFov: INTERIOR_MIN_FOV,
         maxFov: INTERIOR_MAX_FOV,
@@ -2222,29 +2238,48 @@ export default function InteriorPanoWalkthrough({
               return buildTourNode(node, { preferTiles: true });
             },
             preload: false,
-            transitionOptions: (to, from) => ({
-              // Avoid blending an unrestricted indoor camera across balcony glass.
-              effect: isUnitBalconyNode(to.id) || isUnitBalconyNode(from?.id ?? "") ? "none" : "fade",
-              showLoader: false,
-              speed: viewerProfileRef.current.transitionSpeed,
-              rotation: !isUnitBalconyNode(to.id) && !isUnitBalconyNode(from?.id ?? ""),
-              ...(isUnitBalconyNode(to.id) ? { rotateTo: { yaw: 0, pitch: 0 } } : {}),
-            }),
+            transitionOptions: (to, from) => {
+              const balconyBoundary = isUnitBalconyNode(to.id) || isUnitBalconyNode(from?.id ?? "");
+              let arrival = pendingArrivalRef.current;
+              if (arrival?.nodeId !== to.id) {
+                const position = viewer.getPosition();
+                const fromNode = from ? graph.byId[from.id] : undefined;
+                const toNode = graph.byId[to.id];
+                const target = isUnitBalconyNode(to.id) ? { yaw: 0, pitch: 0 }
+                  : doorwayNavigation?.defaultViews[to.id] ?? (fromNode && toNode && preserveViewDirection
+                    ? { yaw: preserveViewYawBetweenNodes(fromNode, toNode, position.yaw), pitch: position.pitch }
+                    : position);
+                const plan = arrivalMotion.prepare(target, { allowTravel: !balconyBoundary });
+                arrival = { nodeId: to.id, plan, reveal: balconyBoundary };
+                pendingArrivalRef.current = arrival;
+              }
+              return {
+                // Do not blend unrestricted indoor views across balcony glass.
+                // Reveal the constrained image itself instead, without turning it.
+                effect: balconyBoundary ? "none" : "fade",
+                showLoader: false,
+                speed: arrival.plan.fadeMs,
+                rotation: false,
+                rotateTo: arrival.plan.start,
+              };
+            },
             linksOnCompass: false,
           }),
         ],
       });
       ownedViewer = viewer;
+      viewer.renderer.setCustomRenderer(renderer => arrivalMotion.createRenderer(renderer));
 
       const virtualTour = viewer.getPlugin<VirtualTourPlugin>(VirtualTourPlugin);
       const detachBalconyLimits = installBalconyViewLimits(viewer);
       const handleNodeChanged = ({ node }: { node: VirtualTourNode }) => {
         if (disposed) return;
         const pendingNodeView = pendingNodeViewRef.current;
-        if (pendingNodeView) {
+        const arrival = pendingArrivalRef.current;
+        if (pendingNodeView && arrival?.nodeId !== node.id) {
           viewer.rotate(pendingNodeView);
-          pendingNodeViewRef.current = null;
         }
+        pendingNodeViewRef.current = null;
         syncNodeMarkers(viewer, node.id);
         activeNodeIdRef.current = node.id;
         currentNodeIdRef.current = node.id;
@@ -2254,9 +2289,15 @@ export default function InteriorPanoWalkthrough({
         setReadyPanoramaVersion((version) => version + 1);
         setViewerError(null);
         setIsTransitioning(false);
+        if (arrival?.nodeId === node.id) {
+          pendingArrivalRef.current = null;
+          arrivalMotion.play(viewer, arrival.plan, arrival.reveal ? viewerHostRef.current ?? undefined : undefined);
+        }
       };
       const handlePanoramaError = () => {
         if (disposed) return;
+        arrivalMotion.cancel();
+        pendingArrivalRef.current = null;
         navigationInFlightRef.current = false;
         setViewerError("Panorama failed to load.");
         setIsTransitioning(false);
@@ -2298,7 +2339,7 @@ export default function InteriorPanoWalkthrough({
       };
 
       bindingsRef.current = { viewer };
-      await virtualTour.setCurrentNode(startNodeId, { effect: "none", rotation: false });
+      await virtualTour.setCurrentNode(startNodeId, { effect: "none", rotation: false, rotateTo: initialArrivalPlan.start });
     };
 
     initTimer = globalThis.setTimeout(() => {
@@ -2313,6 +2354,8 @@ export default function InteriorPanoWalkthrough({
 
     return () => {
       disposed = true;
+      arrivalMotion.cancel();
+      pendingArrivalRef.current = null;
       if (initTimer) {
         globalThis.clearTimeout(initTimer);
       }
@@ -2326,10 +2369,12 @@ export default function InteriorPanoWalkthrough({
       }
     };
   }, [
+    arrivalMotion,
     buildTourNode,
     graph,
     syncNodeMarkers,
     doorwayNavigation,
+    preserveViewDirection,
     viewStore,
   ]);
 

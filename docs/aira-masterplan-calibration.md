@@ -20,28 +20,28 @@ All four supplied stop transforms are exact. Intermediate camera positions
 use the existing closed Catmull-Rom interpolation and rotations use slerp;
 these are interpolations, not a supplied per-frame camera export.
 
-All four GLB node origins, including their parent transforms, are read and paired
-with the supplied render points. The new export names its lower anchors
-`dummy_003` and `dummy_004` (not `dummy_3` / `dummy_4`).
+The 2026-12-30 calibration uses **only `dummy_01` and `dummy_02`**. Their node
+names in the unchanged GLB are `dummy_1` and `dummy_2`; `sourceName` in the JSON
+records the render names. Node origins include every parent transform.
+The GLB's `dummy_003` and `dummy_004` are deliberately excluded from mapping.
 
-| Node | Supplied Max coordinates (mm), X / Y / Z | Fitted error (mm) |
+| Render / GLB node | Supplied Max coordinates (mm), X / Y / Z | Alignment error (mm) |
 | --- | --- | --- |
-| `dummy_1` | 444.126 / -9969.618 / 1120.817 | 0.000286 |
-| `dummy_2` | 541.521 / -10235.265 / 1113.070 | 0.000327 |
-| `dummy_003` | 1481.534 / -9745.257 / 87.884 | 0.000216 |
-| `dummy_004` | 1586.303 / -10029.076 / 87.884 | 0.000229 |
+| `dummy_01` / `dummy_1` | 147.399 / -16447.054 / 44526.661 | <0.000001 |
+| `dummy_02` / `dummy_2` | 1578.083 / -5399.782 / 44221.661 | 0.006258 |
 
-A shared least-squares translation, upright yaw and uniform scale uses every
-correspondence. The scale is 999.9997679 (GLB meters to supplied millimeters),
-with maximum error 0.0003275 mm and RMS error 0.0002683 mm. No shear, per-unit
-distortion or camera-pose adjustment is introduced. Missing anchors, mismatched
-correspondences and fit errors above 0.01 mm fail explicitly. Other routes retain
-their historical two-anchor transform. Debug markers show all four actual points
-(mint, yellow, purple, blue), including the lower pair, rather than duplicates.
+The existing two-point transform derives upright yaw and uniform scale from the
+pair's ground-plane direction and separation, then translates the first anchor
+exactly. Its new scale is **39370.84707999**, not the previous 1000x conversion.
+The second point's residual is vertical and below 0.01 mm. No shear, per-unit
+distortion or camera-pose adjustment is introduced. The AIRA adapter rejects any
+anchor count other than two. The legacy four-slot debug structure repeats the
+same pair; its third/fourth slots do not introduce additional mapping anchors.
+Other routes retain their existing calibration behavior.
 
 These residuals verify coordinate agreement to the precision of the supplied
 numbers, not physical survey accuracy or pixel-perfect video registration.
-The existing FOV and interpolated in-between camera path still apply; four model
+The existing FOV and interpolated in-between camera path still apply; two model
 points alone cannot verify the render lens, crop or full per-frame camera path.
 
 The corrected export contains **60 explicitly named unit meshes**,
@@ -83,8 +83,8 @@ same picker: a disallowed closest hit returns no flat, rather than searching
 behind it. An empty/blocked click cannot fall back to a stale hovered flat.
 The earlier component-level GLB's copied-window/floor-height
 workaround remains available for legacy assets only. Explicit `Floor_*_Unit_*`
-names bypass it. The first two dummy origins are unchanged; the lower pair adds
-independent correspondences while the supplied camera poses are retained.
+names bypass it. The GLB itself is unchanged; only the supplied camera poses and
+two render-anchor coordinates have been replaced.
 
 ## Highlight rendering
 
@@ -103,10 +103,11 @@ anti-aliasing. Reload after changing the MSAA setting: the WebGL context must be
 created again. This smooths raster edges; it does not add curve detail absent
 from the supplied lightweight GLB or change the camera/video calibration.
 
-Live Chrome checks after a full reload covered selected fills for 301, 504, 503
+Earlier live Chrome checks after a full reload covered selected fills for 301, 504, 503
 and 702 at scrub frames 1, 91, 181 and 271. The renderer is shared with hover
 and filter fills. Tests verify the depth/culling/material policies and the
-actual model's front-face winding from every camera stop.
+actual model's front-face winding from every camera stop. The new calibration has
+automated geometry/raycast verification, not a new live-browser visual inspection.
 
 In development, `?orbitDebug=1` shows the model overlay. Existing `orbitFov`,
 `modelX`, `modelY`, `modelZ`, `modelScale`, and `modelYaw` diagnostic overrides
@@ -115,7 +116,8 @@ still work. They do not change production calibration.
 ## Manual vertical perspective tilt
 
 Edit `verticalTiltDegrees` in `data/aira-masterplan-calibration.json` to keep a
-manual adjustment. It defaults to **0** (the existing projection). Start with
+manual adjustment. Its current saved value is **11**, retained from the previous
+calibration; **0** is neutral. For small refinements, start with
 `0.05`, try `-0.05` if it moves the wrong way, then refine in `0.01` or smaller
 steps. Decimals are retained without rounding. Save and refresh to apply.
 
@@ -141,18 +143,18 @@ the prior projection exactly. No extra interface controls are added.
 
 ```powershell
 node scripts/test-aira-masterplan-mapping.mjs
-node node_modules/tsx/dist/cli.mjs --test lib/master-plan-highlight-rendering.test.ts lib/master-plan-highlight-transform.test.ts
+node node_modules/tsx/dist/cli.mjs --test lib/master-plan-highlight-transform.test.ts
 node node_modules/tsx/dist/cli.mjs --test lib/master-plan-camera-projection.test.ts
-node node_modules/tsx/dist/cli.mjs --test lib/master-plan-anchor-calibration.test.ts lib/master-plan-mesh-identity.test.ts lib/master-plan-hotspots.test.ts lib/master-plan-picking.test.ts
+node node_modules/tsx/dist/cli.mjs --test lib/master-plan-anchor-calibration.test.ts lib/master-plan-mesh-identity.test.ts lib/master-plan-hotspots.test.ts
 ```
 
 The config test runner bundles the server-only code with Next's empty server
-marker for Node tests. It checks the actual GLB anchors, source camera angles,
-360-frame continuity, stop indexing and legacy-route defaults. The four-dummy
-export was inspected against the CDN video at scrub frames 1, 181 and 271. At
-181 all four separate markers were visible, including both lower markers.
-The normal non-debug view was restored and unit 703's tooltip/green highlight
-was checked live. The previous export had also been checked on front stacks
-701 and 705. The original component export's inferred stack labels are not reused.
-The corrected GLB tests also verify all 60 exact identities and that every
-unit can be picked from at least one of the four calibrated orbit stops.
+marker for Node tests. It covers the current config, picking and highlight
+rendering tests with a shared ESM Three instance (matching GLTFLoader). It checks
+the actual two GLB anchors, exact confirmed source coordinates and camera angles,
+360-frame continuity, stop indexing and legacy-route defaults. Geometry tests use
+the actual runtime model transform rather than assuming the old 1000x scale.
+They also verify all 60 exact identities and that every unit can be picked from
+at least one of the four newly calibrated orbit stops, with the existing per-view
+restrictions and front-surface occlusion intact. The original component export's
+inferred stack labels are not reused.

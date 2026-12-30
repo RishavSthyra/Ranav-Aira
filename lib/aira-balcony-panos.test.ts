@@ -3,8 +3,9 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import manifest from "../data/aira-balcony-panos.json";
+import replacement from "../data/aira-balcony-panos-v2.json";
 import { getAiraBalconies, getAiraBalconyHref, getAiraBalconyPlanPoints } from "./aira-balcony-catalog";
-import { AIRA_BALCONY_PANO_BASE_PATH, isPublicAiraBalconyAsset } from "./aira-balcony-assets";
+import { AIRA_BALCONY_PANO_BASE_PATH, AIRA_BALCONY_LEGACY_CDN_BASE_PATH, AIRA_BALCONY_V2_CDN_BASE_PATH, isPublicAiraBalconyAsset } from "./aira-balcony-assets";
 import { withAiraBalconies } from "./aira-balcony-panos";
 import { getAiraInteriorStack } from "./aira-interior-catalog";
 import { buildAiraInteriorPanoData } from "./aira-interior-pano-data";
@@ -44,7 +45,7 @@ test("all 60 actual plans have every indexed blue POI, with first-floor exceptio
   let views = 0;
   for (const unit of apartments) {
     const points = getAiraBalconyPlanPoints(unit.flatNumber, unit.specificationGroup!);
-    const expected = (unit.floor === 1 ? [1, 2, 4, 3, 3] : [3, 2, 4, 3, 4])[Number(unit.flatNumber.slice(-2)) - 1];
+    const expected = (unit.floor === 1 ? [2, 2, 4, 3, 3] : [3, 2, 4, 3, 4])[Number(unit.flatNumber.slice(-2)) - 1];
     assert.equal(points.length, expected, unit.flatNumber);
     assert.equal(points.length, getAiraBalconies(unit.flatNumber).length);
     for (const point of points) {
@@ -55,7 +56,7 @@ test("all 60 actual plans have every indexed blue POI, with first-floor exceptio
     }
     views += points.length;
   }
-  assert.equal(views, 189);
+  assert.equal(views, 190);
   assert.throws(() => getAiraBalconyHref("102", "013"), /does not belong/);
   assert.deepEqual(getAiraBalconies("__proto__"), []);
   assert.deepEqual(getAiraBalconies("1301"), []);
@@ -70,7 +71,9 @@ test("balconies use only their own floor-specific media and do not change indoor
     assert.equal(tour.minimap.image.src, apartment.floorPlanPreviewImage);
     const graph = buildInteriorTourGraph([...tour.config.furnishedNodes, ...tour.config.balconyNodes]);
     for (const node of tour.config.balconyNodes) {
-      assert(node.image_filename.includes(`_UNIT${apartment.flatNumber}_`));
+      const entry = tour.balconyEntries.find(entry => entry.id === node.id)!;
+      assert.equal(entry.unit, apartment.flatNumber);
+      assert(node.image_filename.includes(`_UNIT${entry.sourceUnit}_`));
       assert(node.image_filename.startsWith(`AIRA_F${String(apartment.floor).padStart(2, "0")}_`));
       assert.deepEqual(graph.byId[node.id].neighbors, []);
       assert(tour.minimap.visibleNodeIds.includes(node.id));
@@ -82,18 +85,45 @@ test("balconies use only their own floor-specific media and do not change indoor
   }
 });
 
-test("balconies are CDN-only in development and production with no local override or filesystem dependency", () => {
+test("the replacement batch is CDN-only in development and production without local file dependencies", () => {
   const server = readFileSync("lib/server/aira-interior-panos.ts", "utf8");
   assert.doesNotMatch(server, /NODE_ENV|AIRA_BALCONY_LOCAL|node:fs|public\/aira-balcony-panos/);
+  assert.equal(AIRA_BALCONY_PANO_BASE_PATH, AIRA_BALCONY_V2_CDN_BASE_PATH);
   const assets = readFileSync("lib/aira-balcony-assets.ts", "utf8");
-  assert.doesNotMatch(assets, /LOCAL_BASE_PATH|=\s*["']\/aira-balcony/);
+  assert.doesNotMatch(assets, /NODE_ENV|process\.env|["']\/aira-balcony-panos/);
   const extension = readFileSync("lib/aira-balcony-panos.ts", "utf8");
   assert.match(extension, /balconyPanoBasePath: AIRA_BALCONY_PANO_BASE_PATH/);
   assert.doesNotMatch(extension, /assetBasePath|process\.env|node:fs/);
   assert.equal(build("405").tour.config.balconyPanoBasePath, AIRA_BALCONY_PANO_BASE_PATH);
 });
 
-test("unit 05 uses all 17 new CDN indoor views on all floors while keeping its exact CDN balconies", () => {
+test("all replacements preserve camera ownership and exact source stems, including explicit floor-11/12 aliases", () => {
+  const previous = new Map(manifest.panoramas.map(pano => [pano.camera, pano]));
+  assert.equal(replacement.panoramas.length, 190);
+  assert.equal(new Set(replacement.panoramas.map(pano => pano.camera)).size, 190);
+  assert.equal(new Set(replacement.panoramas.map(pano => pano.panoId)).size, 190);
+  assert.equal(replacement.panoramas.filter(pano => pano.renderVersion === 2).length, 188);
+  assert.equal(replacement.source.unitAliases.length, 32);
+  for (const pano of replacement.panoramas) {
+    const old = previous.get(pano.camera);
+    if (old) assert.deepEqual([pano.unit, pano.floor, pano.direction, pano.slot], [old.unit, old.floor, old.direction, old.slot]);
+    else assert.deepEqual([pano.camera, pano.unit, pano.floor, pano.slot], ["001", "101", 1, 0]);
+    assert.equal(pano.panoId, pano.file.replace(/\.png$/, ""));
+    assert(pano.file.includes(`_UNIT${pano.sourceUnit}_`));
+    assert.equal(pano.slot * 12 + pano.floor, Number(pano.camera));
+    assert.equal(Math.floor(Number(pano.unit) / 100), pano.floor);
+    assert.equal(Number(pano.unit) % 100, Number(pano.sourceUnit) % 100);
+    if (pano.sourceUnit !== pano.unit) assert([11, 12].includes(pano.floor));
+  }
+  const retained = replacement.panoramas.filter(pano => pano.renderVersion === 1);
+  assert.deepEqual(retained.map(pano => [pano.unit, pano.camera]), [["102", "037"], ["103", "049"]]);
+  for (const pano of retained) assert.equal(pano.file, previous.get(pano.camera)!.file);
+  assert.equal(getAiraBalconyPlanPoints("101", "AIRA-01-F1").find(pano => pano.camera === "001")!.slot, 0);
+  assert.equal(getAiraBalconies("2001").length, 0, "Do not create a fictitious floor 20");
+  assert.equal(getAiraBalconies("3001").length, 0, "Do not create a fictitious floor 30");
+});
+
+test("unit 05 keeps all 17 CDN indoor views and its own CDN replacement balconies", () => {
   for (let floor = 1; floor <= 12; floor++) {
     const { tour, source } = build(`${floor}05`);
     assert.equal(tour.interiorPending, false);
@@ -139,6 +169,28 @@ test("public balcony metadata, previews and all tile URLs bypass private signing
   assert.equal(Object.keys(tiles).length, 128);
   assert(Object.values(tiles).every(url => url.startsWith(base + "/tiles/")));
   assert.equal(requests, 1);
+});
+
+test("both explicit CDN roots stay public, while local and similar private prefixes are not CDN assets", async () => {
+  for (const root of [AIRA_BALCONY_PANO_BASE_PATH, AIRA_BALCONY_LEGACY_CDN_BASE_PATH, AIRA_BALCONY_V2_CDN_BASE_PATH]) {
+    const asset = `${root}/AIRA_F01_UNIT101_LEFT-ENTRY_CAM001_360/preview.jpg`;
+    assert(isPublicAiraBalconyAsset(asset));
+    assert.equal(await getSignedAssetUrl(asset), asset);
+    assert(!isPublicAiraBalconyAsset(`${root}-private/file.jpg`));
+  }
+  assert(!isPublicAiraBalconyAsset("https://cdn.sthyra.com/RANAV/AIRA/Panos/other-private/file.jpg"));
+  assert(!isPublicAiraBalconyAsset("/aira-balcony-panos-v2/preview.jpg"));
+});
+
+test("a missing replacement fails at the CDN without substituting a local file or old camera render", async context => {
+  const urls: string[] = [];
+  context.mock.method(globalThis, "fetch", async (input: unknown) => {
+    urls.push(String(input)); return new Response(null, { status: 404 });
+  });
+  const pano = getAiraBalconies("101").find(pano => pano.camera === "001")!;
+  const store = new PanoAssetStore(AIRA_BALCONY_PANO_BASE_PATH);
+  await assert.rejects(store.getPanorama(pano.panoId, true), /Failed to load pano meta/);
+  assert.deepEqual(urls, [`${AIRA_BALCONY_PANO_BASE_PATH}/${pano.panoId}/meta.json`]);
 });
 
 test("blue floor-plan links stay outside the enlarge button and track the image in both plan views", () => {

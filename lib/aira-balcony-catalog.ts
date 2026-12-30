@@ -1,4 +1,4 @@
-import manifest from "@/data/aira-balcony-panos.json";
+import manifest from "@/data/aira-balcony-panos-v2.json";
 import registration from "@/data/aira-balcony-plan-points.json";
 
 export type AiraBalcony = (typeof manifest.panoramas)[number];

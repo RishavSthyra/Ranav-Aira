@@ -29,12 +29,12 @@ test("public clubhouse metadata, previews and tiles stay on the CDN without sign
   };
   t.after(() => { globalThis.fetch = originalFetch; });
   const store = new PanoAssetStore(AIRA_CLUBHOUSE_PANO_BASE_PATH);
-  const resolved = await store.getPanorama('CLUBHOUSE PANO.00000');
+  const resolved = await store.getPanorama('CLUBHOUSE 01.00001');
   assert.equal(requested.length, 1);
-  assert.equal(resolved.previewUrl, `${AIRA_CLUBHOUSE_PANO_BASE_PATH}/CLUBHOUSE PANO.00000/preview.jpg`);
+  assert.equal(resolved.previewUrl, `${AIRA_CLUBHOUSE_PANO_BASE_PATH}/CLUBHOUSE 01.00001/preview.jpg`);
   assert.notEqual(typeof resolved.panorama, 'string');
   if (typeof resolved.panorama !== 'string') assert(resolved.panorama.tileUrl(1, 0)?.startsWith(AIRA_CLUBHOUSE_PANO_BASE_PATH));
-  const tiles = await store.getSignedTileUrlMap('CLUBHOUSE PANO.00000', meta);
+  const tiles = await store.getSignedTileUrlMap('CLUBHOUSE 01.00001', meta);
   assert(Object.values(tiles).every(url => url.startsWith(`${AIRA_CLUBHOUSE_PANO_BASE_PATH}/`)));
 });
 

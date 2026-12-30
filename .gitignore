@@ -29,6 +29,9 @@
 /public/exterior-panos-v1/
 /public/exterior-panos-v2/
 /public/clubhouse-panos-v1/
+# Replacement clubhouse lobby originals and generated R2 upload copy
+/CLUBHOUSE NEW LOBBY PANO/
+/public/clubhouse-panos-v2/
 /Interior Panos 12k/
 /public/Interior Panos 12k/
 # Updated 12K unit 04/05 source renders and temporary local tiled delivery
@@ -45,6 +48,7 @@
 # Floor-specific balcony originals and generated R2 upload copies
 /final-189-panoramas/
 /public/aira-balcony-panos-v1/
+/public/aira-balcony-panos-v2/
 
 # Offline video/model sources, not used by the active website
 /public/AIRA_360_4K_30fps.mp4

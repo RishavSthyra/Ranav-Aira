@@ -19,11 +19,9 @@ const CLUBHOUSE_ENTRANCES: Record<string, GroundPointerPosition> = {
 };
 
 const CLUBHOUSE_EXITS: Record<string, GroundPointerPosition> = {
+  // The replacement entrance preview still shows this glass doorway behind the
+  // camera. V1 bearings at frames 2/4/16/17 do not apply to the new lobby layout.
   CLUBHOUSE_PANO_01_F0001: { yawDegrees: 179, pitchDegrees: -38.5, distanceMetres: 4 },
-  CLUBHOUSE_PANO_01_F0002: { yawDegrees: -105.3, pitchDegrees: -30.42, distanceMetres: 5 },
-  CLUBHOUSE_PANO_01_F0004: { yawDegrees: 76.5, pitchDegrees: -26.1, distanceMetres: 6 },
-  CLUBHOUSE_PANO_01_F0016: { yawDegrees: 176, pitchDegrees: -22.5, distanceMetres: 7 },
-  CLUBHOUSE_PANO_01_F0017: { yawDegrees: 176.4, pitchDegrees: -16.2, distanceMetres: 8 },
 };
 
 export function getWalkthroughDoorway(nodeId: string, assetBasePath: string) {

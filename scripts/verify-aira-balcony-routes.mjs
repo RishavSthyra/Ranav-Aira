@@ -2,8 +2,9 @@ import assert from "node:assert/strict";
 import fs from "node:fs/promises";
 
 // HTTP/SSR integration checks, not a substitute for browser/WebGL interaction QA.
-const manifest = JSON.parse(await fs.readFile("data/aira-balcony-panos.json", "utf8"));
+const manifest = JSON.parse(await fs.readFile("data/aira-balcony-panos-v2.json", "utf8"));
 const origin = process.env.AIRA_TEST_ORIGIN ?? "http://localhost:3000";
+const assetBase = process.env.AIRA_BALCONY_TEST_BASE ?? "https://cdn.sthyra.com/RANAV/AIRA/Panos/aira-balcony-panos-v2";
 const units = [...new Set(manifest.panoramas.map(pano => pano.unit))];
 const routes = [
   ...units.map(unit => ({ unit })),
@@ -20,14 +21,14 @@ for (let start = 0; start < routes.length; start += 4) {
     assert(html.includes(`data-aira-interior-unit="${unit}"`), `${params}: wrong/missing residence`);
     assert(!html.includes('id="__next_error__"'), `${params}: error boundary`);
     const serialized = html.replaceAll('\\"', '"');
-    assert(serialized.includes('"balconyPanoBasePath":"https://cdn.sthyra.com/RANAV/AIRA/Panos/aira-balcony-panos-v1"'),
-      `${params}: balcony config is not CDN-only`);
-    assert(!serialized.includes('"balconyPanoBasePath":"/aira-balcony-panos-v1"'), `${params}: local balcony config leaked`);
+    assert(serialized.includes(`"balconyPanoBasePath":"${assetBase}"`),
+      `${params}: incorrect balcony asset root`);
+    assert(!/"balconyPanoBasePath":"\/aira-balcony-panos-v[12]"/.test(serialized), `${params}: local balcony config leaked`);
     if (pano) {
       assert(html.includes(pano.panoId), `${params}: selected panorama missing`);
       assert(html.includes(`unit_balcony_aira_${unit}_cam${pano.camera}`), `${params}: selected node missing`);
-      assert(html.includes(`https://cdn.sthyra.com/RANAV/AIRA/Panos/aira-balcony-panos-v1/${pano.panoId}/preview.jpg`),
-        `${params}: CDN preview preload missing`);
+      assert(html.includes(`${assetBase}/${pano.panoId}/preview.jpg`),
+        `${params}: selected preview preload missing`);
     }
     done++;
   }));

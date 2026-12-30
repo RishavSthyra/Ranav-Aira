@@ -280,8 +280,8 @@ function buildMaxMetersFrameCameras(
 }
 
 function buildModelTransform(options: OrbitPreviewOptions) {
-  // Keep the historical two-point path unchanged on other routes. AIRA's
-  // four-point export uses every correspondence, including the lower pair.
+  // Explicit multi-anchor exports use every supplied correspondence. Two-anchor
+  // calibrations (including the current AIRA render) use only their own pair below.
   if (options.modelDummyAnchors && options.maxMetersCalibration &&
       (options.modelDummyAnchors.length > 2 || options.maxMetersCalibration.dummyAnchors.length > 2)) {
     const worldAnchors = options.maxMetersCalibration.dummyAnchors.map(maxMetersToThreeMillimeters);

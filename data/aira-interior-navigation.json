@@ -3,7 +3,7 @@
   "registration": "Manually reviewed the original full equirectangular previews and all 62 old views, plus the new unit 04/05 sets supplied in 12k, including the six added unit-05 views 11-16. Both new sets have 17 views and retain the same render-local doorway layout. Unit-05 views 11-13 show corridor, common bathroom and Bedroom 3; 14-16 are entrance alternatives. Links use visible openings, not world-coordinate proximity. Unit-05 view 16 reuses the existing entrance coordinate because its export ends at frame 30.",
   "angleConvention": "yawDegrees = (previewX / previewWidth - 0.5) * 360. Forward only; left/right turn in place, back turns around.",
   "turnStepDegrees": 15,
-  "maxPitchDegrees": 30,
+  "maxPitchDegrees": 45,
   "alternateFrames": [3,14,15,16],
   "defaultYawDegrees": [0,0,30,-110,70,25,-105,90,-55,-120,0,-12,-40,-90,0,0,0],
   "links": [
