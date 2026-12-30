@@ -1,0 +1,1956 @@
+[
+  {
+    "poi": {
+      "id": 301,
+      "name": "Glentree Academy, Whitefield",
+      "category": "school",
+      "lng": 77.735116,
+      "lat": 12.965633,
+      "distanceLabel": "1.7 km",
+      "timeLabel": "~3 min",
+      "image": "/images/poi/aira-glentree-whitefield.avif",
+      "imageCredit": "Glentree Academy",
+      "imageSource": "https://www.glentreeacademy.com/glentree-whitefield"
+    },
+    "source": {
+      "id": 301,
+      "name": "Glentree Academy, Whitefield",
+      "category": "school",
+      "lat": 12.965633,
+      "lng": 77.735116,
+      "filename": "aira-glentree-whitefield.avif",
+      "locationSource": "https://mapcarta.com/W1302227093",
+      "sourcePage": "https://www.glentreeacademy.com/glentree-whitefield",
+      "sourceImage": "https://www.glentreeacademy.com/wp-content/uploads/2025/05/glentree-academy-whitefield.jpg",
+      "credit": "Glentree Academy",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 302,
+      "name": "Whitefield Global School",
+      "category": "school",
+      "lng": 77.7575294,
+      "lat": 12.9827067,
+      "distanceLabel": "3.3 km",
+      "timeLabel": "~4 min",
+      "image": "/images/poi/aira-whitefield-global-school.avif",
+      "imageCredit": "Whitefield Global School / Ezyschooling",
+      "imageSource": "https://ezyschooling.com/school/whitefield-global-school-whitefield-bangalore-bengaluru/photos"
+    },
+    "source": {
+      "id": 302,
+      "name": "Whitefield Global School",
+      "category": "school",
+      "lat": 12.9827067,
+      "lng": 77.7575294,
+      "filename": "aira-whitefield-global-school.avif",
+      "locationSource": "https://mldl-cms.m-devsecops.com/web/residential/mahindra-blossom",
+      "sourcePage": "https://ezyschooling.com/school/whitefield-global-school-whitefield-bangalore-bengaluru/photos",
+      "sourceImage": "https://d3bat55ebwjhsf.cloudfront.net/schools/cover/user_root_user%40ezy.com/asdfearfsdx.jpg",
+      "credit": "Whitefield Global School / Ezyschooling",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 303,
+      "name": "CMR Institute of Technology",
+      "category": "school",
+      "lng": 77.71236,
+      "lat": 12.96657,
+      "distanceLabel": "5.6 km",
+      "timeLabel": "~7 min",
+      "image": "/images/poi/aira-cmr-institute.avif",
+      "imageCredit": "CMR Institute of Technology",
+      "imageSource": "https://www.cmrit.ac.in/"
+    },
+    "source": {
+      "id": 303,
+      "name": "CMR Institute of Technology",
+      "category": "school",
+      "lat": 12.96657,
+      "lng": 77.71236,
+      "filename": "aira-cmr-institute.avif",
+      "locationSource": "https://mapcarta.com/W122691466",
+      "sourcePage": "https://www.cmrit.ac.in/",
+      "sourceImage": "https://www.cmrit.ac.in/wp-content/uploads/2021/06/why-cmr-it-01.jpg",
+      "credit": "CMR Institute of Technology",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 304,
+      "name": "MVJ College of Engineering",
+      "category": "school",
+      "lng": 77.7621191,
+      "lat": 12.983822,
+      "distanceLabel": "4.2 km",
+      "timeLabel": "~6 min",
+      "image": "/images/poi/aira-mvj-college.avif",
+      "imageCredit": "MVJ College of Engineering",
+      "imageSource": "https://mvjce.edu.in/"
+    },
+    "source": {
+      "id": 304,
+      "name": "MVJ College of Engineering",
+      "category": "school",
+      "lat": 12.983822,
+      "lng": 77.7621191,
+      "filename": "aira-mvj-college.avif",
+      "locationSource": "https://mldl-cms.m-devsecops.com/web/residential/mahindra-blossom",
+      "sourcePage": "https://mvjce.edu.in/",
+      "sourceImage": "https://mvjce.edu.in/wp-content/uploads/2025/03/ce-building.webp",
+      "credit": "MVJ College of Engineering",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 305,
+      "name": "Manipal Hospital, Varthur Road",
+      "category": "hospital",
+      "lng": 77.745384,
+      "lat": 12.958246,
+      "distanceLabel": "2.0 km",
+      "timeLabel": "~3 min",
+      "image": "/images/poi/aira-manipal-varthur.avif",
+      "imageCredit": "Manipal Hospitals",
+      "imageSource": "https://www.manipalhospitals.com/whitefield/hospitals/"
+    },
+    "source": {
+      "id": 305,
+      "name": "Manipal Hospital, Varthur Road",
+      "category": "hospital",
+      "lat": 12.958246,
+      "lng": 77.745384,
+      "filename": "aira-manipal-varthur.avif",
+      "locationSource": "https://www.manipalhospitals.com/varthurroad/about-us/",
+      "sourcePage": "https://www.manipalhospitals.com/whitefield/hospitals/",
+      "sourceImage": "https://www.manipalhospitals.com/uploads/hospitals/best-multi-speciality-hospital-in-varthur.png",
+      "credit": "Manipal Hospitals",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 306,
+      "name": "Manipal Hospital, Whitefield",
+      "category": "hospital",
+      "lng": 77.728652,
+      "lat": 12.988369,
+      "distanceLabel": "4.4 km",
+      "timeLabel": "~6 min",
+      "image": "/images/poi/aira-manipal-whitefield.avif",
+      "imageCredit": "Manipal Hospitals",
+      "imageSource": "https://www.manipalhospitals.com/whitefield/hospitals/"
+    },
+    "source": {
+      "id": 306,
+      "name": "Manipal Hospital, Whitefield",
+      "category": "hospital",
+      "lat": 12.988369,
+      "lng": 77.728652,
+      "filename": "aira-manipal-whitefield.avif",
+      "locationSource": "https://www.manipalhospitals.com/whitefield/about-us/",
+      "sourcePage": "https://www.manipalhospitals.com/whitefield/hospitals/",
+      "sourceImage": "https://www.manipalhospitals.com/uploads/hospitals/best-multi-speciality-hospital-in-whitefield.png",
+      "credit": "Manipal Hospitals",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 307,
+      "name": "Vydehi Hospital",
+      "category": "hospital",
+      "lng": 77.730372,
+      "lat": 12.976723,
+      "distanceLabel": "2.8 km",
+      "timeLabel": "~5 min",
+      "image": "/images/poi/aira-vydehi-hospital.avif",
+      "imageCredit": "SlowPhoton · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vydehi_Hospital.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 307,
+      "name": "Vydehi Hospital",
+      "category": "hospital",
+      "lat": 12.976723,
+      "lng": 77.730372,
+      "filename": "aira-vydehi-hospital.avif",
+      "locationSource": "https://mapcarta.com/W494678981",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Vydehi_Hospital.jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/3/35/Vydehi_Hospital.jpg",
+      "credit": "SlowPhoton · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checkedOn": "2026-12-22"
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 308,
+      "name": "Sri Sathya Sai Institute of Higher Medical Sciences",
+      "category": "hospital",
+      "lng": 77.7301704,
+      "lat": 12.9815822,
+      "distanceLabel": "3.2 km",
+      "timeLabel": "~5 min",
+      "image": "/images/poi/aira-sathya-sai-hospital.avif",
+      "imageCredit": "SSSIHMS Whitefield",
+      "imageSource": "https://whitefield.sssihms.org/about-hospital/"
+    },
+    "source": {
+      "id": 308,
+      "name": "Sri Sathya Sai Institute of Higher Medical Sciences",
+      "category": "hospital",
+      "lat": 12.9815822,
+      "lng": 77.7301704,
+      "filename": "aira-sathya-sai-hospital.avif",
+      "locationSource": "https://mldl-cms.m-devsecops.com/web/residential/mahindra-blossom",
+      "sourcePage": "https://whitefield.sssihms.org/about-hospital/",
+      "sourceImage": "https://whitefield.sssihms.org/wp-content/uploads/sites/4/2015/04/aerial3.jpg",
+      "credit": "SSSIHMS Whitefield",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 309,
+      "name": "Nexus Whitefield",
+      "category": "mall",
+      "lng": 77.74795,
+      "lat": 12.9597,
+      "distanceLabel": "2.2 km",
+      "timeLabel": "~3 min",
+      "image": "/images/poi/aira-nexus-whitefield.avif",
+      "imageCredit": "Nexus Select Trust",
+      "imageSource": "https://www.nexusselecttrust.com/nexus-whitefield"
+    },
+    "source": {
+      "id": 309,
+      "name": "Nexus Whitefield",
+      "category": "mall",
+      "lat": 12.9597,
+      "lng": 77.74795,
+      "filename": "aira-nexus-whitefield.avif",
+      "locationSource": "https://mapcarta.com/W99178891",
+      "sourcePage": "https://www.nexusselecttrust.com/nexus-whitefield",
+      "sourceImage": "https://www.nexusselecttrust.com/resources/assets/images/nexus-whitefield/exterior/exterior1.jpg",
+      "credit": "Nexus Select Trust",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 310,
+      "name": "Nexus Shantiniketan",
+      "category": "mall",
+      "lng": 77.7281659,
+      "lat": 12.9896823,
+      "distanceLabel": "4.7 km",
+      "timeLabel": "~7 min",
+      "image": "/images/poi/aira-nexus-shantiniketan.avif",
+      "imageCredit": "Nexus Select Trust",
+      "imageSource": "https://www.nexusselecttrust.com/nexus-shantiniketan"
+    },
+    "source": {
+      "id": 310,
+      "name": "Nexus Shantiniketan",
+      "category": "mall",
+      "lat": 12.9896823,
+      "lng": 77.7281659,
+      "filename": "aira-nexus-shantiniketan.avif",
+      "locationSource": "https://mldl-cms.m-devsecops.com/web/residential/mahindra-blossom",
+      "sourcePage": "https://www.nexusselecttrust.com/nexus-shantiniketan",
+      "sourceImage": "https://www.nexusselecttrust.com/resources/assets/images/nexus-shantiniketan/exterior/exterior1.jpg",
+      "credit": "Nexus Select Trust",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 311,
+      "name": "Phoenix Marketcity, Whitefield Road",
+      "category": "mall",
+      "lng": 77.69635,
+      "lat": 12.995854,
+      "distanceLabel": "8.3 km",
+      "timeLabel": "~11 min",
+      "image": "/images/poi/aira-phoenix-marketcity.avif",
+      "imageCredit": "PageImp · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Phoenix-marketcity-BLR-1.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 311,
+      "name": "Phoenix Marketcity, Whitefield Road",
+      "category": "mall",
+      "lat": 12.995854,
+      "lng": 77.69635,
+      "filename": "aira-phoenix-marketcity.avif",
+      "locationSource": "https://www.latlong.net/place/phoenix-marketcity-bengaluru-india-31554.html",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Phoenix-marketcity-BLR-1.jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Phoenix-marketcity-BLR-1.jpg",
+      "credit": "PageImp · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checkedOn": "2026-12-22"
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 312,
+      "name": "Park Square Mall",
+      "category": "mall",
+      "lng": 77.7362403,
+      "lat": 12.9871952,
+      "distanceLabel": "3.3 km",
+      "timeLabel": "~7 min",
+      "image": "/images/poi/aira-park-square.avif",
+      "imageCredit": "Cityinfo Services",
+      "imageSource": "https://properties.cityinfoservices.com/park-square-mall-whitefield-bangalore/3hsf4cp/pjd"
+    },
+    "source": {
+      "id": 312,
+      "name": "Park Square Mall",
+      "category": "mall",
+      "lat": 12.9871952,
+      "lng": 77.7362403,
+      "filename": "aira-park-square.avif",
+      "locationSource": "https://mldl-cms.m-devsecops.com/web/residential/mahindra-blossom",
+      "sourcePage": "https://properties.cityinfoservices.com/park-square-mall-whitefield-bangalore/3hsf4cp/pjd",
+      "sourceImage": "https://cf-cdn.cityinfoservices.com/public/uploads/project/images/large/582006530b2ac6b910Park%20Square%20Mall%20(ITPB).jpg",
+      "credit": "Cityinfo Services",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 313,
+      "name": "Nallurhalli Metro Station",
+      "category": "bus_stop",
+      "lng": 77.724885,
+      "lat": 12.976641,
+      "distanceLabel": "2.8 km",
+      "timeLabel": "~4 min",
+      "image": "/images/poi/aira-nallurhalli-metro.avif",
+      "imageCredit": "Sameer2905 · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nallur_Halli_metro_station_(Platform).jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 313,
+      "name": "Nallurhalli Metro Station",
+      "category": "bus_stop",
+      "lat": 12.976641,
+      "lng": 77.724885,
+      "filename": "aira-nallurhalli-metro.avif",
+      "locationSource": "https://mapcarta.com/N5760197754",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nallur_Halli_metro_station_(Platform).jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Nallur_Halli_metro_station_(Platform).jpg",
+      "credit": "Sameer2905 · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checkedOn": "2026-12-22"
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 314,
+      "name": "Kundalahalli Metro Station",
+      "category": "bus_stop",
+      "lng": 77.715559,
+      "lat": 12.977594,
+      "distanceLabel": "4.1 km",
+      "timeLabel": "~6 min",
+      "image": "/images/poi/aira-kundalahalli-metro.avif",
+      "imageCredit": "Gpkp · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kundalahalli_metro_station%2C_Bangalore_(2025)_02.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 314,
+      "name": "Kundalahalli Metro Station",
+      "category": "bus_stop",
+      "lat": 12.977594,
+      "lng": 77.715559,
+      "filename": "aira-kundalahalli-metro.avif",
+      "locationSource": "https://mapcarta.com/N5760197755",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kundalahalli_metro_station%2C_Bangalore_(2025)_02.jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/1/12/Kundalahalli_metro_station%2C_Bangalore_(2025)_02.jpg",
+      "credit": "Gpkp · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checkedOn": "2026-12-22"
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 315,
+      "name": "Hopefarm Channasandra Metro Station",
+      "category": "bus_stop",
+      "lng": 77.7537772,
+      "lat": 12.9873534,
+      "distanceLabel": "3.1 km",
+      "timeLabel": "~4 min",
+      "image": "/images/poi/aira-hopefarm-metro.avif",
+      "imageCredit": "Santosh4118 · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hopefarm_Channasandra_metro_station_20230323_234856.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 315,
+      "name": "Hopefarm Channasandra Metro Station",
+      "category": "bus_stop",
+      "lat": 12.9873534,
+      "lng": 77.7537772,
+      "filename": "aira-hopefarm-metro.avif",
+      "locationSource": "https://mldl-cms.m-devsecops.com/web/residential/mahindra-blossom",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hopefarm_Channasandra_metro_station_20230323_234856.jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/3/35/Hopefarm_Channasandra_metro_station_20230323_234856.jpg",
+      "credit": "Santosh4118 · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checkedOn": "2026-12-22"
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 316,
+      "name": "International Tech Park Bangalore (ITPL)",
+      "category": "IT Company",
+      "lng": 77.736696,
+      "lat": 12.984627,
+      "distanceLabel": "3.5 km",
+      "timeLabel": "~7 min",
+      "image": "/images/poi/aira-itpl.avif",
+      "imageCredit": "PageImp · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ITPL-Whitefield-Bangalore1.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 316,
+      "name": "International Tech Park Bangalore (ITPL)",
+      "category": "IT Company",
+      "lat": 12.984627,
+      "lng": 77.736696,
+      "filename": "aira-itpl.avif",
+      "locationSource": "https://mapcarta.com/W26399624",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:ITPL-Whitefield-Bangalore1.jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/1/1b/ITPL-Whitefield-Bangalore1.jpg",
+      "credit": "PageImp · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checkedOn": "2026-12-22"
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 317,
+      "name": "Sigma Soft Tech Park",
+      "category": "IT Company",
+      "lng": 77.74426,
+      "lat": 12.95774,
+      "distanceLabel": "1.5 km",
+      "timeLabel": "~2 min",
+      "image": "/images/poi/aira-sigma-tech-park.avif",
+      "imageCredit": "Sigma Soft Tech Park",
+      "imageSource": "https://sigmasofttechpark.in/"
+    },
+    "source": {
+      "id": 317,
+      "name": "Sigma Soft Tech Park",
+      "category": "IT Company",
+      "lat": 12.95774,
+      "lng": 77.74426,
+      "filename": "aira-sigma-tech-park.avif",
+      "locationSource": "https://mapcarta.com/W360342802",
+      "sourcePage": "https://sigmasofttechpark.in/",
+      "sourceImage": "https://sigmasofttechpark.in/wp-content/uploads/2021/08/Hnet.com-image-17-1024x680.jpg",
+      "credit": "Sigma Soft Tech Park",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 318,
+      "name": "Nallurahalli Park",
+      "category": "park",
+      "lng": 77.7293483,
+      "lat": 12.9698463,
+      "distanceLabel": "1.8 km",
+      "timeLabel": "~3 min",
+      "image": "/images/poi/aira-nallurahalli-park.avif",
+      "imageCredit": "Pacer community",
+      "imageSource": "https://www.mypacer.com/parks/270806/nallurahalli-park-bengaluru"
+    },
+    "source": {
+      "id": 318,
+      "name": "Nallurahalli Park",
+      "category": "park",
+      "lat": 12.9698463,
+      "lng": 77.7293483,
+      "filename": "aira-nallurahalli-park.avif",
+      "locationSource": "https://www.mypacer.com/parks/270806/nallurahalli-park-bengaluru",
+      "sourcePage": "https://www.mypacer.com/parks/270806/nallurahalli-park-bengaluru",
+      "sourceImage": "https://cdn.pacer.cc/accounts/199602097/images/note/2026/2/199602097_7249e001-bdf3-43f4-b9f5-6952ff62ba7f_1770719315707.jpg",
+      "credit": "Pacer community",
+      "note": "Park photo from the venue listing; access and opening hours not asserted.",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 319,
+      "name": "Kundalahalli Lake",
+      "category": "landmark",
+      "lng": 77.7192459,
+      "lat": 12.9667891,
+      "distanceLabel": "5.7 km",
+      "timeLabel": "~7 min",
+      "image": "/images/poi/aira-kundalahalli-lake.avif",
+      "imageCredit": "Amol.Gaitonde · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kundalahalli_lake.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 319,
+      "name": "Kundalahalli Lake",
+      "category": "landmark",
+      "lat": 12.9667891,
+      "lng": 77.7192459,
+      "filename": "aira-kundalahalli-lake.avif",
+      "locationSource": "https://pms.bbmpgov.in/parkdetails/26705",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kundalahalli_lake.jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/2/28/Kundalahalli_lake.jpg",
+      "credit": "Amol.Gaitonde · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Pin is the BBMP-listed lakeside park location, not the lake centre. Historical photo (2018); does not imply current water quality or public access.",
+      "checkedOn": "2026-12-22"
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 320,
+      "name": "V Play Sports, Kundalahalli",
+      "category": "sports",
+      "lng": 77.7115894,
+      "lat": 12.9791002,
+      "distanceLabel": "5.2 km",
+      "timeLabel": "~8 min",
+      "image": "/images/poi/aira-vplay-kundalahalli.avif",
+      "imageCredit": "V Play Sports / Playo",
+      "imageSource": "https://playo.co/venues/whitefield-bengaluru/v-play-sports-kundalahalli-whitefield-bengaluru"
+    },
+    "source": {
+      "id": 320,
+      "name": "V Play Sports, Kundalahalli",
+      "category": "sports",
+      "lat": 12.9791002,
+      "lng": 77.7115894,
+      "filename": "aira-vplay-kundalahalli.avif",
+      "locationSource": "https://playo.co/venues/whitefield-bengaluru/v-play-sports-kundalahalli-whitefield-bengaluru",
+      "sourcePage": "https://playo.co/venues/whitefield-bengaluru/v-play-sports-kundalahalli-whitefield-bengaluru",
+      "sourceImage": "https://playo.gumlet.io/VPLAYSPORTSMULTIARENA20250726092525319143/VPlaySportsKundalahalli1757160249842.jpeg",
+      "credit": "V Play Sports / Playo",
+      "checkedOn": "2026-12-22",
+      "license": "Copyright retained by source; public listing is not a reuse licence. Confirm permission before public launch."
+    },
+    "curated": true
+  },
+  {
+    "poi": {
+      "id": 6417619362,
+      "name": "Sheelavanthana Kere Park",
+      "category": "park",
+      "lat": 12.9644191,
+      "lng": 77.7437914,
+      "distanceLabel": "0.4 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 388,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/641761936",
+      "subtype": "park",
+      "image": "/images/poi/aira-6417619362.avif",
+      "imageCredit": "Sheelavanthakere Lake View Park / Yappe",
+      "imageSource": "https://yappe.in/karnataka/bengaluru/sheelavanthakere-lake-view-park/2186726"
+    },
+    "source": {
+      "id": 6417619362,
+      "sourceImage": "https://files.yappe.in/place/full/sheelavanthakere-lake-view-park-10828231.webp",
+      "sourcePage": "https://yappe.in/karnataka/bengaluru/sheelavanthakere-lake-view-park/2186726",
+      "credit": "Sheelavanthakere Lake View Park / Yappe",
+      "filename": "aira-6417619362.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 17235904701,
+      "name": "Sri Devi Karumariamman Temple",
+      "category": "worship",
+      "lat": 12.9667028,
+      "lng": 77.7465171,
+      "distanceLabel": "0.4 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 449,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/1723590470",
+      "subtype": "place of worship",
+      "image": "/images/poi/aira-17235904701.avif",
+      "imageCredit": "Sri Devi Karumariamman Temple / Wheree",
+      "imageSource": "https://sri-devi-karumariamman-temple.wheree.com/"
+    },
+    "source": {
+      "id": 17235904701,
+      "sourceImage": "https://static.where-e.com/India/Sri-Devi-Karumariamman-Temple_1c2967c395389810fb3123db424d18fe.jpg",
+      "sourcePage": "https://sri-devi-karumariamman-temple.wheree.com/",
+      "credit": "Sri Devi Karumariamman Temple / Wheree",
+      "filename": "aira-17235904701.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 1298438372,
+      "name": "St. Thomas School",
+      "category": "school",
+      "lat": 12.9706721,
+      "lng": 77.7475625,
+      "distanceLabel": "0.6 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 643,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/129843837",
+      "subtype": "school",
+      "image": "/images/poi/aira-1298438372.avif",
+      "imageCredit": "St. Thomas School",
+      "imageSource": "https://www.stthomasschoolwhitefield.com/"
+    },
+    "source": {
+      "id": 1298438372,
+      "sourceImage": "https://www.stthomasschoolwhitefield.com/wp-content/uploads/2024/11/banner_2st.jpg",
+      "sourcePage": "https://www.stthomasschoolwhitefield.com/",
+      "credit": "St. Thomas School",
+      "filename": "aira-1298438372.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 26236137431,
+      "name": "Vivero International Preschool",
+      "category": "school",
+      "lat": 12.9680875,
+      "lng": 77.7487636,
+      "distanceLabel": "0.7 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 681,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/2623613743",
+      "subtype": "kindergarten",
+      "image": "/images/poi/aira-26236137431.avif",
+      "imageCredit": "Vivero International",
+      "imageSource": "https://viverointernational.com/schools/whitefield/"
+    },
+    "source": {
+      "id": 26236137431,
+      "sourceImage": "https://viverointernational.com/wp-content/uploads/2025/06/Whitefield-Bengaluru-1-9.jpg",
+      "sourcePage": "https://viverointernational.com/schools/whitefield/",
+      "credit": "Vivero International",
+      "filename": "aira-26236137431.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 136614825121,
+      "name": "Bob's Bar",
+      "category": "dining",
+      "lat": 12.9668872,
+      "lng": 77.7491557,
+      "distanceLabel": "0.7 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 727,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/13661482512",
+      "subtype": "bar",
+      "image": "/images/poi/aira-136614825121.avif",
+      "imageCredit": "Bob's Bar / Swiggy",
+      "imageSource": "https://www.swiggy.com/restaurants/bobs-bar-whitefield-bangalore-1345878/dineout"
+    },
+    "source": {
+      "id": 136614825121,
+      "sourceImage": "https://dineout-media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_600%2Ch_468/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/3/16/fc7a0c5d-3b06-44bd-8fad-04172711441a_Manch25691AMBIENCE1b81d3b57609c455a8cb3928d363810f7.JPG",
+      "sourcePage": "https://www.swiggy.com/restaurants/bobs-bar-whitefield-bangalore-1345878/dineout",
+      "credit": "Bob's Bar / Swiggy",
+      "filename": "aira-136614825121.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 1224018622,
+      "name": "Inner Circle Park",
+      "category": "park",
+      "lat": 12.9714391,
+      "lng": 77.7481206,
+      "distanceLabel": "0.7 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 740,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/122401862",
+      "subtype": "park",
+      "image": "/images/poi/aira-1224018622.avif",
+      "imageCredit": "Inner Circle Municipal Park / Wheree",
+      "imageSource": "https://inner-circle-municipal-park.wheree.com/"
+    },
+    "source": {
+      "id": 1224018622,
+      "sourceImage": "https://static.where-e.com/India/Inner-Circle-Municipal-Park_f23d4f38f7e51b75bb70cb5f9fea880c.jpg",
+      "sourcePage": "https://inner-circle-municipal-park.wheree.com/",
+      "credit": "Inner Circle Municipal Park / Wheree",
+      "filename": "aira-1224018622.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 6741060572,
+      "name": "Svastha Hospital",
+      "category": "hospital",
+      "lat": 12.9659169,
+      "lng": 77.749386,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 772,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/674106057",
+      "subtype": "hospital",
+      "image": "/images/poi/aira-6741060572.avif",
+      "imageCredit": "Svastha Hospital / Practo",
+      "imageSource": "https://www.practo.com/bangalore/hospital/svastha-hospital-whitefield"
+    },
+    "source": {
+      "id": 6741060572,
+      "sourceImage": "https://images1-fabric.practo.com/svastha-hospital-bangalore-1467892311-577e4257cfff5.jpg",
+      "sourcePage": "https://www.practo.com/bangalore/hospital/svastha-hospital-whitefield",
+      "credit": "Svastha Hospital / Practo",
+      "filename": "aira-6741060572.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 14372063041,
+      "name": "Cafe Coffee Day",
+      "category": "dining",
+      "lat": 12.9639,
+      "lng": 77.7485355,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 778,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/1437206304",
+      "subtype": "cafe",
+      "image": "/images/poi/aira-14372063041.avif",
+      "imageCredit": "Cafe Coffee Day / Zomato",
+      "imageSource": "https://www.zomato.com/bangalore/cafe-coffee-day-9-whitefield/menu"
+    },
+    "source": {
+      "id": 14372063041,
+      "sourceImage": "https://b.zmtcdn.com/data/pictures/4/56274/5683edd2088877a5c70e471b6be97d7f.jpg",
+      "sourcePage": "https://www.zomato.com/bangalore/cafe-coffee-day-9-whitefield/menu",
+      "credit": "Cafe Coffee Day / Zomato",
+      "filename": "aira-14372063041.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 36543805631,
+      "name": "The Marigold - Fine Dine",
+      "category": "dining",
+      "lat": 12.9698283,
+      "lng": 77.735625,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 782,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/3654380563",
+      "subtype": "restaurant",
+      "image": "/images/poi/aira-36543805631.avif",
+      "imageCredit": "Marigold / Near By Info",
+      "imageSource": "https://nearbyinfo.in/5-best-non-veg-restaurants-in-nallur-halli/"
+    },
+    "source": {
+      "id": 36543805631,
+      "sourceImage": "https://nearbyinfo.in/wp-content/uploads/2023/08/Marigold-Restaurant-Nallur-Halli-edited.jpg",
+      "sourcePage": "https://nearbyinfo.in/5-best-non-veg-restaurants-in-nallur-halli/",
+      "credit": "Marigold / Near By Info",
+      "filename": "aira-36543805631.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 3484538712,
+      "name": "The Whitefield Market",
+      "category": "mall",
+      "lat": 12.9698957,
+      "lng": 77.7355943,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 787,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/348453871",
+      "subtype": "supermarket",
+      "image": "/images/poi/aira-3484538712.avif",
+      "imageCredit": "The Whitefield Market",
+      "imageSource": "https://www.thewhitefieldmarket.woodstock.net.in/"
+    },
+    "source": {
+      "id": 3484538712,
+      "sourceImage": "https://www.thewhitefieldmarket.woodstock.net.in/images/slider1.jpg",
+      "sourcePage": "https://www.thewhitefieldmarket.woodstock.net.in/",
+      "credit": "The Whitefield Market",
+      "filename": "aira-3484538712.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 128603999331,
+      "name": "Pushpa Nursing Home",
+      "category": "hospital",
+      "lat": 12.9689367,
+      "lng": 77.7496425,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 787,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/12860399933",
+      "subtype": "social facility",
+      "image": "/images/poi/aira-128603999331.avif",
+      "imageCredit": "Pushpa Nursing Home",
+      "imageSource": "https://www.pushpanursinghome.com/"
+    },
+    "source": {
+      "id": 128603999331,
+      "sourceImage": "https://static.wixstatic.com/media/72e9c9_2f7fbbeae4c74ced825c7bf604738301~mv2_d_4048_3036_s_4_2.jpg",
+      "sourcePage": "https://www.pushpanursinghome.com/",
+      "credit": "Pushpa Nursing Home",
+      "filename": "aira-128603999331.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 3465361132,
+      "name": "Glen's Bakehouse",
+      "category": "dining",
+      "lat": 12.9673393,
+      "lng": 77.7498126,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 794,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/346536113",
+      "subtype": "restaurant",
+      "image": "/images/poi/aira-3465361132.avif",
+      "imageCredit": "Glen's Bakehouse / LBB",
+      "imageSource": "https://lbb.in/bangalore/glens-bakehouse-whitefield/"
+    },
+    "source": {
+      "id": 3465361132,
+      "sourceImage": "https://imgstaticcontent.lbb.in/lbbnew/wp-content/uploads/sites/2/2017/03/17190619/GlensBakehouse.jpg",
+      "sourcePage": "https://lbb.in/bangalore/glens-bakehouse-whitefield/",
+      "credit": "Glen's Bakehouse / LBB",
+      "filename": "aira-3465361132.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 10783169671,
+      "name": "Neev School",
+      "category": "school",
+      "lat": 12.9625721,
+      "lng": 77.7476906,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 799,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/1078316967",
+      "subtype": "school",
+      "image": "/images/poi/aira-10783169671.avif",
+      "imageCredit": "Neev Schools",
+      "imageSource": "https://neevschools.org/campus-neev-ey-whitefield/"
+    },
+    "source": {
+      "id": 10783169671,
+      "sourceImage": "https://i.vimeocdn.com/video/2035347553-fd585d5a353409c0d7b23ca23b541f49487661cb0c28188d50d43676903a8519-d?f=webp",
+      "sourcePage": "https://neevschools.org/campus-neev-ey-whitefield/",
+      "credit": "Neev Schools",
+      "filename": "aira-10783169671.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 125002985731,
+      "name": "Dr. Agarwal's Eye Hospital",
+      "category": "hospital",
+      "lat": 12.9678752,
+      "lng": 77.7500478,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 819,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/12500298573",
+      "subtype": "hospital",
+      "image": "/images/poi/aira-125002985731.avif",
+      "imageCredit": "Dr Agarwals Eye Hospital",
+      "imageSource": "https://www.dragarwal.com/eye-hospital/whitefield/"
+    },
+    "source": {
+      "id": 125002985731,
+      "sourceImage": "https://agarwals-219c6.kxcdn.com/wp-content/uploads/2021/01/Whitefield-Extrior.jpg",
+      "sourcePage": "https://www.dragarwal.com/eye-hospital/whitefield/",
+      "credit": "Dr Agarwals Eye Hospital",
+      "filename": "aira-125002985731.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 14708336101,
+      "name": "Apollo Pharmacy",
+      "category": "hospital",
+      "lat": 12.9698357,
+      "lng": 77.7497385,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 821,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/1470833610",
+      "subtype": "pharmacy",
+      "image": "/images/poi/aira-14708336101.avif",
+      "imageCredit": "Apollo Pharmacy / Mappls",
+      "imageSource": "https://www.mappls.com/24wfz5"
+    },
+    "source": {
+      "id": 14708336101,
+      "sourceImage": "https://www.mappls.com/place/24WFZ5_1737731774804_0.png",
+      "sourcePage": "https://www.mappls.com/24wfz5",
+      "credit": "Apollo Pharmacy / Mappls",
+      "filename": "aira-14708336101.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 19908640851,
+      "name": "Indus Early Learning Centre",
+      "category": "school",
+      "lat": 12.9746587,
+      "lng": 77.74526,
+      "distanceLabel": "0.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 833,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/1990864085",
+      "subtype": "school",
+      "image": "/images/poi/aira-19908640851.avif",
+      "imageCredit": "Indus Early Learning Centre / Ezyschooling",
+      "imageSource": "https://ezyschooling.com/school/indus-early-learning-centre-whitefield-bangalore-bengaluru/photos"
+    },
+    "source": {
+      "id": 19908640851,
+      "sourceImage": "https://d3bat55ebwjhsf.cloudfront.net/schools/infra/images/tghfhj.jpeg",
+      "sourcePage": "https://ezyschooling.com/school/indus-early-learning-centre-whitefield-bangalore-bengaluru/photos",
+      "credit": "Indus Early Learning Centre / Ezyschooling",
+      "filename": "aira-19908640851.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 17113550171,
+      "name": "Daffodil Pre School",
+      "category": "school",
+      "lat": 12.9742243,
+      "lng": 77.7466743,
+      "distanceLabel": "0.9 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 858,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/1711355017",
+      "subtype": "kindergarten",
+      "image": "/images/poi/aira-17113550171.avif",
+      "imageCredit": "Daffodil Pre-School",
+      "imageSource": "https://daffodilpreschool.in/"
+    },
+    "source": {
+      "id": 17113550171,
+      "sourceImage": "https://daffodilpreschool.in/assets/images/gallery/home_gallery/2.jpg",
+      "sourcePage": "https://daffodilpreschool.in/",
+      "credit": "Daffodil Pre-School",
+      "filename": "aira-17113550171.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 4774852932,
+      "name": "CSI KCD Memorial Church",
+      "category": "worship",
+      "lat": 12.9711533,
+      "lng": 77.749805,
+      "distanceLabel": "0.9 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 882,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/477485293",
+      "subtype": "place of worship",
+      "image": "/images/poi/aira-4774852932.avif",
+      "imageCredit": "The New Indian Express",
+      "imageSource": "https://www.newindianexpress.com/bengaluru/2018/Jan/24/at-silicon-edge-of-city-sits-an-ancient-church-1762911.html"
+    },
+    "source": {
+      "id": 4774852932,
+      "sourceImage": "https://media.newindianexpress.com/TNIE%2Fimport%2F2018%2F1%2F24%2Foriginal%2FSILICON.jpg",
+      "sourcePage": "https://www.newindianexpress.com/bengaluru/2018/Jan/24/at-silicon-edge-of-city-sits-an-ancient-church-1762911.html",
+      "credit": "The New Indian Express",
+      "filename": "aira-4774852932.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 126320358631,
+      "name": "Habba Kadal Kashmiri Restaurant",
+      "category": "dining",
+      "lat": 12.9721976,
+      "lng": 77.7494321,
+      "distanceLabel": "0.9 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 905,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/12632035863",
+      "subtype": "restaurant",
+      "image": "/images/poi/aira-126320358631.avif",
+      "imageCredit": "Habba Kadal / Zomato",
+      "imageSource": "https://www.zomato.com/bangalore/habba-kadal-2-whitefield-bangalore"
+    },
+    "source": {
+      "id": 126320358631,
+      "sourceImage": "https://b.zmtcdn.com/data/pictures/2/20224782/35fb599367a4fc6a8d30d990be8ff3f9.jpg",
+      "sourcePage": "https://www.zomato.com/bangalore/habba-kadal-2-whitefield-bangalore",
+      "credit": "Habba Kadal / Zomato",
+      "filename": "aira-126320358631.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 1364770812,
+      "name": "Cottolengo Special School",
+      "category": "school",
+      "lat": 12.9737412,
+      "lng": 77.7482483,
+      "distanceLabel": "0.9 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 919,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/136477081",
+      "subtype": "school",
+      "image": "/images/poi/aira-1364770812.avif",
+      "imageCredit": "Vatican News",
+      "imageSource": "https://www.vaticannews.va/en/church/news/2023-07/bangalore-school-for-specially-abled-children-offers-peace-oasis.html"
+    },
+    "source": {
+      "id": 1364770812,
+      "sourceImage": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/07/20/India-Specially-Abled-Cottolengo-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg",
+      "sourcePage": "https://www.vaticannews.va/en/church/news/2023-07/bangalore-school-for-specially-abled-children-offers-peace-oasis.html",
+      "credit": "Vatican News",
+      "filename": "aira-1364770812.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 14144733832,
+      "name": "Greenwood High Pre-school",
+      "category": "school",
+      "lat": 12.972506,
+      "lng": 77.7495268,
+      "distanceLabel": "0.9 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 933,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/1414473383",
+      "subtype": "kindergarten",
+      "image": "/images/poi/aira-14144733832.avif",
+      "imageCredit": "Greenwood High / MySchoolAdmission",
+      "imageSource": "https://myschooladmission.com/school/greenwood-high-pre-school-whitefield-bangalore"
+    },
+    "source": {
+      "id": 14144733832,
+      "sourceImage": "https://msabuckets.s3.amazonaws.com/schools_images/2wv7mT2fHrU7OVGD6uxLZb6cVxhQW6aA62DL382j.webp",
+      "sourcePage": "https://myschooladmission.com/school/greenwood-high-pre-school-whitefield-bangalore",
+      "credit": "Greenwood High / MySchoolAdmission",
+      "filename": "aira-14144733832.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 10567956472,
+      "name": "Royal Orchid Suites",
+      "category": "hotel",
+      "lat": 12.9668566,
+      "lng": 77.7512537,
+      "distanceLabel": "1.0 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 954,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/1056795647",
+      "subtype": "hotel",
+      "website": "https://www.royalorchidhotels.com/royal-orchid-suites-bangalore/overview",
+      "image": "/images/poi/aira-10567956472.avif",
+      "imageCredit": "Royal Orchid Suites / VenueMonk",
+      "imageSource": "https://www.venuemonk.com/venues/bangalore/royal-orchid-suites-whitefield"
+    },
+    "source": {
+      "id": 10567956472,
+      "sourceImage": "https://vmnk.gumlet.io/assets/bangalore/royal-orchid-suites-whitefield/images/original/royal-orchid-suites-whitefield-lyt61.jpg",
+      "sourcePage": "https://www.venuemonk.com/venues/bangalore/royal-orchid-suites-whitefield",
+      "credit": "Royal Orchid Suites / VenueMonk",
+      "filename": "aira-10567956472.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 12397903422,
+      "name": "Ashpire Tennis Academy",
+      "category": "sports",
+      "lat": 12.9760852,
+      "lng": 77.7397777,
+      "distanceLabel": "1.0 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 981,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/1239790342",
+      "subtype": "pitch",
+      "image": "/images/poi/aira-12397903422.avif",
+      "imageCredit": "Ashpire Tennis Academy / Playo",
+      "imageSource": "https://playo.co/venues/nallurhalli-bengaluru/ashpire-tennis-academy-whitefield-nallurhalli-bengaluru"
+    },
+    "source": {
+      "id": 12397903422,
+      "sourceImage": "https://playo.gumlet.io/ASHPIRETENNISACADEMYWHITEFIELD20230715092909304281/AshpireTennisAcademyWhitefield1689482135978.jpeg",
+      "sourcePage": "https://playo.co/venues/nallurhalli-bengaluru/ashpire-tennis-academy-whitefield-nallurhalli-bengaluru",
+      "credit": "Ashpire Tennis Academy / Playo",
+      "filename": "aira-12397903422.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 10882090242,
+      "name": "Carmel Teresa School",
+      "category": "school",
+      "lat": 12.9622675,
+      "lng": 77.7496675,
+      "distanceLabel": "1.0 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 983,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/1088209024",
+      "subtype": "school",
+      "image": "/images/poi/aira-10882090242.avif",
+      "imageCredit": "Carmel Teresa School / Ezyschooling",
+      "imageSource": "https://ezyschooling.com/school/carmel-teresa-school-whitefield-bangalore-bengaluru/photos"
+    },
+    "source": {
+      "id": 10882090242,
+      "sourceImage": "https://d3bat55ebwjhsf.cloudfront.net/schools/infra/images/Carmel_Teresa_School1.jpg",
+      "sourcePage": "https://ezyschooling.com/school/carmel-teresa-school-whitefield-bangalore-bengaluru/photos",
+      "credit": "Carmel Teresa School / Ezyschooling",
+      "filename": "aira-10882090242.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 1226684682,
+      "name": "The Deen's Academy",
+      "category": "school",
+      "lat": 12.9765783,
+      "lng": 77.742023,
+      "distanceLabel": "1.0 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 992,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/122668468",
+      "subtype": "school",
+      "website": "https://deensacademy.com/",
+      "image": "/images/poi/aira-1226684682.avif",
+      "imageCredit": "Deens Academy / Ezyschooling",
+      "imageSource": "https://ezyschooling.com/school/deens-academy-whitefield-bangalore/photos"
+    },
+    "source": {
+      "id": 1226684682,
+      "sourceImage": "https://d3bat55ebwjhsf.cloudfront.net/schools/cover/3510/user_admissions%40deensacademy.com/Screenshot_2026-03-23_184238.png",
+      "sourcePage": "https://ezyschooling.com/school/deens-academy-whitefield-bangalore/photos",
+      "credit": "Deens Academy / Ezyschooling",
+      "filename": "aira-1226684682.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 98625172121,
+      "name": "Decathlon",
+      "category": "mall",
+      "lat": 12.9597011,
+      "lng": 77.7473973,
+      "distanceLabel": "1.0 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1034,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/9862517212",
+      "subtype": "sports",
+      "image": "/images/poi/aira-98625172121.avif",
+      "imageCredit": "Decathlon / Fortune India",
+      "imageSource": "https://www.fortuneindia.com/business-news/decathlon-eyes-bigger-india-play-with-manufacturing-sourcing-and-retail-expansion/151498"
+    },
+    "source": {
+      "id": 98625172121,
+      "sourceImage": "https://media.fortuneindia.com/fortune-india/2026-08-04/b28d1q1h/Whitefield-Store-Image-1-1.jpg",
+      "sourcePage": "https://www.fortuneindia.com/business-news/decathlon-eyes-bigger-india-play-with-manufacturing-sourcing-and-retail-expansion/151498",
+      "credit": "Decathlon / Fortune India",
+      "filename": "aira-98625172121.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 53569914351,
+      "name": "Chin Chin",
+      "category": "dining",
+      "lat": 12.9629499,
+      "lng": 77.7507243,
+      "distanceLabel": "1.0 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1035,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/5356991435",
+      "subtype": "restaurant",
+      "image": "/images/poi/aira-53569914351.avif",
+      "imageCredit": "World of Ari",
+      "imageSource": "https://www.worldofari.com/single-post/2017/09/20/chin-chin-whitefields-latest-addition"
+    },
+    "source": {
+      "id": 53569914351,
+      "sourceImage": "https://static.wixstatic.com/media/2dad72_124add3b925e4a4ab379a397dfd52f38~mv2_d_6000_4000_s_4_2.jpg",
+      "sourcePage": "https://www.worldofari.com/single-post/2017/09/20/chin-chin-whitefields-latest-addition",
+      "credit": "World of Ari",
+      "filename": "aira-53569914351.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 118986393221,
+      "name": "Tata MD",
+      "category": "hospital",
+      "lat": 12.9727771,
+      "lng": 77.7506394,
+      "distanceLabel": "1.0 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1049,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/11898639322",
+      "subtype": "clinic",
+      "image": "/images/poi/aira-118986393221.avif",
+      "imageCredit": "Tata MD / Practo",
+      "imageSource": "https://www.practo.com/bangalore/clinic/tata-md-healthcare-centre-whitefield"
+    },
+    "source": {
+      "id": 118986393221,
+      "sourceImage": "https://images1-fabric.practo.com/practices/1455357/tata-md-healthcare-centre-bangalore-660670c08895f.jpeg",
+      "sourcePage": "https://www.practo.com/bangalore/clinic/tata-md-healthcare-centre-whitefield",
+      "credit": "Tata MD / Practo",
+      "filename": "aira-118986393221.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 99658641771,
+      "name": "Simpli Namdhari's",
+      "category": "mall",
+      "lat": 12.9728708,
+      "lng": 77.7505792,
+      "distanceLabel": "1.0 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1050,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/9965864177",
+      "subtype": "supermarket",
+      "website": "https://www.simplinamdharis.com/",
+      "image": "/images/poi/aira-99658641771.avif",
+      "imageCredit": "Namdhari's / Retail4Growth",
+      "imageSource": "https://www.retail4growth.com/news/namdharis-on-expansion-spree-opens-31st-store-in-bengaluru-5835"
+    },
+    "source": {
+      "id": 99658641771,
+      "sourceImage": "https://www.retail4growth.com/public/uploads/editor/2022-03-29/1648528841.jpg",
+      "sourcePage": "https://www.retail4growth.com/news/namdharis-on-expansion-spree-opens-31st-store-in-bengaluru-5835",
+      "credit": "Namdhari's / Retail4Growth",
+      "filename": "aira-99658641771.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 26960723631,
+      "name": "The Biere Street",
+      "category": "dining",
+      "lat": 12.9626309,
+      "lng": 77.7507675,
+      "distanceLabel": "1.1 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1057,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/2696072363",
+      "subtype": "pub",
+      "image": "/images/poi/aira-26960723631.avif",
+      "imageCredit": "153 Biere Street / Swiggy",
+      "imageSource": "https://www.swiggy.com/restaurants/153-biere-street-whitefield-bangalore-218125/dineout"
+    },
+    "source": {
+      "id": 26960723631,
+      "sourceImage": "https://dineout-media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2024/11/28/760c5d52-6f83-4015-82f3-e6163429fb61_Untitleddesign20241128T2213005727b46c934796445a69b456b1122a7065f.PNG",
+      "sourcePage": "https://www.swiggy.com/restaurants/153-biere-street-whitefield-bangalore-218125/dineout",
+      "credit": "153 Biere Street / Swiggy",
+      "filename": "aira-26960723631.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 10753623352,
+      "name": "Motherhood Whitefield",
+      "category": "hospital",
+      "lat": 12.9589657,
+      "lng": 77.7467194,
+      "distanceLabel": "1.1 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1071,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/1075362335",
+      "subtype": "hospital",
+      "website": "https://femiinthealth.com/",
+      "image": "/images/poi/aira-10753623352.avif",
+      "imageCredit": "Motherhood Hospitals",
+      "imageSource": "https://www.motherhoodivf.com/best-fertility-ivf-centre-in-whitefield/"
+    },
+    "source": {
+      "id": 10753623352,
+      "sourceImage": "https://motherhoodivf.com/wp-content/uploads/2025/10/Whitefield.jpg",
+      "sourcePage": "https://www.motherhoodivf.com/best-fertility-ivf-centre-in-whitefield/",
+      "credit": "Motherhood Hospitals",
+      "filename": "aira-10753623352.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 3484550902,
+      "name": "Our Lady of Lourdes Church",
+      "category": "worship",
+      "lat": 12.9745549,
+      "lng": 77.7499753,
+      "distanceLabel": "1.1 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1115,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/348455090",
+      "subtype": "place of worship",
+      "image": "/images/poi/aira-3484550902.avif",
+      "imageCredit": "Our Lady of Lourdes Church",
+      "imageSource": "https://lourdeschurchwhitefield.com/gallery/"
+    },
+    "source": {
+      "id": 3484550902,
+      "sourceImage": "https://lourdeschurchwhitefield.com/api/media/file/OLOL-Church-Front-View-Large-1920x1080.webp",
+      "sourcePage": "https://lourdeschurchwhitefield.com/gallery/",
+      "credit": "Our Lady of Lourdes Church",
+      "filename": "aira-3484550902.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 5271883512,
+      "name": "Oakwood Residences",
+      "category": "hotel",
+      "lat": 12.9596757,
+      "lng": 77.7487316,
+      "distanceLabel": "1.1 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1117,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/527188351",
+      "subtype": "apartment",
+      "image": "/images/poi/aira-5271883512.avif",
+      "imageCredit": "Oakwood Residence / Adani One",
+      "imageSource": "https://www.adanione.com/india-hotels/oakwood-residence-whitefield-bangalore-whitefield-bangalore-713480"
+    },
+    "source": {
+      "id": 5271883512,
+      "sourceImage": "https://rukmini-ct.flixcart.com/w_2048%2Cf_auto%2Cq_auto/ct-hotel-images/places/hotels/cms/7134/713480/images/dbc8fc4e_z_proc.jpg",
+      "sourcePage": "https://www.adanione.com/india-hotels/oakwood-residence-whitefield-bangalore-whitefield-bangalore-713480",
+      "credit": "Oakwood Residence / Adani One",
+      "filename": "aira-5271883512.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 14837135281,
+      "name": "Jagriti Theatre",
+      "category": "landmark",
+      "lat": 12.9575795,
+      "lng": 77.7408479,
+      "distanceLabel": "1.1 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1136,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/1483713528",
+      "subtype": "theatre",
+      "image": "/images/poi/aira-14837135281.avif",
+      "imageCredit": "Jagriti Theatre / WhatsHot",
+      "imageSource": "https://www.whatshot.in/bangalore/jagriti-theatre-whitefield-c-17796"
+    },
+    "source": {
+      "id": 14837135281,
+      "sourceImage": "https://im.whatshot.in/img/2019/Sep/jagriti-1-cropped-1568792443.jpg",
+      "sourcePage": "https://www.whatshot.in/bangalore/jagriti-theatre-whitefield-c-17796",
+      "credit": "Jagriti Theatre / WhatsHot",
+      "filename": "aira-14837135281.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 62130845521,
+      "name": "UrbanPiper",
+      "category": "IT Company",
+      "lat": 12.9701504,
+      "lng": 77.7310698,
+      "distanceLabel": "1.3 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1268,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/6213084552",
+      "subtype": "company",
+      "image": "/images/poi/aira-62130845521.avif",
+      "imageCredit": "Brigade Group — IRV Centre building",
+      "imageSource": "https://www.brigadegroup.com/commercial/projects/bengaluru/brigade-irv-centre"
+    },
+    "source": {
+      "id": 62130845521,
+      "sourceImage": "https://d1di04ifehjy6m.cloudfront.net/media/filer_public/33/a3/33a36570-094c-4ee0-87f9-8b84275c4b80/15626672425d2468ea9ec39_1.jpg",
+      "sourcePage": "https://www.brigadegroup.com/commercial/projects/bengaluru/brigade-irv-centre",
+      "credit": "Brigade Group — IRV Centre building",
+      "filename": "aira-62130845521.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 12335418532,
+      "name": "Machaxi Play9 Sports Centre",
+      "category": "sports",
+      "lat": 12.9595395,
+      "lng": 77.730784,
+      "distanceLabel": "1.6 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1558,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/1233541853",
+      "subtype": "sports centre",
+      "image": "/images/poi/aira-12335418532.avif",
+      "imageCredit": "Machaxi Play9 / Playo",
+      "imageSource": "https://playo.co/venues/whitefield-bengaluru/machaxi-play9-sports-centre-whitefield-bengaluru"
+    },
+    "source": {
+      "id": 12335418532,
+      "sourceImage": "https://playo.gumlet.io/PLAY9BADMINTONACADEMYOFFITNESSSPORTS/MachaxiPlay9SportsCentre1769877814472.png",
+      "sourcePage": "https://playo.co/venues/whitefield-bengaluru/machaxi-play9-sports-centre-whitefield-bengaluru",
+      "credit": "Machaxi Play9 / Playo",
+      "filename": "aira-12335418532.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 946857142,
+      "name": "Tesco",
+      "category": "IT Company",
+      "lat": 12.9739746,
+      "lng": 77.728791,
+      "distanceLabel": "1.6 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1642,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/94685714",
+      "subtype": "company",
+      "image": "/images/poi/aira-946857142.avif",
+      "imageCredit": "Tesco Bengaluru / OfficeChai",
+      "imageSource": "https://officechai.com/offices/tesco-bangalore-office/"
+    },
+    "source": {
+      "id": 946857142,
+      "sourceImage": "https://i0.wp.com/officechai.com/wp-content/uploads/2016/10/Optimized-Tesco-22.jpg?resize=640%2C413",
+      "sourcePage": "https://officechai.com/offices/tesco-bangalore-office/",
+      "credit": "Tesco Bengaluru / OfficeChai",
+      "filename": "aira-946857142.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 1473806112,
+      "name": "Four Points by Sheraton",
+      "category": "hotel",
+      "lat": 12.9794405,
+      "lng": 77.7520194,
+      "distanceLabel": "1.7 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1667,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/147380611",
+      "subtype": "hotel",
+      "image": "/images/poi/aira-1473806112.avif",
+      "imageCredit": "Marriott International",
+      "imageSource": "https://www.marriott.com/en-us/hotels/blrfp-four-points-bengaluru-whitefield/photos/"
+    },
+    "source": {
+      "id": 1473806112,
+      "sourceImage": "https://cache.marriott.com/content/dam/marriott-renditions/BLRFP/blrfp-exterior-1231-hor-clsc.jpg",
+      "sourcePage": "https://www.marriott.com/en-us/hotels/blrfp-four-points-bengaluru-whitefield/photos/",
+      "credit": "Marriott International",
+      "filename": "aira-1473806112.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 137903469041,
+      "name": "ParSEC Whitefield",
+      "category": "landmark",
+      "lat": 12.9771291,
+      "lng": 77.7285863,
+      "distanceLabel": "1.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 1838,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/13790346904",
+      "subtype": "museum",
+      "website": "https://paramfoundation.org/parsec-whitefield/",
+      "image": "/images/poi/aira-137903469041.avif",
+      "imageCredit": "ParSEC / BookMyShow",
+      "imageSource": "https://in.bookmyshow.com/events/param-science-experience-centre-parsec-whitefield/ET00496797"
+    },
+    "source": {
+      "id": 137903469041,
+      "sourceImage": "https://assets-in.bmscdn.com/nmcms/desktop/media-desktop-param-science-experience-centreparsec-whitefield-2026-5-4-t-13-30-48.jpg",
+      "sourcePage": "https://in.bookmyshow.com/events/param-science-experience-centre-parsec-whitefield/ET00496797",
+      "credit": "ParSEC / BookMyShow",
+      "filename": "aira-137903469041.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 2509987892,
+      "name": "Vivanta by Taj",
+      "category": "hotel",
+      "lat": 12.9867004,
+      "lng": 77.7376125,
+      "distanceLabel": "2.2 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 2181,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/250998789",
+      "subtype": "hotel",
+      "image": "/images/poi/aira-2509987892.avif",
+      "imageCredit": "Vivanta Hotels / WedMeGood",
+      "imageSource": "https://www.wedmegood.com/wedding-venues/Vivanta-Bengaluru-Whitefield-1073547"
+    },
+    "source": {
+      "id": 2509987892,
+      "sourceImage": "https://image.wedmegood.com/resized/800X/uploads/member/1073547/1723209220_Hotel_Facade_8.jpg",
+      "sourcePage": "https://www.wedmegood.com/wedding-venues/Vivanta-Bengaluru-Whitefield-1073547",
+      "credit": "Vivanta Hotels / WedMeGood",
+      "filename": "aira-2509987892.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 11561964532,
+      "name": "Kadugodi Reserved Forest",
+      "category": "park",
+      "lat": 12.9872159,
+      "lng": 77.7460902,
+      "distanceLabel": "2.2 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 2208,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/1156196453",
+      "subtype": "park",
+      "image": "/images/poi/aira-11561964532.avif",
+      "imageCredit": "Kadugodi Tree Park / Mindtrip",
+      "imageSource": "https://mindtrip.ai/attraction/bengaluru-karnataka/kadugodi-tree-park/at-c0Gd8ulm"
+    },
+    "source": {
+      "id": 11561964532,
+      "sourceImage": "https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format%3Dwebp%2Cw%3D1200/QwRY54Li1HMwD7oNfomcyFiVgy12WdHsO3vfSAiIiq",
+      "sourcePage": "https://mindtrip.ai/attraction/bengaluru-karnataka/kadugodi-tree-park/at-c0Gd8ulm",
+      "credit": "Kadugodi Tree Park / Mindtrip",
+      "filename": "aira-11561964532.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 57601977511,
+      "name": "Sri Sathya Sai Hospital",
+      "category": "bus_stop",
+      "lat": 12.9811949,
+      "lng": 77.7275361,
+      "distanceLabel": "2.2 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 2211,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/5760197751",
+      "subtype": "station",
+      "image": "/images/poi/aira-57601977511.avif",
+      "imageCredit": "Sameer2905",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sri_Sathya_Sai_Hospital_metro_station_(Feb_%2723).jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 57601977511,
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/9/96/Sri_Sathya_Sai_Hospital_metro_station_%28Feb_%2723%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sri_Sathya_Sai_Hospital_metro_station_(Feb_%2723).jpg",
+      "credit": "Sameer2905",
+      "filename": "aira-57601977511.avif",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 57601977491,
+      "name": "Pattandur Agrahara",
+      "category": "bus_stop",
+      "lat": 12.9876393,
+      "lng": 77.7377718,
+      "distanceLabel": "2.3 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 2278,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/5760197749",
+      "subtype": "station",
+      "image": "/images/poi/aira-57601977491.avif",
+      "imageCredit": "Sameer2905",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pattandur_Agrahara_metro_station_(Platform).jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 57601977491,
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pattandur_Agrahara_metro_station_%28Platform%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pattandur_Agrahara_metro_station_(Platform).jpg",
+      "credit": "Sameer2905",
+      "filename": "aira-57601977491.avif",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 193061263,
+      "name": "Varthur Lake",
+      "category": "landmark",
+      "lat": 12.9483689,
+      "lng": 77.7346424,
+      "distanceLabel": "2.3 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 2309,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/relation/19306126",
+      "subtype": "water",
+      "image": "/images/poi/aira-193061263.avif",
+      "imageCredit": "Rasool Varthur",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Evening_sky_at_Varthur_Lake_-_panoramio.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "source": {
+      "id": 193061263,
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/9/93/Evening_sky_at_Varthur_Lake_-_panoramio.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Evening_sky_at_Varthur_Lake_-_panoramio.jpg",
+      "credit": "Rasool Varthur",
+      "filename": "aira-193061263.avif",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 15118143722,
+      "name": "Aster Whitefield Hospital",
+      "category": "hospital",
+      "lat": 12.9890029,
+      "lng": 77.7338372,
+      "distanceLabel": "2.6 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 2551,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/1511814372",
+      "subtype": "hospital",
+      "image": "/images/poi/aira-15118143722.avif",
+      "imageCredit": "Aster Hospitals",
+      "imageSource": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore"
+    },
+    "source": {
+      "id": 15118143722,
+      "sourceImage": "https://www.asterhospitals.in/sites/default/files/2022-09/742_488.jpg",
+      "sourcePage": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+      "credit": "Aster Hospitals",
+      "filename": "aira-15118143722.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 1227375312,
+      "name": "Sheraton Grand Whitefield",
+      "category": "hotel",
+      "lat": 12.9892353,
+      "lng": 77.7301089,
+      "distanceLabel": "2.7 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 2748,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/way/122737531",
+      "subtype": "hotel",
+      "image": "/images/poi/aira-1227375312.avif",
+      "imageCredit": "Sheraton Grand / ACM SIGMOD 2026",
+      "imageSource": "https://2026.sigmod.org/venue.shtml"
+    },
+    "source": {
+      "id": 1227375312,
+      "sourceImage": "https://2026.sigmod.org/images/sheraton_faccade.jpg",
+      "sourcePage": "https://2026.sigmod.org/venue.shtml",
+      "credit": "Sheraton Grand / ACM SIGMOD 2026",
+      "filename": "aira-1227375312.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 21892048781,
+      "name": "Windmills Craftworks",
+      "category": "dining",
+      "lat": 12.982529,
+      "lng": 77.7217679,
+      "distanceLabel": "2.8 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 2788,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/2189204878",
+      "subtype": "restaurant",
+      "website": "https://windmills-india.com/",
+      "image": "/images/poi/aira-21892048781.avif",
+      "imageCredit": "Windmills Craftworks / FF21",
+      "imageSource": "https://www.ff21.in/blog/top-10-restaurants-near-whitefield-you-must-try"
+    },
+    "source": {
+      "id": 21892048781,
+      "sourceImage": "https://static.wixstatic.com/media/3a848c_700ef8b9021c4d6aa80f7a2132ef17aa~mv2.jpg",
+      "sourcePage": "https://www.ff21.in/blog/top-10-restaurants-near-whitefield-you-must-try",
+      "credit": "Windmills Craftworks / FF21",
+      "filename": "aira-21892048781.avif",
+      "license": "Copyright retained by source. Confirm permission before public launch.",
+      "reviewed": true
+    },
+    "curated": false
+  },
+  {
+    "poi": {
+      "id": 57601977441,
+      "name": "Whitefield (Kadugodi)",
+      "category": "bus_stop",
+      "lat": 12.9957428,
+      "lng": 77.7579489,
+      "distanceLabel": "3.5 km",
+      "timeLabel": "Route on selection",
+      "distanceMeters": 3542,
+      "distanceKind": "straight-line",
+      "source": "https://www.openstreetmap.org/node/5760197744",
+      "subtype": "station",
+      "image": "/images/poi/aira-57601977441.avif",
+      "imageCredit": "Chaitanya",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Whitefield(Kadugodi)_Metro.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "id": 57601977441,
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Whitefield%28Kadugodi%29_Metro.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Whitefield(Kadugodi)_Metro.jpg",
+      "credit": "Chaitanya",
+      "filename": "aira-57601977441.avif",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": true
+    },
+    "curated": false
+  }
+]

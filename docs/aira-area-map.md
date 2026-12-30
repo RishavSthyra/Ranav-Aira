@@ -1,32 +1,32 @@
 # AIRA area map
 
-The project pin is **12.9676728, 77.7424932**, resolved from the supplied Google Maps link on 22 December 2026. `data/map-location.json` is the shared origin for the marker, initial camera, reset, distance calculations and routes. The project-location marker uses the supplied local `/AIRA-by-Ranav-Bronze-Web.png` logo; the navigation-rail logo is separate and unchanged.
+The corrected project pin is **12.9893224, 77.7875641**, resolved from the user's [Google Maps link](https://maps.app.goo.gl/wrFVGSBmcFvJe4t67) on 30 December 2026. `data/map-location.json` is the shared origin for the marker, initial camera, reset, distance calculations and routes. The project-location marker uses the supplied local `/AIRA-by-Ranav-Bronze-Web.png` logo; the navigation-rail logo is separate and unchanged.
 
 ## Nearby places
 
-The live map has **99 selected places**: the 20 photo-backed venues in `data/poi.json` plus 79 mapped places in `data/aira-osm-pois.json`. The duplicate Sheelavathana Kere landmark was removed at the user's request; Sheelavanthana Kere Park remains with its photo. All 12 categories are enabled on first load. `Clear All` deselects them; the category controls restore them. The nearby panel contains only place rows, without a heading, search field or summary copy. Photo-backed places appear first, preserving the chosen sort order within each group. Category and distance filters still apply. Transit retains the internal `bus_stop` category key; shopping and healthcare include shops and clinics, not only malls and hospitals.
+The live map has **99 nearby-first places**: 13 prominent destinations in `data/poi.json` plus 86 mapped places in `data/aira-osm-pois.json`. The corrected origin is near Koraluru/Soukya Road, rather than the previous Whitefield pin 5.44 km to the southwest. Destinations include SOUKYA, Bangalore International Academy Whitefield, Sportonix, Delhi Public School Whitefield, Ujjval World School, Miracle Hospital, RxDx Kadugodi and Whitefield Railway Station.
 
-`data/aira-poi-selection.json` is the explicit 99-place selection limit, covering the user's screenshot examples and a balance of useful destinations. The larger raw OSM research snapshot is not imported by the app. `node scripts/build-aira-osm-pois.mjs` regenerates only the selected 79, with a hard count check, so rebuilding cannot republish thousands of places or restore the removed duplicate. OSM-derived data is attributed to OpenStreetMap contributors under ODbL; sources and import details are in `data/aira-poi-coverage.json`.
+The initial photo-first relocation kept too many old Whitefield destinations. After the user flagged the empty area around the real pin, geographic proximity took precedence over photography. The selection now includes Karnataka State Warehousing Godown Bus Stop (246 m), the warehousing campus (280 m), Tirumalashettyhalli Police Station (601 m), Soukya Hospital Junction (616 m), Thirumalashettyhalli Cross (768 m), the Soukya Road HP pump (842 m) and Koraluru Bus Stop (932 m). There are 16 places within 2 km, 47 within 3 km and 89 within 4 km; the farthest is 4,635 m away. Previously there were none within 1 km, only 9 within 3 km, and some as far as 9.9 km. Distances are **direct**, not driving distances. All 12 categories and the exact 99-place total remain. No pins have been shifted artificially to make old venues look closer.
 
-The original 20 venues retain their photos served locally as AVIF. Additional verified venue images are recorded in `data/aira-extra-photo-sources.json` and merged into the mapped dataset by the builder. Originals are resized to fit 960 by 640 without cropping or upscaling (quality 55 for the original batch, 52 for additional photos). Images load lazily in the directory; source images are not hotlinked. Per-image credit/processing captions were removed from desktop and mobile detail cards at the user's request. Source, photographer and licence records remain in the data files; required public attribution must be addressed before publication.
+`data/aira-map-relocation.json` records the nearby-first policy, explicit selected IDs, category counts, a 4.7 km maximum and minimum local-density thresholds. `data/aira-map-existing-photo-venues.json` is an archive of source identities and provenance, not an instruction to retain all old venues. `data/aira-map-photo-additions.json` records researched photo sources; only selected identities are published. `data/aira-poi-selection.json` is the generated explicit selection. The OSM snapshot contains 6,789 named features around the corrected origin; the builder rejects stale-origin snapshots, missing selected places, incorrect counts, distances outside the selection radius and insufficient local coverage.
 
-`data/aira-poi-coverage.json` records the exact photographed-place count and remaining missing-photo IDs/names. Unverified branch photos, generic advertising banners and inaccessible downloads are not published. These locations remain on the map and show an explicit photo-unavailable placeholder. The user has confirmed that no photo folder or Places API key is available; public-source image coverage is incomplete.
+The 25 photographed destinations use local AVIF derivatives, resized to fit 960 by 640 without cropping or upscaling. Existing venue-specific images are reused only for their actual venues. Photographs have been visually checked, rejecting stock/astronaut graphics, logos, a DJ promotional image and a wrongly attributed petrol-station photograph. The 74 destinations without an exact verified photograph use the explicit “Photo unavailable” placeholder. They are not excluded just because a farther venue has a photo. No generic or wrong-branch photos are substituted.
+
+All 25 active AVIFs decode successfully; their combined payload is roughly 1.8 MB. Directory images remain lazy-loaded, and no remote photo hotlinks or external Places API key are required at runtime. Sources, photographers, licences and derivative information are published at `/images/poi/credits.html`, linked from the map attribution control; detail cards remain free of per-image captions. Publicly accessible institutional/listing photographs are not automatically licensed for republication: permission is still required for copyright-retained sources. CC BY-SA derivatives retain their original licence.
+
+Distant Sheelavanthana Kere, Nallurahalli and Inner Circle destinations are no longer retained simply for their photographs. The three park selections are Kadugodi Park, Maithri Layout Park and Kadugodi Tree Park; nearby Koralur and Bhaktarahalli lakes are landmarks. Stale review snapshots for removed venues are removed, not reassigned to new ones. No ratings or review totals are invented. The compromised website attached to the mapped New Life Hospital is deliberately omitted.
 
 ## Map interface
 
-The arrival camera opens directly in 3D at zoom 16.8, pitch 55° and bearing 0°, centred on AIRA. Reset/reopen returns to this neighbourhood camera. The style selector still offers flat illustrated and Carto alternatives; camera mode changes wait for the map to load rather than relying on a startup timer.
+The existing map layout is unchanged by the relocation: desktop has the filter sidebar and its attached “Explore nearby” directory, while mobile retains its compact filters and expandable place list. All 12 categories start enabled. The directory respects the selected sort; the old photo-first secondary sort no longer pushes nearby unphotographed places below distant photographed ones. Searching, distance filtering, place details and route controls retain their established behavior. The current desktop category grid has two columns; the old four-column leaf-layout expectations do not describe this UI.
 
-The desktop map uses two rounded cream panels (`MapDiscoveryPanel.tsx` and its scoped CSS module), retaining the masterplan's cream/copper palette and magnolia engraving. The original uppercase Filters header has clear, collapse and close controls, without a pill background. Categories use a shared desktop/mobile four-column leaf grid with labels below fine outline icons. Selected leaves have muted copper shading and ivory icons; unselected leaves are pale peach. Category hover motion and transitions are intentionally absent. Paired distance/sort controls remain below. At the user's request, the earlier photo-led directory is restored: larger asymmetrically rounded images, serif place names, uppercase category labels and fine dividers instead of boxed cards. The oversized green field-guide masthead stays removed. Rows are shared between desktop and mobile. The directory remains free of search and summary copy, with verified-photo places first. Existing category, distance, sort, map-style, route and close/reopen behavior is retained. The panel is capped at 448 CSS pixels, with compact-height adjustments for laptops and a separate collapsible mobile list.
-
-The palette and artwork come from `MasterPlanFilters.module.css` and `public/illustrations/aira-magnolia-sketch.webp`; the masterplan itself is unchanged.
-
-Selected-place details use the same cream/copper palette, warm brown headings and copper directions button. Floating details and mobile list panels explicitly use absolute positioning; only the filter/directory containers use relative positioning. Browser regression checks cover card bounds at laptop, large desktop, tablet and phone sizes so the shared panel skin cannot push them behind the left navigation again.
+The arrival camera uses zoom 15.5 (wider than the old 16.8), pitch 55° and bearing 0°, centred on the corrected project pin. This gives nearby stops and services context rather than showing only the project building. Clicking the project marker can still zoom closer. The marker uses the local AIRA bronze logo. The only additional UI link is “Photo credits” inside the existing map attribution control.
 
 ## Rendering performance
 
-Map movement updates React only when crossing the 15.5 clustering boundary, not at every fractional zoom. Cluster paint arrays are stable, and the photo directory is memoized. Route animation lives in its own component, is capped at 30 updates per second and pauses for hidden tabs or reduced-motion preferences. The map canvas caps pixel ratio at 1.5 and disables multisample antialiasing; HTML controls remain at native screen resolution. Nearly opaque cream panels retain their colours and illustrations without a live backdrop blur over the moving map.
+Map movement updates React only when crossing the 15.5 clustering boundary, not at every fractional zoom. Cluster paint arrays are stable, and the photo directory is memoized. Route animation lives in its own component, is capped at 30 updates per second and pauses for hidden tabs or reduced-motion preferences. The map canvas caps pixel ratio at 1.5 and disables multisample antialiasing; HTML controls remain at native screen resolution. The existing sidebar styles and rendering policies are not changed by this data update.
 
-Run `$env:PROFILE_MAP='1'; node scripts/test-aira-map-clusters.mjs` in PowerShell for zoom style-write counters and deterministic route-animation checks. Add `$env:MAP_TEST_DPR='2'` to exercise the high-DPI cap. These checks use headless software rendering, not a hardware FPS benchmark.
+`node scripts/test-aira-map-relocation.mjs` verifies the corrected initial camera, all 99 desktop/mobile directory entries, category filtering, local AVIF responses, credits link and absence of page exceptions. The older `test-aira-map-clusters.mjs` also contains obsolete four-column/sidebar/photo-count assertions; it is not the relocation regression. Browser checks use headless software rendering, not a hardware FPS benchmark.
 
 ## Clustering behavior
 
@@ -36,26 +36,25 @@ Nearby places cluster within a 60-pixel radius in the zoomed-out area overview. 
 
 ## Distances
 
-The original 20 places have OSRM driving estimates. Additional places initially display clearly labelled direct distances, with no invented travel times. Driving routes load on selection only (not for every POI on startup), and are cached. Road snapping and campus entrance locations may affect routes; these are not live-traffic ETAs. Failed routing does not draw an invented road route. The route-cache namespace includes the new origin.
+All 99 directory labels and distance filters consistently use freshly calculated, clearly labelled straight-line distances from the corrected pin, so all selected places are available in the default 0–10 km range. The 13 prominent venues also retain newly fetched OSRM driving estimates and snapped road endpoints in provenance; those longer road distances are not confused with direct-distance filtering. No live-traffic times are invented. Driving routes load on selection only (not for every POI on startup), and are cached. Road snapping and campus entrance locations may affect routes; these are not live-traffic ETAs. Failed routing does not draw an invented road route. The route-cache namespace includes the new origin.
 
 ## Maintenance
 
-After editing the curated source list:
+The complete reproducible workflow is:
 
 ```sh
+node scripts/import-aira-osm-pois.mjs
+node scripts/prepare-aira-location-update.mjs
 node scripts/prepare-aira-map.mjs
-node scripts/test-aira-map-data.mjs
-```
-
-Pass venue IDs to refresh an existing image, for example `node scripts/prepare-aira-map.mjs 305`. The generator publishes the POI/provenance JSON only after every image and route succeeds. It requires network access and does not delete the previous project's unused assets.
-
-For additional POI photos:
-
-```sh
 node scripts/prepare-aira-extra-photos.mjs
 node scripts/build-aira-osm-pois.mjs
 node scripts/test-aira-map-data.mjs
-node scripts/test-aira-map-clusters.mjs
+node scripts/audit-aira-map-photos.mjs
+node scripts/test-aira-map-relocation.mjs
 ```
 
-Pass an ID to the extra-photo script to download/refresh a candidate for visual review. Set `reviewed: true` only after confirming the exact venue/branch. Normal runs skip unreviewed candidates. The builder rejects missing files for approved photos. The browser check uses installed Chrome and localhost:3000; screenshots are saved to a temporary folder.
+The relocation script generates source manifests and selection from the nearby-first spec, the source archive and exact OSM identities. It does not infer camera/tour coordinates or touch any panoramas. Set `photosReviewed` only after downloading candidate photographs and visually confirming the exact venue. An unreviewed photograph is never used; a missing active image file blocks publication. A selected venue without verified photography remains visible with “Photo unavailable.” The data regression checks actual OSM coordinates and local-density thresholds, not just total count and photo coverage.
+
+Use `node scripts/build-aira-osm-pois.mjs --candidates` to create a research-only candidate report under ignored `output/aira-map` without changing the live selection. `scripts/research-aira-map-photos.mjs` caches read-only source-page and image research there. Contact sheets from the audit also remain under ignored `output/`, not in the production payload.
+
+Pass venue IDs to the photo-preparation scripts to refresh a source. The main photo generator publishes POI/provenance JSON only after all conversions and route estimates succeed. It requires network access. Existing original assets are not deleted. The browser regression uses headless Chrome with software rendering against localhost:3000; it is not a hardware FPS benchmark.

@@ -1,0 +1,158 @@
+[
+  {
+    "osm": "way/1307192711",
+    "name": "Pragathi School and PU College, Kadugodi",
+    "sourcePage": "https://ezyschooling.com/school/pragathi-pu-college-kadugodi-bangalore-bengaluru/photos",
+    "sourceImage": "https://d3bat55ebwjhsf.cloudfront.net/schools/infra/images/pp.jpg",
+    "credit": "Pragathi PU College / Ezyschooling",
+    "category": "school"
+  },
+  {
+    "osm": "way/130645780",
+    "name": "Sri Sathya Sai Institute of Higher Learning, Brindavan",
+    "sourcePage": "https://www.sssihl.edu.in/about-us/campuses/",
+    "sourceImage": "https://www.sssihl.edu.in/wp-content/uploads/2019/09/SSSIHL-Campuses-BRN-1-570x507.jpg",
+    "credit": "Sri Sathya Sai Institute of Higher Learning",
+    "category": "school"
+  },
+  {
+    "osm": "way/26399625",
+    "name": "GR Tech Park",
+    "sourcePage": "https://nslinfratech.com/commercial-office-spaces-for-lease/gr-techpark-bengaluru-karnataka/",
+    "sourceImage": "https://nslinfratech.com/wp-content/uploads/2023/09/GR-Tech-park.jpg",
+    "credit": "NSL Infratech",
+    "category": "IT Company"
+  },
+  {
+    "osm": "way/1302227114",
+    "name": "Brigade Tech Park",
+    "sourcePage": "https://www.brigadegroup.com/commercial/projects/bengaluru/brigade-tech-park",
+    "sourceImage": "https://d1di04ifehjy6m.cloudfront.net/media/filer_public/31/98/3198a8df-2ecf-442a-9d8d-da8618b419be/desktop_-_1.webp",
+    "credit": "Brigade Group",
+    "category": "IT Company"
+  },
+  {
+    "osm": "node/11941186870",
+    "name": "Kadugodi Tree Park Metro Station",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kadugodi_Tree_Park_Metro.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/6/60/Kadugodi_Tree_Park_Metro.jpg",
+    "credit": "Chaitanya (ChaitanyaJo) / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "category": "bus_stop"
+  },
+  {
+    "osm": "way/1092941892",
+    "name": "Kannamangala Lake",
+    "sourcePage": "https://biometrust.blogspot.com/2020/10/kannamangala-lake-rejuvenation.html",
+    "sourceImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-kdZocGhYQM1TRx5ozZbMHvF5tnA6wh5VuZyv9mOwlzJ6PUjvl3hzJS9l7psAQC-OPKDhDno7WmygFrCCXSvTqJCJkvf_UwyU6LUt_o0grPecoh26CTQfNqLeBEke2ItDbdLe10JwXILr/s1200/IMG_20200804_084101.jpg",
+    "credit": "Biome Environmental Trust",
+    "category": "landmark"
+  },
+  {
+    "osm": "node/12901416853",
+    "name": "Netradyne, HM Tech Park",
+    "sourcePage": "https://hmconstructions.com/properties/hm-techpark/",
+    "sourceImage": "https://hmconstructions.com/wp-content/uploads/2023/04/techpark-banner.jpg",
+    "credit": "HM Constructions — HM Tech Park, home of Netradyne's Bengaluru office",
+    "filename": "aira-relocated-145130697.avif",
+    "category": "IT Company"
+  },
+  {
+    "osm": "way/1218498069",
+    "name": "The Pump House, Whitefield",
+    "sourcePage": "https://magicpin.in/Bangalore/Seegehalli/Restaurant/The-Pump-House%2C-Whitefield/store/190b82c",
+    "sourceImage": "https://img.magicpin.com/8194003_store_images_2.webp",
+    "credit": "The Pump House, Whitefield / Magicpin",
+    "category": "dining"
+  },
+  {
+    "osm": "way/1218498068",
+    "name": "Bogineni Coffee, Whitefield",
+    "sourcePage": "https://bogineniblack.com/Site/gallery",
+    "sourceImage": "https://bogineniblack.com/assets/uploads/gallery/CAFE_ENTRENCE_-_BOGINENI_COFFEE.jpeg",
+    "credit": "Bogineni Black / Bogineni Coffee",
+    "category": "dining"
+  },
+  {
+    "osm": "way/877769031",
+    "name": "Machaxi Sports Centre, Kadugodi",
+    "sourcePage": "https://magicpin.in/Bangalore/Belathur/Fitness/Machaxi-Sports-Center-Kadugodi-%28Nisha-Millets-Swimming%2C-Badminton-Courts%2C-Licensed-Sports-Shop%2C-Racquets-Gutting%29/store/1a5396c",
+    "sourceImage": "https://img.magicpin.com/8690746_store_images_0.jpg",
+    "credit": "Machaxi Kadugodi / Magicpin",
+    "category": "sports"
+  },
+  {
+    "osm": "way/283807068",
+    "name": "Arya Hub Mall",
+    "sourcePage": "https://www.thearyagroup.in/arya_hub.html",
+    "sourceImage": "https://www.thearyagroup.in/images/hub/hub_new.jpg",
+    "credit": "The Arya Group",
+    "category": "mall"
+  },
+  {
+    "osm": "node/12874807511",
+    "name": "Vishal Mega Mart, Hope Farm",
+    "sourcePage": "https://magicpin.in/Bangalore/Itpl/Fashion/Vishal-Mega-Mart/store/3784a2",
+    "sourceImage": "https://img.magicpin.com/1332190_store_images_0.jpg",
+    "credit": "Vishal Mega Mart, Hope Farm / Magicpin",
+    "category": "mall"
+  },
+  {
+    "osm": "node/12260570017",
+    "name": "Seven Seas Seafood Restaurant",
+    "sourcePage": "https://magicpin.in/Bangalore/Seegehalli/Restaurant/Seven-Seas-Seafood-Restaurant/store/16c9ac8",
+    "sourceImage": "https://img.magicpin.com/7418926_store_images_0.jpeg",
+    "credit": "Seven Seas Seafood Restaurant / Magicpin",
+    "category": "dining"
+  },
+  {
+    "osm": "way/130645776",
+    "name": "Brindavan Ashram",
+    "sourcePage": "https://www.srisathyasai.org/pages/sai-brindavan-travel.html",
+    "sourceImage": "https://www.srisathyasai.org/pages/assets/img/sai/brindavan-2.jpg",
+    "credit": "Sri Sathya Sai Central Trust",
+    "category": "worship"
+  },
+  {
+    "osm": "node/12951565827",
+    "name": "Breakout Escape Rooms, Whitefield",
+    "sourcePage": "https://www.venuelook.com/bangalore/41678-breakout-escape-rooms-in-whitefield/photos",
+    "sourceImage": "https://cdn.venuelook.com/uploads/space_41678/1759750668_595x400.png",
+    "credit": "Breakout Escape Rooms, Whitefield / VenueLook",
+    "category": "sports"
+  },
+  {
+    "osm": "node/1431901822",
+    "name": "Whitefield Post Office",
+    "sourcePage": "https://www.flickr.com/photos/shastrix/14769430636",
+    "sourceImage": "https://live.staticflickr.com/5566/14769430636_da089b2e87_b.jpg",
+    "credit": "ShāstriXānanda (shastrix) / Flickr",
+    "category": "services",
+    "photoNote": "Archival photograph of the Whitefield post office's hours board, taken July 2014. It does not establish current opening hours."
+  },
+  {
+    "osm": "way/240823217",
+    "name": "Vagdevi Vilas School, Varthur",
+    "sourcePage": "https://www.vvsv.edu.in/",
+    "sourceImage": "https://www.vvsv.edu.in/wp-content/uploads/2018/10/new-slide1.jpg",
+    "credit": "Vagdevi Vilas School, Varthur",
+    "category": "school"
+  },
+  {
+    "osm": "way/1151111327",
+    "name": "Vishwa Vidyapeeth School, Varthur",
+    "sourcePage": "https://vishwavidyapeeth.edu.in/cbse-varthur/",
+    "sourceImage": "https://vishwavidyapeeth.edu.in/cbse-varthur/wp-content/uploads/2025/10/school-campus.jpg",
+    "credit": "Vishwa Vidyapeeth School, Varthur",
+    "category": "school"
+  },
+  {
+    "osm": "way/1152481905",
+    "name": "Holiday Inn Express Bengaluru Whitefield ITPL",
+    "sourcePage": "https://www.ihg.com/holidayinnexpress/hotels/us/en/whitefield/blrep/hoteldetail",
+    "sourceImage": "https://digital.ihg.com/is/image/ihg/holiday-inn-express-bengaluru-5740571204-4x3?wid=960&qlt=85",
+    "credit": "IHG Hotels & Resorts",
+    "category": "hotel"
+  }
+]

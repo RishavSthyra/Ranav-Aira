@@ -1,7 +1,17 @@
 import reviews from "@/data/aira-poi-reviews.json";
 
 export const reviewSnapshot = reviews;
-export const poiReviewsById = new Map(reviews.places.map(place => [place.poiId, place]));
+type PoiReview = {
+  poiId: number;
+  rating: number;
+  reviewCount: number;
+  sourceUrl: string;
+};
+// A valid selection may have no verified review snapshots. Keep the schema
+// explicit instead of inferring `never` from an empty JSON array.
+export const poiReviewsById = new Map<number, PoiReview>(
+  (reviews.places as PoiReview[]).map(place => [place.poiId, place]),
+);
 export const DISCOVERY_MAX_DISTANCE_KM = 10;
 
 export type DiscoveryFilters = {

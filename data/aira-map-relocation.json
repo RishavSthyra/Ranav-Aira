@@ -1,0 +1,172 @@
+{
+  "checkedOn": "2026-12-30",
+  "locationSource": "https://maps.app.goo.gl/wrFVGSBmcFvJe4t67",
+  "origin": {
+    "lat": 12.9893224,
+    "lng": 77.7875641
+  },
+  "limit": 99,
+  "categoryCounts": {
+    "school": 12,
+    "hospital": 10,
+    "mall": 10,
+    "bus_stop": 16,
+    "IT Company": 5,
+    "park": 3,
+    "landmark": 4,
+    "sports": 6,
+    "dining": 10,
+    "hotel": 6,
+    "services": 11,
+    "worship": 6
+  },
+  "existingPhotoVenueIds": [
+    304
+  ],
+  "newPhotoVenues": [
+    {
+      "osm": "way/773155041",
+      "name": "Bangalore International Academy, Whitefield",
+      "category": "school",
+      "sourcePage": "https://biawhitefield.in/",
+      "sourceImage": "https://biawhitefield.in/wp-content/uploads/2025/07/School_Front_Image-1.jpeg",
+      "credit": "Bangalore International Academy, Whitefield"
+    },
+    {
+      "osm": "way/319989376",
+      "name": "Delhi Public School, Whitefield",
+      "category": "school",
+      "sourcePage": "https://dpswhitefield.org/",
+      "sourceImage": "https://dpswhitefield.org/wp-content/uploads/2021/02/Mallasandra.jpg",
+      "credit": "Delhi Public School, Whitefield"
+    },
+    {
+      "osm": "way/1287904688",
+      "name": "Ujjval World School",
+      "category": "school",
+      "sourcePage": "https://ujjvalworldschool.org/",
+      "sourceImage": "https://ujjvalworldschool.org/wp-content/uploads/2024/12/best-cbse-school-in-whitefield.webp",
+      "credit": "Ujjval World School"
+    },
+    {
+      "osm": "way/1235776032",
+      "name": "Valistus International School",
+      "category": "school",
+      "sourcePage": "https://ezyschooling.com/school/valistus-international-school-whitefield-bangalore-bengaluru/photos",
+      "sourceImage": "https://d3bat55ebwjhsf.cloudfront.net/schools/2026-03-23_16-33-43/b35e/infra/images/Valistus-19.webp",
+      "credit": "Valistus International School / Ezyschooling",
+      "filename": "aira-valistus-campus.avif"
+    },
+    {
+      "osm": "way/1307192645",
+      "name": "Chrysalis High, Kadugodi",
+      "category": "school",
+      "sourcePage": "https://chrysalishigh.com/campuses/bangalore/kadugodi/",
+      "sourceImage": "https://chrysalishigh.com/images/campuses/kadugodi/hero.png",
+      "credit": "Chrysalis High, Kadugodi"
+    },
+    {
+      "osm": "way/773155042",
+      "name": "SOUKYA International Holistic Health Centre",
+      "category": "hospital",
+      "sourcePage": "https://www.soukya.com/",
+      "sourceImage": "https://d1m3k9ghxaebb7.cloudfront.net/images/Entrance.jpg",
+      "credit": "SOUKYA International Holistic Health Centre"
+    },
+    {
+      "osm": "way/251275242",
+      "name": "Ayurvedagram Heritage Wellness Centre",
+      "category": "hospital",
+      "sourcePage": "https://www.ayurvedagram.com/",
+      "sourceImage": "https://www.ayurvedagram.com/cdn/shop/files/ayurvedagram-heritage-wellness-centre-dusk.webp?height=800&v=1795066543",
+      "credit": "Ayurvedagram Heritage Wellness Centre"
+    },
+    {
+      "osm": "way/1127413532",
+      "name": "Miracle Hospital, Whitefield",
+      "category": "hospital",
+      "sourcePage": "https://miraclehospital.care/",
+      "sourceImage": "https://miraclehospital.care/wp-content/uploads/2026/12/mh-band-patient-room.jpg",
+      "credit": "Miracle Hospital, Whitefield"
+    },
+    {
+      "osm": "node/4446887432",
+      "name": "RxDx Multispeciality Clinic, Kadugodi",
+      "category": "hospital",
+      "sourcePage": "https://rxdx.in/rxdx-kadugodi/",
+      "sourceImage": "https://rxdx.in/wp-content/uploads/2026/01/rxdx-kadugodi.jpg",
+      "credit": "RxDx Healthcare, Kadugodi"
+    },
+    {
+      "osm": "node/1177705836",
+      "name": "Whitefield Railway Station",
+      "category": "bus_stop",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Whitefield_railway_station.jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/9/97/Whitefield_railway_station.jpg",
+      "credit": "Santosh4118 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "osm": "way/145130697",
+      "name": "HM Tech Park",
+      "category": "IT Company",
+      "sourcePage": "https://hmconstructions.com/properties/hm-techpark/",
+      "sourceImage": "https://hmconstructions.com/wp-content/uploads/2023/04/techpark-banner.jpg",
+      "credit": "HM Constructions"
+    },
+    {
+      "osm": "way/1283254730",
+      "name": "Sportonix Sports Arena",
+      "category": "sports",
+      "sourcePage": "https://mytribe.in/sportonixsports/cricket-coaching",
+      "sourceImage": "https://assets.mytribe.in/insecure/rs:fit:960:640/f:webp/plain/s3://mytribe-assets-production/b75cd49f-3f81-4ea1-9e43-3f72ddb75236",
+      "credit": "Sportonix Sports Arena / MyTribe",
+      "filename": "aira-sportonix-arena.avif"
+    }
+  ],
+  "nameOverrides": {
+    "3084686691": "Karnataka State Warehousing Godown Bus Stop",
+    "15827408231": "Soukya Hospital Junction Bus Stop",
+    "18725842541": "Thirumalashettyhalli Cross Bus Stop",
+    "3084658571": "Koraluru Bus Stop",
+    "3084688621": "Samethanahalli Bus Stop",
+    "1243861542": "HP Petrol Pump, Soukya Road",
+    "13070581062": "Bharat Petroleum, Channasandra",
+    "29871480961": "Corporation City Bank",
+    "44469381971": "New Life Hospital, Kadugodi",
+    "44451637201": "Sky Diagnostic Centre, Kumbena Agrahara",
+    "72029357751": "Bhaktarahalli Primary Health Centre",
+    "11561964532": "Kadugodi Tree Park",
+    "14108523232": "Bloom Hotel, Whitefield",
+    "29871481021": "New Udupi Hotel, Channasandra"
+  },
+  "selectionMode": "nearby-first",
+  "maxDistanceMeters": 4700,
+  "minimumWithinMeters": { "1000": 7, "2000": 16, "3000": 45, "4000": 85 },
+  "additionalByCategory": {
+    "school": [17598577081, 13071927112, 14540538462, 1306457802, 13149914992, 2395726552],
+    "hospital": [72029359061, 44469381971, 44451637201, 72029357751, 124609411261, 44480986551],
+    "mall": [29871474801, 98386324271, 121351605651, 111246464071, 143423287711, 138075787121, 103079902821, 134206807951, 2838070682, 128748075111],
+    "bus_stop": [3084686691, 15827408231, 18725842541, 3084658571, 3084688621, 5980350601, 5173714791, 24735419451, 5915649691, 24735132301, 24823948141, 3086614581, 25464040891, 3086625921, 1301272462],
+    "IT Company": [1447683202, 452698342, 14540517202, 14540517382],
+    "park": [12879046742, 4992562972, 11561964532],
+    "landmark": [10929418952, 10929418932, 130434095831, 10929418922],
+    "sports": [7046337952, 129991572781, 128528125641, 130224179271, 8777690312],
+    "dining": [29871481021, 40230906181, 44451465261, 42532294931, 122605700171, 35925222491, 130433942901, 136196673771, 12184980692, 12184980682],
+    "hotel": [12357760332, 14108523232, 1473806112, 2567282092, 130187347161, 39561309541],
+    "services": [24735147681, 1243861542, 13070580952, 13070581062, 29871480961, 40230868191, 29871480471, 29871480501, 13071927292, 14972170771, 1364926542],
+    "worship": [13071927182, 137622781511, 13041066492, 24735112831, 1306457762, 13609241962]
+  },
+  "photosReviewed": true,
+  "existingPhotoOverrides": {
+    "315": {
+      "filename": "aira-hopefarm-metro-platform.avif",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hopefarm_Channasandra_metro_station_(Platform).jpg",
+      "sourceImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hopefarm_Channasandra_metro_station_%28Platform%29.jpg/960px-Hopefarm_Channasandra_metro_station_%28Platform%29.jpg",
+      "credit": "Sameer2905 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  }
+}

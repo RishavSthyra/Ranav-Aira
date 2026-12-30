@@ -113,7 +113,7 @@ type MapDisplayMode = "normal" | "carto" | "3d";
 const centerPlace = mapLocation;
 const DEFAULT_MAP_CAMERA = {
   center: [centerPlace.lng, centerPlace.lat] as [number, number],
-  zoom: 16.8,
+  zoom: 15.5,
   pitch: 55,
   bearing: 0,
 };
@@ -1515,11 +1515,9 @@ export function CustomStyleExample() {
     selectedDisplayPoi ? routeLookup.get(selectedDisplayPoi.id) : null,
     selectedDisplayPoi,
   );
-  // Keep the selected ordering within each group, with real photos shown first.
-  const listedPois = useMemo(() => [...visiblePois].sort((left, right) =>
-    Number(Boolean(right.image || right.images?.some(Boolean))) -
-    Number(Boolean(left.image || left.images?.some(Boolean))),
-  ), [visiblePois]);
+  // Respect the selected sort: a farther photographed venue must not jump
+  // ahead of the closest local stops/services when "Nearest first" is selected.
+  const listedPois = visiblePois;
   const placeRows = useMemo(() => listedPois.map(poi => ({
         id: poi.id, name: poi.name, category: categoryMeta[poi.category].label,
         image: getPoiImage(poi), hasPhoto: Boolean(poi.image || poi.images?.some(Boolean)),
@@ -1591,7 +1589,7 @@ export function CustomStyleExample() {
           theme="light"
           attributionControl={{
             compact: true,
-            customAttribution: '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Nearby places © OpenStreetMap contributors · ODbL</a>',
+            customAttribution: '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Nearby places © OpenStreetMap contributors · ODbL</a> · <a href="/images/poi/credits.html" target="_blank" rel="noopener noreferrer">Photo credits</a>',
           }}
           projection={MAP_PROJECTION}
           pixelRatio={typeof window === "undefined" ? 1 : Math.min(window.devicePixelRatio || 1, 1.5)}

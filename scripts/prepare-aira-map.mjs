@@ -15,6 +15,11 @@ const output = path.join(root, 'public/images/poi');
 await mkdir(output, { recursive: true });
 const pois = [];
 const provenance = [];
+const directDistance = (a, b) => {
+  const r = Math.PI / 180;
+  const h = Math.sin((b.lat - a.lat) * r / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin((b.lng - a.lng) * r / 2) ** 2;
+  return Math.round(12742000 * Math.atan2(Math.sqrt(h), Math.sqrt(1 - h)));
+};
 for (const source of sources) {
   const target = path.join(output, source.filename);
   try {
@@ -40,14 +45,18 @@ for (const source of sources) {
   }
   const distanceLabel = route.distance < 1000 ? `${Math.round(route.distance / 10) * 10} m` : `${(route.distance / 1000).toFixed(1)} km`;
   const timeLabel = `~${Math.max(1, Math.round(route.duration / 60))} min`;
+  const meters = directDistance(project, source);
   pois.push({ id: source.id, name: source.name, category: source.category,
-    lng: source.lng, lat: source.lat, distanceLabel, timeLabel,
+    lng: source.lng, lat: source.lat,
+    distanceLabel: meters < 1000 ? `${Math.round(meters / 10) * 10} m` : `${(meters / 1000).toFixed(1)} km`,
+    timeLabel: 'Route on selection', distanceMeters: meters, distanceKind: 'straight-line',
     image: `/images/poi/${source.filename}`, imageCredit: source.credit, imageSource: source.sourcePage,
     ...(source.licenseUrl ? { imageLicenseUrl: source.licenseUrl } : {}),
   });
   provenance.push({ ...source, conversion: 'Resized to fit 960×640 without cropping; converted to AVIF quality 55. No retouching.',
     distanceSource: endpoint, distanceMeters: route.distance, durationSeconds: route.duration,
-    routeNote: 'OSRM driving estimate; no live traffic. Snaps to nearby mapped roads; campus entrances can differ.',
+    directDistanceMeters: meters,
+    routeNote: 'OSRM driving estimate; no live traffic. Directory filters/labels use direct distances consistently for all 99 places; a driving route is fetched on selection. Snaps to nearby mapped roads; campus entrances can differ.',
     routeSnaps: result.waypoints?.map(({ location, distance }) => ({ location, distance })),
   });
   console.log(`${source.name}: ${distanceLabel}, ${timeLabel}; AVIF ready`);

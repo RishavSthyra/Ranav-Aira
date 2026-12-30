@@ -1,109 +1,173 @@
 {
   "limit": 99,
-  "note": "20 established photo-backed destinations plus 79 explicitly selected nearby places. Sheelavanthana Kere is retained only as a park, without the duplicate lake landmark. Retains screenshot examples, limits duplicate branches and balances categories.",
+  "origin": {
+    "lat": 12.9893224,
+    "lng": 77.7875641
+  },
+  "checkedOn": "2026-12-30",
+  "selectionMode": "nearby-first",
+  "note": "99 nearby-first destinations around the corrected Koraluru/Soukya Road pin, including local bus stops, services and lakes. Proximity and useful category coverage take precedence over photos. Never translate a venue or substitute another branch photograph.",
+  "maxDistanceMeters": 4700,
+  "minimumWithinMeters": {
+    "1000": 7,
+    "2000": 16,
+    "3000": 45,
+    "4000": 85
+  },
+  "excludedWebsiteIds": [
+    44469381971
+  ],
+  "categoryCounts": {
+    "school": 12,
+    "hospital": 10,
+    "mall": 10,
+    "bus_stop": 16,
+    "IT Company": 5,
+    "park": 3,
+    "landmark": 4,
+    "sports": 6,
+    "dining": 10,
+    "hotel": 6,
+    "services": 11,
+    "worship": 6
+  },
+  "nameOverrides": {
+    "1243861542": "HP Petrol Pump, Soukya Road",
+    "1306457762": "Brindavan Ashram",
+    "1306457802": "Sri Sathya Sai Institute of Higher Learning, Brindavan",
+    "1473806112": "Four Points by Sheraton",
+    "2838070682": "Arya Hub Mall",
+    "3084658571": "Koraluru Bus Stop",
+    "3084686691": "Karnataka State Warehousing Godown Bus Stop",
+    "3084688621": "Samethanahalli Bus Stop",
+    "11561964532": "Kadugodi Tree Park",
+    "13071927112": "Pragathi School and PU College, Kadugodi",
+    "10929418922": "Kannamangala Lake",
+    "12184980692": "The Pump House, Whitefield",
+    "12184980682": "Bogineni Coffee, Whitefield",
+    "8777690312": "Machaxi Sports Centre, Kadugodi",
+    "128748075111": "Vishal Mega Mart, Hope Farm",
+    "122605700171": "Seven Seas Seafood Restaurant",
+    "15827408231": "Soukya Hospital Junction Bus Stop",
+    "18725842541": "Thirumalashettyhalli Cross Bus Stop",
+    "13070581062": "Bharat Petroleum, Channasandra",
+    "29871480961": "Corporation City Bank",
+    "44469381971": "New Life Hospital, Kadugodi",
+    "44451637201": "Sky Diagnostic Centre, Kumbena Agrahara",
+    "72029357751": "Bhaktarahalli Primary Health Centre",
+    "14108523232": "Bloom Hotel, Whitefield",
+    "29871481021": "New Udupi Hotel, Channasandra"
+  },
   "additionalByCategory": {
     "school": [
-      6736583892,
-      1298438372,
-      26236137431,
-      17113550171,
-      1364770812,
-      14144733832,
-      10882090242,
-      1226684682,
-      10783169671,
-      19908640851
+      17598577081,
+      13071927112,
+      14540538462,
+      1306457802,
+      13149914992,
+      2395726552
     ],
     "hospital": [
-      6741060572,
-      128603999331,
-      125002985731,
-      118986393221,
-      10753623352,
-      15118143722,
-      14708336101,
-      26233245311
+      72029359061,
+      44469381971,
+      44451637201,
+      72029357751,
+      124609411261,
+      44480986551
     ],
     "mall": [
-      6736583842,
-      129874287101,
-      129874287021,
-      1305102762,
-      98625172121,
-      99658641771,
-      2493536572,
-      3484538712
+      29871474801,
+      98386324271,
+      121351605651,
+      111246464071,
+      143423287711,
+      138075787121,
+      103079902821,
+      134206807951,
+      2838070682,
+      128748075111
     ],
     "bus_stop": [
-      24866177581,
-      16942317611,
-      24823046631,
-      57601977511,
-      57601977491,
-      57601977441
+      3084686691,
+      15827408231,
+      18725842541,
+      3084658571,
+      3084688621,
+      5980350601,
+      5173714791,
+      24735419451,
+      5915649691,
+      24735132301,
+      24823948141,
+      3086614581,
+      25464040891,
+      3086625921,
+      1301272462
     ],
     "IT Company": [
-      946857142,
-      4946789772,
-      1814616042,
-      15648141171,
-      62130845521
+      1447683202,
+      452698342,
+      14540517202,
+      14540517382
     ],
     "park": [
-      6417619362,
-      1224018622,
-      190730623,
-      11561964532,
+      12879046742,
       4992562972,
-      1226864522
+      11561964532
     ],
     "landmark": [
-      14837135281,
-      17093791701,
-      137903469041,
-      193061263
+      10929418952,
+      10929418932,
+      130434095831,
+      10929418922
     ],
     "sports": [
-      1307303612,
-      59032981061,
-      11553691962,
-      12397903422,
-      12335418532
+      7046337952,
+      129991572781,
+      128528125641,
+      130224179271,
+      8777690312
     ],
     "dining": [
-      53569914351,
-      26960723631,
-      3465361132,
-      126320358631,
-      21892048781,
-      98740590551,
-      136614825121,
-      36543805631,
-      14372063041
+      29871481021,
+      40230906181,
+      44451465261,
+      42532294931,
+      122605700171,
+      35925222491,
+      130433942901,
+      136196673771,
+      12184980692,
+      12184980682
     ],
     "hotel": [
-      10567956472,
-      5271883512,
+      12357760332,
+      14108523232,
       1473806112,
-      2509987892,
-      1227375312
+      2567282092,
+      130187347161,
+      39561309541
     ],
     "services": [
-      14319018221,
-      102394076491,
-      14382631941,
-      90027073521,
-      26960723611,
-      26232511811,
-      10726747292,
-      107167728901
+      24735147681,
+      1243861542,
+      13070580952,
+      13070581062,
+      29871480961,
+      40230868191,
+      29871480471,
+      29871480501,
+      13071927292,
+      14972170771,
+      1364926542
     ],
     "worship": [
-      17235904701,
-      14708336471,
-      9897709851,
-      4774852932,
-      3484550902
+      13071927182,
+      137622781511,
+      13041066492,
+      24735112831,
+      1306457762,
+      13609241962
     ]
   }
 }
