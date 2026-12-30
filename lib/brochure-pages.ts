@@ -1,4 +1,4 @@
-import brochure from "../public/brochures/aira-midnight-v1-lounge/manifest.json";
+import brochure from "../public/brochures/aira-midnight-v5-updated-renders/manifest.json";
 
 export const BROCHURE_PAGE_WIDTH = brochure.pages[0].width;
 export const BROCHURE_PAGE_HEIGHT = brochure.pages[0].height;
@@ -39,6 +39,26 @@ export function getBrochureSpread(currentIndex: number, singlePage = false) {
   if (singlePage || index === 0 || index === last) return [index];
   const left = index % 2 === 1 ? index : index - 1;
   return [left, left + 1];
+}
+
+export function getBrochureTurnTarget(currentIndex: number, direction: "previous" | "next", singlePage = false) {
+  const spread = getBrochureSpread(currentIndex, singlePage);
+  if (singlePage) return Math.max(0, Math.min(BROCHURE_PAGES.length - 1, currentIndex + (direction === "next" ? 1 : -1)));
+  return direction === "next" ? Math.min(BROCHURE_PAGES.length - 1, spread.at(-1)! + 1)
+    : Math.max(0, spread[0] - 2);
+}
+
+export function getBrochureTurnIndexes(currentIndex: number, targetIndex: number, singlePage = false) {
+  return [...new Set([...getBrochureSpread(currentIndex, singlePage), ...getBrochureSpread(targetIndex, singlePage)])];
+}
+
+export function getBrochureActiveIndexes(currentIndex: number, requestedIndex: number | null = null, outgoingIndex: number | null = null) {
+  const indexes = new Set<number>();
+  for (const center of [currentIndex, requestedIndex, outgoingIndex]) {
+    if (center === null) continue;
+    for (let index = Math.max(0, center - 2); index <= Math.min(BROCHURE_PAGES.length - 1, center + 6); index++) indexes.add(index);
+  }
+  return indexes;
 }
 
 export function getBrochurePageSize(availableWidth: number, availableHeight: number, singlePage = false) {

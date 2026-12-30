@@ -20,7 +20,7 @@ export default function DeckPage() {
   return (
     <>
       {BROCHURE_PRIORITY_PAGE_SRCS.map((src) => (
-        <link key={src} rel="preload" as="image" href={src} />
+        <link key={src} rel="preload" as="image" href={src} type="image/avif" fetchPriority="high" />
       ))}
       <FlipBookDeck />
     </>

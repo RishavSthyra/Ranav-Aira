@@ -51,7 +51,7 @@ function cacheBrochureImage(url: string): Promise<void> {
   if (existing) return existing;
   const controller = new AbortController();
   const timeout = window.setTimeout(() => controller.abort(), 30_000);
-  const task = fetch(url, { cache: "force-cache", signal: controller.signal })
+  const task = fetch(url, { cache: "force-cache", priority: "low", signal: controller.signal })
     .then(async response => {
       if (!response.ok) return;
       await response.arrayBuffer();

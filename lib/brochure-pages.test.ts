@@ -4,13 +4,15 @@ import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import sharp from "sharp";
-import brochure from "../public/brochures/aira-midnight-v1-lounge/manifest.json";
-import { BROCHURE_PAGES, BROCHURE_PAGE_ASPECT_RATIO, BROCHURE_FLOOR_PLAN_START_PAGE, BROCHURE_LAST_PAGE_SRC, getBrochurePageWindow, getBrochurePageSize, getBrochureSpread } from "./brochure-pages";
+import brochure from "../public/brochures/aira-midnight-v5-updated-renders/manifest.json";
+import { BROCHURE_PAGES, BROCHURE_PAGE_ASPECT_RATIO, BROCHURE_FLOOR_PLAN_START_PAGE, BROCHURE_LAST_PAGE_SRC, getBrochurePageWindow, getBrochurePageSize, getBrochureSpread, getBrochureActiveIndexes, getBrochureTurnTarget, getBrochureTurnIndexes } from "./brochure-pages";
 
 test("all 40 AIRA AVIFs appear once in exact numbered order, without legacy TULA artwork", () => {
   const supplied = fs.readdirSync(path.join("public", brochure.folder)).filter(file => file.endsWith(".avif")).sort();
   assert.equal(BROCHURE_PAGES.length, 40);
-  assert.equal(brochure.folder, "brochures/aira-midnight-v1-lounge");
+  assert.equal(brochure.folder, "brochures/aira-midnight-v5-updated-renders");
+  assert.equal(brochure.source.file, "AIRA-Midnight-V5-Updated-Renders-Individual-Pages.pdf");
+  assert(brochure.totalBytes < 10 * 1024 * 1024, "The complete 40-page deck stays under 10 MiB");
   assert.deepEqual(brochure.pages.map(page => page.file), supplied);
   assert.equal(new Set(BROCHURE_PAGES.map(page => page.src)).size, 40);
   for (const [index, page] of BROCHURE_PAGES.entries()) {
@@ -32,12 +34,30 @@ test("every supplied AVIF retains its dimensions and has a correct cache revisio
     assert.equal(meta.compression, "av1");
     assert.equal(meta.width, page.width);
     assert.equal(meta.height, page.height);
-    assert.equal(meta.width, 2122);
-    assert.equal(meta.height, 3000);
+    assert.equal(meta.width, 1697);
+    assert.equal(meta.height, 2400);
     assert.equal(bytes.length, page.bytes);
     assert.equal(createHash("sha256").update(bytes).digest("hex"), page.sha256);
+    assert(page.psnrDb !== null && page.psnrDb >= 35);
+    await sharp(bytes, { failOn: "error" }).raw().toBuffer();
     assert(BROCHURE_PAGES[page.page - 1].src.endsWith(`?v=${page.sha256.slice(0, 16)}`));
   }
+});
+
+test("preloading is a bounded window and every turn includes both visible and destination pages", () => {
+  assert.deepEqual([...getBrochureActiveIndexes(0)], [0, 1, 2, 3, 4, 5, 6]);
+  assert(getBrochureActiveIndexes(19).size <= 9);
+  const jump = getBrochureActiveIndexes(0, 39);
+  assert(jump.has(0) && jump.has(39));
+  assert(jump.size <= 12 && !jump.has(20), "An End jump does not decode the entire book");
+  assert(getBrochureActiveIndexes(0, null, 39).has(37), "Outgoing back pages survive Home until the renderer's last paint");
+  assert.deepEqual(getBrochureTurnIndexes(0, 1), [0, 1, 2]);
+  assert.deepEqual(getBrochureTurnIndexes(1, 3), [1, 2, 3, 4]);
+  assert.equal(getBrochureTurnTarget(0, "next"), 1);
+  assert.equal(getBrochureTurnTarget(1, "next"), 3);
+  assert.equal(getBrochureTurnTarget(39, "previous"), 37);
+  assert.equal(getBrochureTurnTarget(3, "previous"), 1);
+  assert.equal(getBrochureTurnTarget(3, "next", true), 4);
 });
 
 test("desktop spreads pair inside pages and leave both covers alone, without skips or duplicates", () => {

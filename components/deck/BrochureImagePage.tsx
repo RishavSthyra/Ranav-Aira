@@ -1,7 +1,7 @@
 "use client";
 
-import { forwardRef, useState } from "react";
-import Image from "next/image";
+import { forwardRef, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { BrochureLoadContext } from "./BrochureLoadContext";
 import {
   BROCHURE_PAGE_HEIGHT,
   BROCHURE_PAGE_WIDTH,
@@ -16,6 +16,7 @@ type BrochureImagePageProps = {
   imageFit?: "contain" | "cover";
   width?: number;
   height?: number;
+  pageIndex?: number;
 };
 
 const FALLBACK_CLASS_NAME =
@@ -32,19 +33,42 @@ const BrochureImagePage = forwardRef<HTMLDivElement, BrochureImagePageProps>(
       imageFit = "contain",
       width = BROCHURE_PAGE_WIDTH,
       height = BROCHURE_PAGE_HEIGHT,
+      pageIndex = -1,
     },
     ref,
   ) => {
     const [hasFailed, setHasFailed] = useState(false);
     const isStacked = mode === "stacked";
+    const imageRef = useRef<HTMLImageElement>(null);
+    const loading = useContext(BrochureLoadContext);
+    const shouldLoad = !loading || pageIndex < 0 || loading.activeIndexes.has(pageIndex);
+    const onDecoded = loading?.onDecoded;
+    const onPageError = loading?.onError;
+    const handleError = useCallback(() => {
+      setHasFailed(true);
+      onPageError?.(pageIndex);
+    }, [onPageError, pageIndex]);
+    const markDecoded = useCallback(async (image: HTMLImageElement) => {
+      try {
+        await image.decode();
+        if (!image.complete || !image.naturalWidth || !image.isConnected) return;
+        image.dataset.brochureDecoded = "true";
+        onDecoded?.(pageIndex);
+      } catch { if (image.isConnected) handleError(); }
+    }, [onDecoded, pageIndex, handleError]);
+    useEffect(() => {
+      const image = imageRef.current;
+      if (image?.complete && image.naturalWidth > 0) void markDecoded(image);
+    }, [markDecoded, shouldLoad]);
 
     return (
       <div
         ref={ref}
+        data-brochure-page-index={pageIndex}
         className={
           isStacked
             ? "w-full overflow-hidden rounded-[28px] border border-white/55 bg-white shadow-[0_20px_60px_rgba(58,36,14,0.16)]"
-            : "h-full w-full overflow-hidden bg-white"
+            : "h-full w-full overflow-hidden bg-[#e9e2d4]"
         }
         style={
           isStacked
@@ -63,24 +87,21 @@ const BrochureImagePage = forwardRef<HTMLDivElement, BrochureImagePageProps>(
               <p className="mt-3 text-lg font-medium">{pageLabel}</p>
             </div>
           </div>
-        ) : (
-          <div className="relative h-full w-full bg-white">
-            <Image
+        ) : shouldLoad ? (
+          <div className="relative h-full w-full">
+            {/* Explicit eager loading is required inside hidden/rotating book pages. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img ref={imageRef} data-brochure-image-index={pageIndex}
               src={src}
               alt={alt}
-              fill
-              preload={priority}
-              unoptimized
-              sizes={
-                isStacked
-                  ? "(max-width: 1023px) 100vw, 0px"
-                  : "(min-width: 1024px) 46vw, 100vw"
-              }
-              className={`${imageFit === "cover" ? "object-cover" : "object-contain"} object-center`}
-              onError={() => setHasFailed(true)}
+              width={width} height={height} loading="eager" decoding="async"
+              fetchPriority={priority || loading?.priorityIndexes.has(pageIndex) ? "high" : "low"}
+              className={`absolute inset-0 h-full w-full ${imageFit === "cover" ? "object-cover" : "object-contain"} object-center`}
+              onLoad={event => void markDecoded(event.currentTarget)}
+              onError={handleError}
             />
           </div>
-        )}
+        ) : null}
       </div>
     );
   },

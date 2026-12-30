@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
         source: `/${encodeURIComponent(brochure.folder)}/:page*`,
         headers: [{ key: "Cache-Control", value: "public, max-age=86400" }],
       },
+      {
+        // Edition folder + per-image SHA query revisions prevent stale artwork.
+        source: "/brochures/aira-midnight-v5-updated-renders/:page*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
     ];
   },
   outputFileTracingIncludes: {

@@ -11,15 +11,15 @@ const source = process.argv[2];
 if (!source || !/\.pdf$/i.test(source)) throw new Error("Usage: node scripts/prepare-aira-brochure-pages.mjs <source.pdf> [--render-only]");
 const project = process.cwd();
 const input = path.resolve(source);
-const folder = "brochures/aira-midnight-v1-lounge";
+const folder = "brochures/aira-midnight-v5-updated-renders";
 const output = path.join(project, "public", folder);
-const work = path.join(project, "tmp/pdfs/aira-midnight-v1-lounge");
-const review = path.join(project, "output/pdf/aira-midnight-v1-lounge-review");
+const work = path.join(project, "tmp/pdfs/aira-midnight-v5-updated-renders");
+const review = path.join(project, "output/pdf/aira-midnight-v5-updated-renders-review");
 const renderOnly = process.argv.includes("--render-only");
-const longEdge = 3000;
-// Keep the quality target and full chroma detail high; effort 4 avoids costly
-// near-print-master encoding work for these web previews.
-const encoding = { quality: 80, effort: 4, chromaSubsampling: "4:4:4", bitdepth: 8 };
+const longEdge = 2400;
+// 2400px plus full chroma keeps fine typography legible; quality 66/effort 5
+// produces a much smaller web deck than the old 3000px/quality-80 print previews.
+const encoding = { quality: 66, effort: 5, chromaSubsampling: "4:4:4", bitdepth: 8 };
 sharp.concurrency(2);
 sharp.cache({ memory: 96, files: 0, items: 16 });
 
@@ -87,8 +87,8 @@ async function contactSheets(entries, readImage, suffix) {
 }
 
 const pageNumbers = Array.from({ length: pageCount }, (_, index) => ({ page: index + 1 }));
+await contactSheets(pageNumbers, entry => path.join(work, `render-${String(entry.page).padStart(2, "0")}.tif`), "source");
 if (renderOnly) {
-  await contactSheets(pageNumbers, entry => path.join(work, `render-${String(entry.page).padStart(2, "0")}.tif`), "source");
   console.log(`Rendered all ${pageCount} complete pages. Review sheets: ${review}`);
   process.exit(0);
 }
@@ -141,6 +141,7 @@ await Promise.all(Array.from({ length: 2 }, async () => {
 const exportedFiles = (await readdir(output)).filter(file => /\.avif$/i.test(file)).sort();
 if (exportedFiles.length !== pageCount || pages.some((page, index) => page.page !== index + 1)) throw new Error("Missing or duplicate exported pages");
 const totalBytes = pages.reduce((sum, page) => sum + page.bytes, 0);
+if (await fileHash(input) !== sourceSha256) throw new Error("Source PDF changed during extraction");
 const manifest = { version: 1, source: { file: path.basename(input), bytes: sourceStats.size, sha256: sourceSha256 },
   folder, pageCount, longEdge, encoding, completePages: true, sourceModified: false, totalBytes, pages };
 await writeFile(path.join(output, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);
