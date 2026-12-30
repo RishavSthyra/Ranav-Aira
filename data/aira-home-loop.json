@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "source": "Ranav - Cloud Timelapse 4K.mp4",
+      "bytes": 44924335,
+      "sha256": "6f3426a2d9c6588782cc046d55fb3c9f073f6a43873dcb34ea453112f2a392b4",
+      "frames": 450,
+      "duration": 15
+    },
+    {
+      "source": "Ranav - Night to Day Transition.mp4",
+      "bytes": 15840384,
+      "sha256": "83bb3368f6894d3c24d309b6f283fd6797a3803a34e3a94efed4691604c05099",
+      "frames": 120,
+      "duration": 4
+    }
+  ],
+  "encoder": "hevc_qsv",
+  "preset": "veryslow",
+  "icq": 34,
+  "profile": "Main 10",
+  "tag": "hvc1",
+  "width": 4096,
+  "height": 2304,
+  "frameRate": "30/1",
+  "audio": false,
+  "fastStart": true,
+  "crossfadeSeconds": 0.3,
+  "loopStartSourceSeconds": 0.3,
+  "order": [
+    "cloud-timelapse",
+    "night-to-day",
+    "cloud-timelapse"
+  ],
+  "encoded": [
+    {
+      "video": "/aira-home/night-to-day-hevc.mp4",
+      "bytes": 625397,
+      "sha256": "3b343a64774101672620f9fa11a0923f5ef674e73d440b24205fb2092f9beb35",
+      "frames": 120,
+      "duration": 4
+    },
+    {
+      "video": "/aira-home/day-night-cycle-hevc-v1.mp4",
+      "bytes": 1917493,
+      "sha256": "2dbea8bacb3229f79696612cc2533d3e07619ac10f8b8ae479c004e70c3b2c61",
+      "frames": 552,
+      "duration": 18.4
+    }
+  ],
+  "poster": "/aira-home/day-night-cycle-preview-v1.avif",
+  "posterBytes": 614031
+}

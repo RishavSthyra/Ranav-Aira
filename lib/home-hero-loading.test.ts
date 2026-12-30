@@ -2,8 +2,9 @@ import assert from "node:assert/strict";
 import { readFileSync, statSync } from "node:fs";
 import test from "node:test";
 import { canRevealHomeHero, hasHomeVideoBuffer } from "./home-hero-loading";
-import { AIRA_HOME_VIDEO, AIRA_HOME_PREVIEW, AIRA_HOME_PREVIEW_FALLBACK } from "./aira-home-media";
+import { AIRA_HOME_VIDEO, AIRA_HOME_PREVIEW, AIRA_HOME_PREVIEW_FALLBACK, AIRA_HOME_FIRST_VIDEO, AIRA_HOME_FIRST_PREVIEW, AIRA_HOME_NIGHT_TO_DAY_VIDEO } from "./aira-home-media";
 import audit from "../data/aira-home-media.json";
+import loopAudit from "../data/aira-home-loop.json";
 
 test("the preview is mandatory even after the video wait expires or a previous intro was seen", () => {
   for (const status of ["loading", "ready", "unavailable"] as const) {
@@ -32,8 +33,8 @@ test("readiness requires decoded frames plus a contiguous buffer around the play
   assert.equal(hasHomeVideoBuffer(video([[0, 4]], Infinity)), false);
 });
 test("home outputs match amenity encoding settings and preserve all source video frames", () => {
-  assert.equal(audit.video, AIRA_HOME_VIDEO);
-  assert.equal(audit.poster, AIRA_HOME_PREVIEW);
+  assert.equal(audit.video, AIRA_HOME_FIRST_VIDEO);
+  assert.equal(audit.poster, AIRA_HOME_FIRST_PREVIEW);
   assert.equal(AIRA_HOME_PREVIEW_FALLBACK, AIRA_HOME_PREVIEW);
   assert.equal(audit.source, "Ranav - Cloud Timelapse 4K.mp4");
   assert.equal(audit.encoder, "hevc_qsv");
@@ -49,9 +50,40 @@ test("home outputs match amenity encoding settings and preserve all source video
   assert.equal(audit.preview.frame, 0);
   assert.equal(audit.audio, false);
   assert.equal(audit.fastStart, true);
-  assert.equal(statSync(`public${AIRA_HOME_VIDEO}`).size, audit.videoBytes);
-  assert.equal(statSync(`public${AIRA_HOME_PREVIEW}`).size, audit.posterBytes);
+  assert.equal(statSync(`public${AIRA_HOME_FIRST_VIDEO}`).size, audit.videoBytes);
+  assert.equal(statSync(`public${AIRA_HOME_FIRST_PREVIEW}`).size, audit.posterBytes);
   assert(audit.videoBytes < audit.sourceBytes * .1);
+});
+
+test("the homepage loops both clips in order using one preloaded decoder and two encoded crossfades", () => {
+  assert.deepEqual(loopAudit.order, ["cloud-timelapse", "night-to-day", "cloud-timelapse"]);
+  assert.equal(loopAudit.crossfadeSeconds, .3);
+  assert.equal(loopAudit.loopStartSourceSeconds, .3);
+  assert.equal(loopAudit.sources[1].source, "Ranav - Night to Day Transition.mp4");
+  assert.equal(loopAudit.sources[1].frames, 120);
+  assert.equal(loopAudit.encoder, audit.encoder);
+  assert.equal(loopAudit.preset, audit.preset);
+  assert.equal(loopAudit.icq, audit.icq);
+  assert.equal(loopAudit.profile, audit.profile);
+  assert.equal(loopAudit.tag, audit.tag);
+  assert.equal(loopAudit.width, audit.width);
+  assert.equal(loopAudit.height, audit.height);
+  assert.equal(loopAudit.frameRate, audit.frameRate);
+  assert.equal(loopAudit.audio, false);
+  assert.equal(loopAudit.fastStart, true);
+  assert.equal(loopAudit.encoded[0].video, AIRA_HOME_NIGHT_TO_DAY_VIDEO);
+  assert.equal(loopAudit.encoded[0].frames, 120);
+  const cycle = loopAudit.encoded[1];
+  assert.equal(cycle.video, AIRA_HOME_VIDEO);
+  assert.equal(cycle.frames, 552);
+  assert.equal(cycle.duration, 18.4);
+  assert.equal(statSync(`public${AIRA_HOME_NIGHT_TO_DAY_VIDEO}`).size, loopAudit.encoded[0].bytes);
+  assert.equal(statSync(`public${AIRA_HOME_VIDEO}`).size, cycle.bytes);
+  assert.equal(loopAudit.poster, AIRA_HOME_PREVIEW);
+  assert.equal(statSync(`public${AIRA_HOME_PREVIEW}`).size, loopAudit.posterBytes);
+  const hero = readFileSync("components/sections/HeroSection.tsx", "utf8");
+  assert.equal((hero.match(/<video\b/g) || []).length, 1);
+  assert.match(hero, /muted loop playsInline preload="auto"/);
 });
 test("hero loading stays primary; only the current masterplan warms after the hero is ready", () => {
   const home = readFileSync("components/HomePageClient.tsx", "utf8");
